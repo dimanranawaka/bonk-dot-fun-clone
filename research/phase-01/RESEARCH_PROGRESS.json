@@ -10,7 +10,10 @@
     "Matched the BUNKS operator-side transaction to the community-published reward wallet",
     "Decoded 13 branded launches, three external LaunchLab controls and four platform configurations.",
     "Matched the dated December IDL to the deployed program and catalogued all 29 entries.",
-    "Recorded 30 verified loader events and two platform registration receipts."
+    "Recorded 30 verified loader events and two platform registration receipts.",
+    "All four signed platform registrations are identified. Published the exact, differing membership of the Raydium directory and BONKfun client.",
+    "Expanded all 85 BUNKS reward-record transactions; verified signed assignments and following receipts for seven further mints.",
+    "Checked 51 distinct historical launch transactions for fee payer versus declared creator, plus the separate BUNKS beneficiary."
   ],
   "sources_examined": "SOURCE_REGISTRY.json",
   "confirmed_discoveries": [
@@ -24,8 +27,8 @@
     "Direct X page unavailable in web reader. Retrieved public posts by status ID using a syndication mirror."
   ],
   "next_steps": [
-    "Publish case evidence, comparative indexer findings, fee flows and architecture options.",
-    "Validate the full deliverable set and synchronize main."
+    "Complete remaining fee cohort check, feature parity inventory, options, security model and review roadmap.",
+    "Record critical evidence gaps, run cross-file validation, and verify GitHub heads."
   ],
   "architecture_decision": null
 }

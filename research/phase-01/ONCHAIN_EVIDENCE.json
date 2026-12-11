@@ -2966,6 +2966,58 @@
         "FfYek5vEz23cMkWsdJwG2oa6EphsvXSHrGpdALN4g6W1",
         "11111111111111111111111111111111"
       ]
+    },
+    "82NMHVCKwehXgbXMyzL41mvv3sdkypaMCtTxvJ4CtTzm": {
+      "signature": "23M8prMBUMGM6fZVD8rpvCxKoMBMwrpU7iHtWjqCiW8GMU3kxFBu63WykU7T2JGWe8xww3AeugEPCrf5P9HjAfja",
+      "slot": 396293281,
+      "utc": "2026-01-27T15:34:44+00:00",
+      "err": null,
+      "fee_payer": "DL88sonhFGjNgjbtpPN27xKpcjFvjzr9RdYANoxsph6M",
+      "signers": [
+        "DL88sonhFGjNgjbtpPN27xKpcjFvjzr9RdYANoxsph6M"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/23M8prMBUMGM6fZVD8rpvCxKoMBMwrpU7iHtWjqCiW8GMU3kxFBu63WykU7T2JGWe8xww3AeugEPCrf5P9HjAfja",
+      "administrator": "DL88sonhFGjNgjbtpPN27xKpcjFvjzr9RdYANoxsph6M",
+      "fee_wallet_at_registration": "YvWXoyyRpD5fPVZHZV6SY8NS1nuTFmyewxudD3mwuE3",
+      "nft_wallet_at_registration": "5jFLVBsJ6uVdFd89pqfG9eytCLjtqjwcGwTuwYu5ZKQu",
+      "cp_config_at_registration": "D4FPEruKEHrG5TenZ2mpDGEfu1iUvTiqBxvpU8HLBvC2",
+      "instruction_data_hex": "b05ac4affd71dc140000000000000000000000000000000040420f000000000010270000000000000c0000006c657473626f6e6b2e66756e1500000068747470733a2f2f6c657473626f6e6b2e66756e2f7000000068747470733a2f2f73617070686972652d776f726b696e672d6b6f692d3237362e6d7970696e6174612e636c6f75642f697066732f6261666b72656963676e75796562746d6e79686d6a627764333274357732686377627477716c72787363356565647067746a7937713472656d6661f4010000000000000000000000000000",
+      "instruction_accounts": [
+        "DL88sonhFGjNgjbtpPN27xKpcjFvjzr9RdYANoxsph6M",
+        "YvWXoyyRpD5fPVZHZV6SY8NS1nuTFmyewxudD3mwuE3",
+        "5jFLVBsJ6uVdFd89pqfG9eytCLjtqjwcGwTuwYu5ZKQu",
+        "82NMHVCKwehXgbXMyzL41mvv3sdkypaMCtTxvJ4CtTzm",
+        "D4FPEruKEHrG5TenZ2mpDGEfu1iUvTiqBxvpU8HLBvC2",
+        "11111111111111111111111111111111",
+        "5jFLVBsJ6uVdFd89pqfG9eytCLjtqjwcGwTuwYu5ZKQu",
+        "5jFLVBsJ6uVdFd89pqfG9eytCLjtqjwcGwTuwYu5ZKQu"
+      ]
+    },
+    "BuM6KDpWiTcxvrpXywWFiw45R2RNH8WURdvqoTDV1BW4": {
+      "signature": "zzjzADWruYe52yVNXDPDJVZ64Fva9ZDkmz5TP1m7S35xpYgeBKMfjCKVCbd4nvLQ186rLCcki16kua92bEgWAS7",
+      "slot": 343547736,
+      "utc": "2025-05-30T21:50:46+00:00",
+      "err": null,
+      "fee_payer": "G1zK5n1SP98iPTno1ZS3CmX34xMJBzwLtYDo5dZYRQob",
+      "signers": [
+        "G1zK5n1SP98iPTno1ZS3CmX34xMJBzwLtYDo5dZYRQob"
+      ],
+      "fee_lamports": 5000,
+      "explorer": "https://solscan.io/tx/zzjzADWruYe52yVNXDPDJVZ64Fva9ZDkmz5TP1m7S35xpYgeBKMfjCKVCbd4nvLQ186rLCcki16kua92bEgWAS7",
+      "administrator": "G1zK5n1SP98iPTno1ZS3CmX34xMJBzwLtYDo5dZYRQob",
+      "fee_wallet_at_registration": "YvWXoyyRpD5fPVZHZV6SY8NS1nuTFmyewxudD3mwuE3",
+      "nft_wallet_at_registration": "5jFLVBsJ6uVdFd89pqfG9eytCLjtqjwcGwTuwYu5ZKQu",
+      "cp_config_at_registration": "2fGXL8uhqxJ4tpgtosHZXT4zcQap6j62z3bMDxdkMvy5",
+      "instruction_data_hex": "b05ac4affd71dc1440420f00000000000000000000000000000000000000000010270000000000000c0000006c657473626f6e6b2e66756e1500000068747470733a2f2f6c657473626f6e6b2e66756e2f7000000068747470733a2f2f73617070686972652d776f726b696e672d6b6f692d3237362e6d7970696e6174612e636c6f75642f697066732f6261666b72656963676e75796562746d6e79686d6a627764333274357732686377627477716c72787363356565647067746a7937713472656d6661",
+      "instruction_accounts": [
+        "G1zK5n1SP98iPTno1ZS3CmX34xMJBzwLtYDo5dZYRQob",
+        "YvWXoyyRpD5fPVZHZV6SY8NS1nuTFmyewxudD3mwuE3",
+        "5jFLVBsJ6uVdFd89pqfG9eytCLjtqjwcGwTuwYu5ZKQu",
+        "BuM6KDpWiTcxvrpXywWFiw45R2RNH8WURdvqoTDV1BW4",
+        "2fGXL8uhqxJ4tpgtosHZXT4zcQap6j62z3bMDxdkMvy5",
+        "11111111111111111111111111111111"
+      ]
     }
   },
   "verified_loader_events": [
@@ -3493,5 +3545,812 @@
       "Program log: Instruction: LockCpLiquidity",
       "Program log: burn liquidity"
     ]
-  }
+  },
+  "supplemental_payer_creator_comparison": {
+    "selection": "Next six recent BONKfun rows after initial controls, plus up to five recent mints per named public Raydium directory entry. Index sources checked against initialize platform metas. This is a convenience sample.",
+    "receipts": [
+      {
+        "signature": "5C84H4cK6Xsm6qibQfi6KJ3tVb7Gy5bnEeNNQT8RzWwAidhCK28oeUuTEVPkFaoX6b9bx64oVjjCxbCjRrMo1AAT",
+        "slot": 480301005,
+        "utc": "2026-12-11T18:21:39+00:00",
+        "err": null,
+        "fee_payer": "3Rc8ufEqq41RPvG2ptM8yaNo3icmgJfaiYTUhL2bzmU1",
+        "signers": [
+          "3Rc8ufEqq41RPvG2ptM8yaNo3icmgJfaiYTUhL2bzmU1",
+          "BHZExCxC5ZEQ3v9dFJkyj1BrmLkm9XMmqRP2fDDAbonk"
+        ],
+        "fee_lamports": 1010000,
+        "explorer": "https://solscan.io/tx/5C84H4cK6Xsm6qibQfi6KJ3tVb7Gy5bnEeNNQT8RzWwAidhCK28oeUuTEVPkFaoX6b9bx64oVjjCxbCjRrMo1AAT",
+        "brand": "BONKfun",
+        "mint": "BHZExCxC5ZEQ3v9dFJkyj1BrmLkm9XMmqRP2fDDAbonk",
+        "platform": "FfYek5vEz23cMkWsdJwG2oa6EphsvXSHrGpdALN4g6W1",
+        "pool": "DVF7kTAqGUphFvmBQhCLjv7uYvRTKPqpBm2gvAvvwRyM",
+        "initializer": "initialize_v2",
+        "instruction_payer": "3Rc8ufEqq41RPvG2ptM8yaNo3icmgJfaiYTUhL2bzmU1",
+        "creator": "3Rc8ufEqq41RPvG2ptM8yaNo3icmgJfaiYTUhL2bzmU1",
+        "creator_signed": true,
+        "public_mint_api_creator": "3Rc8ufEqq41RPvG2ptM8yaNo3icmgJfaiYTUhL2bzmU1"
+      },
+      {
+        "signature": "4AnY7aYHPQKfbstJhsVpXQbzVF6662e7EiG1SQwoMHoBxFvrs7b8Go1svSGx3CQVApJPdPXquSa6J81r7n6qgScS",
+        "slot": 480296926,
+        "utc": "2026-12-11T18:07:00+00:00",
+        "err": null,
+        "fee_payer": "EBx24uAPtaS1SvHwRhKEktSgzaXdiVEyHuSVpAMVwrcD",
+        "signers": [
+          "EBx24uAPtaS1SvHwRhKEktSgzaXdiVEyHuSVpAMVwrcD",
+          "94RTDbVLDZ5u8h1gjYHLBfhrdaArdVYPX2bXyCaFAhhj"
+        ],
+        "fee_lamports": 10000,
+        "explorer": "https://solscan.io/tx/4AnY7aYHPQKfbstJhsVpXQbzVF6662e7EiG1SQwoMHoBxFvrs7b8Go1svSGx3CQVApJPdPXquSa6J81r7n6qgScS",
+        "brand": "BONKfun",
+        "mint": "94RTDbVLDZ5u8h1gjYHLBfhrdaArdVYPX2bXyCaFAhhj",
+        "platform": "FfYek5vEz23cMkWsdJwG2oa6EphsvXSHrGpdALN4g6W1",
+        "pool": "3z9G3XvmaFumSPD5A6DHGbrSCZGaEMcJrcuZb7G2F1RZ",
+        "initializer": "initialize_v2",
+        "instruction_payer": "EBx24uAPtaS1SvHwRhKEktSgzaXdiVEyHuSVpAMVwrcD",
+        "creator": "EBx24uAPtaS1SvHwRhKEktSgzaXdiVEyHuSVpAMVwrcD",
+        "creator_signed": true,
+        "public_mint_api_creator": "EBx24uAPtaS1SvHwRhKEktSgzaXdiVEyHuSVpAMVwrcD"
+      },
+      {
+        "signature": "33bJCpHWgovM2XsmTWkCX3dksRjH3k6xq1FPs842dWad5dv1ijgeM3UUGTdcda3Tqpgc7uCmGn3cwPWr6EVAUjYB",
+        "slot": 480275746,
+        "utc": "2026-12-11T16:51:12+00:00",
+        "err": null,
+        "fee_payer": "37mDWo8aE8ouYckoHapkfkdApzLbktygW1sqgVyZQZ6R",
+        "signers": [
+          "37mDWo8aE8ouYckoHapkfkdApzLbktygW1sqgVyZQZ6R",
+          "CrkGQekDiNzjfhfr6n8di8yTfFgKeEKKz26r6b6L4EvG"
+        ],
+        "fee_lamports": 55000,
+        "explorer": "https://solscan.io/tx/33bJCpHWgovM2XsmTWkCX3dksRjH3k6xq1FPs842dWad5dv1ijgeM3UUGTdcda3Tqpgc7uCmGn3cwPWr6EVAUjYB",
+        "brand": "BONKfun",
+        "mint": "CrkGQekDiNzjfhfr6n8di8yTfFgKeEKKz26r6b6L4EvG",
+        "platform": "FfYek5vEz23cMkWsdJwG2oa6EphsvXSHrGpdALN4g6W1",
+        "pool": "HnDZkH6U77du5WUsegREMYHg3Wh44XuNazoBjfbUet81",
+        "initializer": "initialize_v2",
+        "instruction_payer": "37mDWo8aE8ouYckoHapkfkdApzLbktygW1sqgVyZQZ6R",
+        "creator": "37mDWo8aE8ouYckoHapkfkdApzLbktygW1sqgVyZQZ6R",
+        "creator_signed": true,
+        "public_mint_api_creator": "37mDWo8aE8ouYckoHapkfkdApzLbktygW1sqgVyZQZ6R"
+      },
+      {
+        "signature": "5Qrf7xnVKGoUAR3GhkUfK5BQvomCQ6TL1CqusxEjvLWmLppYToCDkoXZbV9BM6ABaeTSxyaNAMwoChMJrNS7Ak93",
+        "slot": 480246715,
+        "utc": "2026-12-11T15:07:17+00:00",
+        "err": null,
+        "fee_payer": "6CM6NR76SEQdM8BaZuwztyGNJeUiMtcrVgerPNgoLNqU",
+        "signers": [
+          "6CM6NR76SEQdM8BaZuwztyGNJeUiMtcrVgerPNgoLNqU",
+          "CLzGAcG4zSN6J345Cd1kwzg4jgxETgpVAh67LwzVbonk"
+        ],
+        "fee_lamports": 19900,
+        "explorer": "https://solscan.io/tx/5Qrf7xnVKGoUAR3GhkUfK5BQvomCQ6TL1CqusxEjvLWmLppYToCDkoXZbV9BM6ABaeTSxyaNAMwoChMJrNS7Ak93",
+        "brand": "BONKfun",
+        "mint": "CLzGAcG4zSN6J345Cd1kwzg4jgxETgpVAh67LwzVbonk",
+        "platform": "FfYek5vEz23cMkWsdJwG2oa6EphsvXSHrGpdALN4g6W1",
+        "pool": "3xCA8VMVXv17c9DonXSboxnfg3rS3aeBbPR1fiDCsUFS",
+        "initializer": "initialize_v2",
+        "instruction_payer": "6CM6NR76SEQdM8BaZuwztyGNJeUiMtcrVgerPNgoLNqU",
+        "creator": "6CM6NR76SEQdM8BaZuwztyGNJeUiMtcrVgerPNgoLNqU",
+        "creator_signed": true,
+        "public_mint_api_creator": "6CM6NR76SEQdM8BaZuwztyGNJeUiMtcrVgerPNgoLNqU"
+      },
+      {
+        "signature": "3dNGoiYiVkFPK9a3gXomX4YbDRXBbDfuqzHkzMQxG7FzhccxGK8CCKZNBgEmFPtktsE43YyvqEAym7ju8HrSPJ3H",
+        "slot": 480221718,
+        "utc": "2026-12-11T13:37:37+00:00",
+        "err": null,
+        "fee_payer": "CMipoWEjjm9he34xrS1nvJmTjfdKSxZKD2CHP1rfa8bo",
+        "signers": [
+          "CMipoWEjjm9he34xrS1nvJmTjfdKSxZKD2CHP1rfa8bo",
+          "9SfWrxKMyNEZfY8ftJt5Neip2nWevJzmXz92Po8mVywH"
+        ],
+        "fee_lamports": 210000,
+        "explorer": "https://solscan.io/tx/3dNGoiYiVkFPK9a3gXomX4YbDRXBbDfuqzHkzMQxG7FzhccxGK8CCKZNBgEmFPtktsE43YyvqEAym7ju8HrSPJ3H",
+        "brand": "BONKfun",
+        "mint": "9SfWrxKMyNEZfY8ftJt5Neip2nWevJzmXz92Po8mVywH",
+        "platform": "FfYek5vEz23cMkWsdJwG2oa6EphsvXSHrGpdALN4g6W1",
+        "pool": "Bs5tfjaqyuNjb3x8mjqeu8xi1X8HicGdtnfs55v7tBw4",
+        "initializer": "initialize_v2",
+        "instruction_payer": "CMipoWEjjm9he34xrS1nvJmTjfdKSxZKD2CHP1rfa8bo",
+        "creator": "CMipoWEjjm9he34xrS1nvJmTjfdKSxZKD2CHP1rfa8bo",
+        "creator_signed": true,
+        "public_mint_api_creator": "CMipoWEjjm9he34xrS1nvJmTjfdKSxZKD2CHP1rfa8bo"
+      },
+      {
+        "signature": "5jVZLHvBdEeChRHMEmR5eP4Ri4LBiAQAY1M63XKvGBjrfqa9Ekz3omL1AumCTCexaDuzYxQGqNeu8xpUSUn734xL",
+        "slot": 480220871,
+        "utc": "2026-12-11T13:34:37+00:00",
+        "err": null,
+        "fee_payer": "KXb1vBWi41K4J6AdUoaCCCAWWPqMJeCuz5onJexZLbs",
+        "signers": [
+          "KXb1vBWi41K4J6AdUoaCCCAWWPqMJeCuz5onJexZLbs",
+          "EqGxDRQ9AQQS83tJf6uhwCQH8CA7thgmg5FpzBfQbonk"
+        ],
+        "fee_lamports": 1010000,
+        "explorer": "https://solscan.io/tx/5jVZLHvBdEeChRHMEmR5eP4Ri4LBiAQAY1M63XKvGBjrfqa9Ekz3omL1AumCTCexaDuzYxQGqNeu8xpUSUn734xL",
+        "brand": "BONKfun",
+        "mint": "EqGxDRQ9AQQS83tJf6uhwCQH8CA7thgmg5FpzBfQbonk",
+        "platform": "FfYek5vEz23cMkWsdJwG2oa6EphsvXSHrGpdALN4g6W1",
+        "pool": "J2ZdHFjbSYoHFEEWMKzA3zGXFR7bXu4DDQb4Cu5gmYy3",
+        "initializer": "initialize_v2",
+        "instruction_payer": "KXb1vBWi41K4J6AdUoaCCCAWWPqMJeCuz5onJexZLbs",
+        "creator": "KXb1vBWi41K4J6AdUoaCCCAWWPqMJeCuz5onJexZLbs",
+        "creator_signed": true,
+        "public_mint_api_creator": "KXb1vBWi41K4J6AdUoaCCCAWWPqMJeCuz5onJexZLbs"
+      },
+      {
+        "signature": "48yutzRbB55vR34LhjAQrkiLHa4it4BpYrwT6ByYB7T6uyc6Q1gC11uotzcmJk6qRfnuGPD3GEA2iccdzcfb4WFi",
+        "slot": 479286752,
+        "utc": "2026-12-09T05:58:12+00:00",
+        "err": null,
+        "fee_payer": "2DHHJb2EfP6BWcN3NZxQTEsRMbWiHEgNF1FRVnKiQj9Z",
+        "signers": [
+          "2DHHJb2EfP6BWcN3NZxQTEsRMbWiHEgNF1FRVnKiQj9Z",
+          "GnFdxSPpGD9B3x7o6LetRYdb1Hdu1CvHRrz41GUDMAKE"
+        ],
+        "fee_lamports": 22278,
+        "explorer": "https://solscan.io/tx/48yutzRbB55vR34LhjAQrkiLHa4it4BpYrwT6ByYB7T6uyc6Q1gC11uotzcmJk6qRfnuGPD3GEA2iccdzcfb4WFi",
+        "brand": "MakeNow.Meme",
+        "mint": "GnFdxSPpGD9B3x7o6LetRYdb1Hdu1CvHRrz41GUDMAKE",
+        "platform": "79v7Ji2QGtSeZCL2sXRT6V7CW4mpWco8FmMQrU49cayY",
+        "pool": "HZPeCAvKZ6tKMPSrtzryvTc43PBod9UJZ8oSqyYkCyBf",
+        "initializer": "initialize_v2",
+        "instruction_payer": "2DHHJb2EfP6BWcN3NZxQTEsRMbWiHEgNF1FRVnKiQj9Z",
+        "creator": "2DHHJb2EfP6BWcN3NZxQTEsRMbWiHEgNF1FRVnKiQj9Z",
+        "creator_signed": true,
+        "public_mint_api_creator": "2DHHJb2EfP6BWcN3NZxQTEsRMbWiHEgNF1FRVnKiQj9Z"
+      },
+      {
+        "signature": "5D77poxt31rynDQMkw7Ga52QBQ7t1zTmbdwQvVwXpTU8iE235yxj6whTQ3ev2Z1fRcEmSPLia5r3SxJ8rw4Fbin5",
+        "slot": 440568556,
+        "utc": "2026-08-20T23:31:00+00:00",
+        "err": null,
+        "fee_payer": "CRdBx835MRTBkDAHpVbz6g1VKPfo9FYYrSwZQTM6xxSv",
+        "signers": [
+          "CRdBx835MRTBkDAHpVbz6g1VKPfo9FYYrSwZQTM6xxSv",
+          "Fvg4GUNHp2jnSBHiHBwarT8CsBb17mCmpV5TzW8LmMej"
+        ],
+        "fee_lamports": 10000,
+        "explorer": "https://solscan.io/tx/5D77poxt31rynDQMkw7Ga52QBQ7t1zTmbdwQvVwXpTU8iE235yxj6whTQ3ev2Z1fRcEmSPLia5r3SxJ8rw4Fbin5",
+        "brand": "MakeNow.Meme",
+        "mint": "Fvg4GUNHp2jnSBHiHBwarT8CsBb17mCmpV5TzW8LmMej",
+        "platform": "79v7Ji2QGtSeZCL2sXRT6V7CW4mpWco8FmMQrU49cayY",
+        "pool": "5F8GrbydUDk8LUYUqwC9Wd9dJRmcFavNWSx5tycLScrP",
+        "initializer": "initialize_v2",
+        "instruction_payer": "CRdBx835MRTBkDAHpVbz6g1VKPfo9FYYrSwZQTM6xxSv",
+        "creator": "CRdBx835MRTBkDAHpVbz6g1VKPfo9FYYrSwZQTM6xxSv",
+        "creator_signed": true,
+        "public_mint_api_creator": "CRdBx835MRTBkDAHpVbz6g1VKPfo9FYYrSwZQTM6xxSv"
+      },
+      {
+        "signature": "BZXk8rG9mzmtuRhDq8hwninuy2ivzNwkmGCVP5AjAmwAEVfGGH9iD2NPbmCwNWcYLTeJTt3gvoSMk93ZRmLct49",
+        "slot": 439041476,
+        "utc": "2026-08-13T15:10:01+00:00",
+        "err": null,
+        "fee_payer": "CRdBx835MRTBkDAHpVbz6g1VKPfo9FYYrSwZQTM6xxSv",
+        "signers": [
+          "CRdBx835MRTBkDAHpVbz6g1VKPfo9FYYrSwZQTM6xxSv",
+          "FYzqbN4qxZoGsrvj59DU12MpnQanJ5iNCqKtXooygjXq"
+        ],
+        "fee_lamports": 10000,
+        "explorer": "https://solscan.io/tx/BZXk8rG9mzmtuRhDq8hwninuy2ivzNwkmGCVP5AjAmwAEVfGGH9iD2NPbmCwNWcYLTeJTt3gvoSMk93ZRmLct49",
+        "brand": "MakeNow.Meme",
+        "mint": "FYzqbN4qxZoGsrvj59DU12MpnQanJ5iNCqKtXooygjXq",
+        "platform": "79v7Ji2QGtSeZCL2sXRT6V7CW4mpWco8FmMQrU49cayY",
+        "pool": "7sGpFkMX2mkcQ33ZskZF1zsGTPq1ahSPdpEDJXWoRUdL",
+        "initializer": "initialize_v2",
+        "instruction_payer": "CRdBx835MRTBkDAHpVbz6g1VKPfo9FYYrSwZQTM6xxSv",
+        "creator": "CRdBx835MRTBkDAHpVbz6g1VKPfo9FYYrSwZQTM6xxSv",
+        "creator_signed": true,
+        "public_mint_api_creator": "CRdBx835MRTBkDAHpVbz6g1VKPfo9FYYrSwZQTM6xxSv"
+      },
+      {
+        "signature": "46P7p3mKhB59BiArBzi5Eba61MpwgHRQoB4zUkjDz8X7mibnibo91Q1BPYUXYj7U9yzoesDcvZgMmc8WZFmrjD8g",
+        "slot": 439031118,
+        "utc": "2026-08-13T13:58:00+00:00",
+        "err": null,
+        "fee_payer": "CRdBx835MRTBkDAHpVbz6g1VKPfo9FYYrSwZQTM6xxSv",
+        "signers": [
+          "CRdBx835MRTBkDAHpVbz6g1VKPfo9FYYrSwZQTM6xxSv",
+          "BMcH1LwtHGKsKGVC56wdXwhHbNbFKXHaNmvjERfK3CmW"
+        ],
+        "fee_lamports": 10000,
+        "explorer": "https://solscan.io/tx/46P7p3mKhB59BiArBzi5Eba61MpwgHRQoB4zUkjDz8X7mibnibo91Q1BPYUXYj7U9yzoesDcvZgMmc8WZFmrjD8g",
+        "brand": "MakeNow.Meme",
+        "mint": "BMcH1LwtHGKsKGVC56wdXwhHbNbFKXHaNmvjERfK3CmW",
+        "platform": "79v7Ji2QGtSeZCL2sXRT6V7CW4mpWco8FmMQrU49cayY",
+        "pool": "9HdEqrRBCaLZQ2xshecEiAuf7B8pCiRNo6kQJcwvVcHe",
+        "initializer": "initialize_v2",
+        "instruction_payer": "CRdBx835MRTBkDAHpVbz6g1VKPfo9FYYrSwZQTM6xxSv",
+        "creator": "CRdBx835MRTBkDAHpVbz6g1VKPfo9FYYrSwZQTM6xxSv",
+        "creator_signed": true,
+        "public_mint_api_creator": "CRdBx835MRTBkDAHpVbz6g1VKPfo9FYYrSwZQTM6xxSv"
+      },
+      {
+        "signature": "5pJWPcnhmqvho4z7uVvSgd2nuT5BGsWpDEvzKkmXBTMYL8H6ToKan75avGHcPEBqQEEm99VBDnKcLXCbtAcqTkL3",
+        "slot": 438964331,
+        "utc": "2026-08-13T06:13:59+00:00",
+        "err": null,
+        "fee_payer": "CRdBx835MRTBkDAHpVbz6g1VKPfo9FYYrSwZQTM6xxSv",
+        "signers": [
+          "CRdBx835MRTBkDAHpVbz6g1VKPfo9FYYrSwZQTM6xxSv",
+          "HGcMf4gup8vFr3fCiTpiNcQa8GQGnhyyFjqi1nVd6N4M"
+        ],
+        "fee_lamports": 10000,
+        "explorer": "https://solscan.io/tx/5pJWPcnhmqvho4z7uVvSgd2nuT5BGsWpDEvzKkmXBTMYL8H6ToKan75avGHcPEBqQEEm99VBDnKcLXCbtAcqTkL3",
+        "brand": "MakeNow.Meme",
+        "mint": "HGcMf4gup8vFr3fCiTpiNcQa8GQGnhyyFjqi1nVd6N4M",
+        "platform": "79v7Ji2QGtSeZCL2sXRT6V7CW4mpWco8FmMQrU49cayY",
+        "pool": "AXiZskKjPQxHDSGxTbTghJnvdKTcb5Scqmt4HTy5ECsJ",
+        "initializer": "initialize_v2",
+        "instruction_payer": "CRdBx835MRTBkDAHpVbz6g1VKPfo9FYYrSwZQTM6xxSv",
+        "creator": "CRdBx835MRTBkDAHpVbz6g1VKPfo9FYYrSwZQTM6xxSv",
+        "creator_signed": true,
+        "public_mint_api_creator": "CRdBx835MRTBkDAHpVbz6g1VKPfo9FYYrSwZQTM6xxSv"
+      },
+      {
+        "signature": "MzhfvLjeSd98yLNTaSMsUAxTTtaQvhx5LpHvuqsqkmo7sTNNPuTaY6txBVs1H5z3obxvEP3pVcsgLH9bVEA1evX",
+        "slot": 444159451,
+        "utc": "2026-09-04T04:58:02+00:00",
+        "err": null,
+        "fee_payer": "CNFZE9Htxz1vMFcpAb2jNtWew5vTjtfaNazFmrREhzc4",
+        "signers": [
+          "CNFZE9Htxz1vMFcpAb2jNtWew5vTjtfaNazFmrREhzc4",
+          "3Bxxn36BtStL7ASXGFrUHZuuHF3e5NSyoqwHosotrobo"
+        ],
+        "fee_lamports": 10000,
+        "explorer": "https://solscan.io/tx/MzhfvLjeSd98yLNTaSMsUAxTTtaQvhx5LpHvuqsqkmo7sTNNPuTaY6txBVs1H5z3obxvEP3pVcsgLH9bVEA1evX",
+        "brand": "ROBO LAUNCH",
+        "mint": "3Bxxn36BtStL7ASXGFrUHZuuHF3e5NSyoqwHosotrobo",
+        "platform": "5KfaUbyvnnWrc3REFsvV3FXFiecrZP4gENtykLg1swN6",
+        "pool": "12pbarGmYYP3WtVDi8gCs8ZL45ru2fQ4NvkYBbLvjj9N",
+        "initializer": "initialize_v2",
+        "instruction_payer": "CNFZE9Htxz1vMFcpAb2jNtWew5vTjtfaNazFmrREhzc4",
+        "creator": "CNFZE9Htxz1vMFcpAb2jNtWew5vTjtfaNazFmrREhzc4",
+        "creator_signed": true,
+        "public_mint_api_creator": "CNFZE9Htxz1vMFcpAb2jNtWew5vTjtfaNazFmrREhzc4"
+      },
+      {
+        "signature": "67ejpNbZwGfDmwQ2KR8EoTZVj2FA6djzYr1guogbAjSfDj3HFythFxNUm6YeoZaNdUAf8b1FakxZLiYmxrAAC7iw",
+        "slot": 434734236,
+        "utc": "2026-07-23T14:41:52+00:00",
+        "err": null,
+        "fee_payer": "C116zvBUWkHoMV44GgL5iiw8ukCompBeL9N6SHddoRJ7",
+        "signers": [
+          "C116zvBUWkHoMV44GgL5iiw8ukCompBeL9N6SHddoRJ7",
+          "Fv9GLTrz872cEU2Pyv2E3QdWrppJLpBrJAop8YBerobo"
+        ],
+        "fee_lamports": 10000,
+        "explorer": "https://solscan.io/tx/67ejpNbZwGfDmwQ2KR8EoTZVj2FA6djzYr1guogbAjSfDj3HFythFxNUm6YeoZaNdUAf8b1FakxZLiYmxrAAC7iw",
+        "brand": "ROBO LAUNCH",
+        "mint": "Fv9GLTrz872cEU2Pyv2E3QdWrppJLpBrJAop8YBerobo",
+        "platform": "5KfaUbyvnnWrc3REFsvV3FXFiecrZP4gENtykLg1swN6",
+        "pool": "8yMgMNRjkA967itrKCN65PcJkqQqJfuVLJnMKFw32rkq",
+        "initializer": "initialize_v2",
+        "instruction_payer": "C116zvBUWkHoMV44GgL5iiw8ukCompBeL9N6SHddoRJ7",
+        "creator": "C116zvBUWkHoMV44GgL5iiw8ukCompBeL9N6SHddoRJ7",
+        "creator_signed": true,
+        "public_mint_api_creator": "C116zvBUWkHoMV44GgL5iiw8ukCompBeL9N6SHddoRJ7"
+      },
+      {
+        "signature": "4Gr2dW7K5HJKXD9A7FhQKze8KgQAZJ96PnwTfW8NvwY2o8XXPbMfRsqaypTDuQbuJaJpPVGusTid2fhTvH5bhhvD",
+        "slot": 433386628,
+        "utc": "2026-07-17T01:32:09+00:00",
+        "err": null,
+        "fee_payer": "HXdYtiFfgxAMFGRrGnQdfW1cQ43fb34UjArDWUiZE7qz",
+        "signers": [
+          "HXdYtiFfgxAMFGRrGnQdfW1cQ43fb34UjArDWUiZE7qz",
+          "qarX3rYeSbh6kUikXEmEPepsFpcRicRUHD862irrobo"
+        ],
+        "fee_lamports": 10000,
+        "explorer": "https://solscan.io/tx/4Gr2dW7K5HJKXD9A7FhQKze8KgQAZJ96PnwTfW8NvwY2o8XXPbMfRsqaypTDuQbuJaJpPVGusTid2fhTvH5bhhvD",
+        "brand": "ROBO LAUNCH",
+        "mint": "qarX3rYeSbh6kUikXEmEPepsFpcRicRUHD862irrobo",
+        "platform": "5KfaUbyvnnWrc3REFsvV3FXFiecrZP4gENtykLg1swN6",
+        "pool": "C5Ey4BN3dQk7TDkcAh5btHd2HPBN1G9Wcgevd1fSeKKc",
+        "initializer": "initialize_v2",
+        "instruction_payer": "HXdYtiFfgxAMFGRrGnQdfW1cQ43fb34UjArDWUiZE7qz",
+        "creator": "HXdYtiFfgxAMFGRrGnQdfW1cQ43fb34UjArDWUiZE7qz",
+        "creator_signed": true,
+        "public_mint_api_creator": "HXdYtiFfgxAMFGRrGnQdfW1cQ43fb34UjArDWUiZE7qz"
+      },
+      {
+        "signature": "26TLtEiyHaD1JK54Bw3BzCVRMeYxVsRCJATew8YtqdERwuzpTzbj21SGcVDYy9VkwrZPukZ3qSh6P2XF1XwyGHxv",
+        "slot": 433147752,
+        "utc": "2026-07-15T22:10:59+00:00",
+        "err": null,
+        "fee_payer": "6pBnnVgkyW8jfM6Rz4fotrXgZDxHzU2EYKLSfdYEWV24",
+        "signers": [
+          "6pBnnVgkyW8jfM6Rz4fotrXgZDxHzU2EYKLSfdYEWV24",
+          "DhSygyvhNAMNhyBrmCb69pr5vM798zkVHzZZ6WP4robo"
+        ],
+        "fee_lamports": 10000,
+        "explorer": "https://solscan.io/tx/26TLtEiyHaD1JK54Bw3BzCVRMeYxVsRCJATew8YtqdERwuzpTzbj21SGcVDYy9VkwrZPukZ3qSh6P2XF1XwyGHxv",
+        "brand": "ROBO LAUNCH",
+        "mint": "DhSygyvhNAMNhyBrmCb69pr5vM798zkVHzZZ6WP4robo",
+        "platform": "5KfaUbyvnnWrc3REFsvV3FXFiecrZP4gENtykLg1swN6",
+        "pool": "FS2Cj2LGWfQRZUiYCYfd4igHAaFAGQfYT4gpQkQVTGU8",
+        "initializer": "initialize_v2",
+        "instruction_payer": "6pBnnVgkyW8jfM6Rz4fotrXgZDxHzU2EYKLSfdYEWV24",
+        "creator": "6pBnnVgkyW8jfM6Rz4fotrXgZDxHzU2EYKLSfdYEWV24",
+        "creator_signed": true,
+        "public_mint_api_creator": "6pBnnVgkyW8jfM6Rz4fotrXgZDxHzU2EYKLSfdYEWV24"
+      },
+      {
+        "signature": "23gi9xMQm7JJa8cCHkQU5B9bUZfju1qtuyoXwpa7GTRwFt8j7ovR26gdMUoP3HsKaASVhJi3ZP88EPbh3wZ3AgVn",
+        "slot": 433141605,
+        "utc": "2026-07-15T21:28:45+00:00",
+        "err": null,
+        "fee_payer": "6pBnnVgkyW8jfM6Rz4fotrXgZDxHzU2EYKLSfdYEWV24",
+        "signers": [
+          "6pBnnVgkyW8jfM6Rz4fotrXgZDxHzU2EYKLSfdYEWV24",
+          "ondf9ikcAqyisSDGHimEg8SvTBNyLSraaWtEBpErobo"
+        ],
+        "fee_lamports": 10000,
+        "explorer": "https://solscan.io/tx/23gi9xMQm7JJa8cCHkQU5B9bUZfju1qtuyoXwpa7GTRwFt8j7ovR26gdMUoP3HsKaASVhJi3ZP88EPbh3wZ3AgVn",
+        "brand": "ROBO LAUNCH",
+        "mint": "ondf9ikcAqyisSDGHimEg8SvTBNyLSraaWtEBpErobo",
+        "platform": "5KfaUbyvnnWrc3REFsvV3FXFiecrZP4gENtykLg1swN6",
+        "pool": "DmtZwd7vLsMpzWy3t8MpgsbZV9TsBabmp4HEj6u5itYo",
+        "initializer": "initialize_v2",
+        "instruction_payer": "6pBnnVgkyW8jfM6Rz4fotrXgZDxHzU2EYKLSfdYEWV24",
+        "creator": "6pBnnVgkyW8jfM6Rz4fotrXgZDxHzU2EYKLSfdYEWV24",
+        "creator_signed": true,
+        "public_mint_api_creator": "6pBnnVgkyW8jfM6Rz4fotrXgZDxHzU2EYKLSfdYEWV24"
+      },
+      {
+        "signature": "4rNN7mrTMV5ZrbyxUGJ1e9KgrMYPKEByMEPzTEihcNnr2eYAKr9UVbF1q9K124jft7mDGmZoqUewqyzhTe8NS3qF",
+        "slot": 409926357,
+        "utc": "2026-03-30T18:40:05+00:00",
+        "err": null,
+        "fee_payer": "7NTejJYgRfgMeA1EdADsZ9oYm1iQur7spAPrgo5iWUBD",
+        "signers": [
+          "7NTejJYgRfgMeA1EdADsZ9oYm1iQur7spAPrgo5iWUBD",
+          "DK5VJUB7stY5T4u176ABiupC2Hr35cFJqzQbdUHq3SAY"
+        ],
+        "fee_lamports": 10000,
+        "explorer": "https://solscan.io/tx/4rNN7mrTMV5ZrbyxUGJ1e9KgrMYPKEByMEPzTEihcNnr2eYAKr9UVbF1q9K124jft7mDGmZoqUewqyzhTe8NS3qF",
+        "brand": "say.fun",
+        "mint": "DK5VJUB7stY5T4u176ABiupC2Hr35cFJqzQbdUHq3SAY",
+        "platform": "7C2pWaVqHSeYZVfSoJUmNHab6UcWvfwtnoSLRrvLaanU",
+        "pool": "7orLXHBLYtAUVSDmZPsn49sfJH2aiSYTiHNM2zybWixn",
+        "initializer": "initialize_v2",
+        "instruction_payer": "7NTejJYgRfgMeA1EdADsZ9oYm1iQur7spAPrgo5iWUBD",
+        "creator": "7NTejJYgRfgMeA1EdADsZ9oYm1iQur7spAPrgo5iWUBD",
+        "creator_signed": true,
+        "public_mint_api_creator": "7NTejJYgRfgMeA1EdADsZ9oYm1iQur7spAPrgo5iWUBD"
+      },
+      {
+        "signature": "5W9SZyWX3kdewpR1DjAzbtTE6q3Zdtfk6W8iHXfHZ2cvCuDideNyDt2bvgZX2Mk3YFxUXjxGWmq3x8o27wNHbYSL",
+        "slot": 408619118,
+        "utc": "2026-03-24T20:29:13+00:00",
+        "err": null,
+        "fee_payer": "D1uGvSNBK2N42tzk215LoKkeXksgbzXn32e1eQbHdUv3",
+        "signers": [
+          "D1uGvSNBK2N42tzk215LoKkeXksgbzXn32e1eQbHdUv3",
+          "FUmhLQtwctvSR5V54nsP46PMcq5KNVAPgiG1TmzmSAY"
+        ],
+        "fee_lamports": 410000,
+        "explorer": "https://solscan.io/tx/5W9SZyWX3kdewpR1DjAzbtTE6q3Zdtfk6W8iHXfHZ2cvCuDideNyDt2bvgZX2Mk3YFxUXjxGWmq3x8o27wNHbYSL",
+        "brand": "say.fun",
+        "mint": "FUmhLQtwctvSR5V54nsP46PMcq5KNVAPgiG1TmzmSAY",
+        "platform": "7C2pWaVqHSeYZVfSoJUmNHab6UcWvfwtnoSLRrvLaanU",
+        "pool": "4D2dSUG1U5o31uxqRrEqMNsUec47umAQgU8enFusx86S",
+        "initializer": "initialize_v2",
+        "instruction_payer": "D1uGvSNBK2N42tzk215LoKkeXksgbzXn32e1eQbHdUv3",
+        "creator": "D1uGvSNBK2N42tzk215LoKkeXksgbzXn32e1eQbHdUv3",
+        "creator_signed": true,
+        "public_mint_api_creator": "D1uGvSNBK2N42tzk215LoKkeXksgbzXn32e1eQbHdUv3"
+      },
+      {
+        "signature": "hxw1rVNVxcyDzYr71ScUK7TwjNfTEstF9QnWf1ZPMNFME1B3AL2Cdk39LprxTeTBPmQ7EfrVkES2yzV5LnYPy4s",
+        "slot": 408122857,
+        "utc": "2026-03-22T14:12:43+00:00",
+        "err": null,
+        "fee_payer": "HcraVTvo6ifAJ4o415mSrRvUX8RK2b14vf5EQN1HCrU4",
+        "signers": [
+          "HcraVTvo6ifAJ4o415mSrRvUX8RK2b14vf5EQN1HCrU4",
+          "3oM956xkEJRpXCbskh94sgMjoaJsEi7PAFgWzQzqdSAY"
+        ],
+        "fee_lamports": 10000,
+        "explorer": "https://solscan.io/tx/hxw1rVNVxcyDzYr71ScUK7TwjNfTEstF9QnWf1ZPMNFME1B3AL2Cdk39LprxTeTBPmQ7EfrVkES2yzV5LnYPy4s",
+        "brand": "say.fun",
+        "mint": "3oM956xkEJRpXCbskh94sgMjoaJsEi7PAFgWzQzqdSAY",
+        "platform": "7C2pWaVqHSeYZVfSoJUmNHab6UcWvfwtnoSLRrvLaanU",
+        "pool": "A4GMuCkpzdoU3281Pinxkmgjrs9K4VwazHLTDLAikBGC",
+        "initializer": "initialize_v2",
+        "instruction_payer": "HcraVTvo6ifAJ4o415mSrRvUX8RK2b14vf5EQN1HCrU4",
+        "creator": "HcraVTvo6ifAJ4o415mSrRvUX8RK2b14vf5EQN1HCrU4",
+        "creator_signed": true,
+        "public_mint_api_creator": "HcraVTvo6ifAJ4o415mSrRvUX8RK2b14vf5EQN1HCrU4"
+      },
+      {
+        "signature": "38TGxpRK3ZNXR1C9DXE8aGy2Muwxc9AwhYGTvcXPFTenf3SsmfwWNtT7JNSoGn7uxznnDZm36kLqMQ8WDjGAieTX",
+        "slot": 407956452,
+        "utc": "2026-03-21T20:01:56+00:00",
+        "err": null,
+        "fee_payer": "8Md71xp5JD7NSfdXJwxUaTuqCgksFGgDpyQQGbRAeRq",
+        "signers": [
+          "8Md71xp5JD7NSfdXJwxUaTuqCgksFGgDpyQQGbRAeRq",
+          "5ck8pddfRQVYsiN45NoW49CKbbthSi2Wm677oMatRSAY"
+        ],
+        "fee_lamports": 10000,
+        "explorer": "https://solscan.io/tx/38TGxpRK3ZNXR1C9DXE8aGy2Muwxc9AwhYGTvcXPFTenf3SsmfwWNtT7JNSoGn7uxznnDZm36kLqMQ8WDjGAieTX",
+        "brand": "say.fun",
+        "mint": "5ck8pddfRQVYsiN45NoW49CKbbthSi2Wm677oMatRSAY",
+        "platform": "7C2pWaVqHSeYZVfSoJUmNHab6UcWvfwtnoSLRrvLaanU",
+        "pool": "H5V4GGLQG13mDcP5sAegak19rx2BJ6BJFqYvjJaCAc9V",
+        "initializer": "initialize_v2",
+        "instruction_payer": "8Md71xp5JD7NSfdXJwxUaTuqCgksFGgDpyQQGbRAeRq",
+        "creator": "8Md71xp5JD7NSfdXJwxUaTuqCgksFGgDpyQQGbRAeRq",
+        "creator_signed": true,
+        "public_mint_api_creator": "8Md71xp5JD7NSfdXJwxUaTuqCgksFGgDpyQQGbRAeRq"
+      },
+      {
+        "signature": "5FMpL6zXvETaw5j549HczvEDEj8mXx4ci6Wg7T6dcVWdQAhTPAdbfjFKhyyzYFBbb1pNhi3PkUKNdqwSpQ2atfHk",
+        "slot": 407746790,
+        "utc": "2026-03-20T21:07:31+00:00",
+        "err": null,
+        "fee_payer": "3jz3PaVUHfYbJd9pZw7AjJ4i92w4qizeVwJxhcioY1CA",
+        "signers": [
+          "3jz3PaVUHfYbJd9pZw7AjJ4i92w4qizeVwJxhcioY1CA",
+          "BiLPaXMzaMiUV8hz9fTsLdun9FCS15fURE5DTdS4XSAY"
+        ],
+        "fee_lamports": 10000,
+        "explorer": "https://solscan.io/tx/5FMpL6zXvETaw5j549HczvEDEj8mXx4ci6Wg7T6dcVWdQAhTPAdbfjFKhyyzYFBbb1pNhi3PkUKNdqwSpQ2atfHk",
+        "brand": "say.fun",
+        "mint": "BiLPaXMzaMiUV8hz9fTsLdun9FCS15fURE5DTdS4XSAY",
+        "platform": "7C2pWaVqHSeYZVfSoJUmNHab6UcWvfwtnoSLRrvLaanU",
+        "pool": "4icHtipW9ts5mFr8Rmv88Q7k1HV4KZxc1zqUE9A8t3G6",
+        "initializer": "initialize_v2",
+        "instruction_payer": "3jz3PaVUHfYbJd9pZw7AjJ4i92w4qizeVwJxhcioY1CA",
+        "creator": "3jz3PaVUHfYbJd9pZw7AjJ4i92w4qizeVwJxhcioY1CA",
+        "creator_signed": true,
+        "public_mint_api_creator": "3jz3PaVUHfYbJd9pZw7AjJ4i92w4qizeVwJxhcioY1CA"
+      },
+      {
+        "signature": "5EjZLsgNqdbCizKeF1zTCPvUTRCyJHn88GAELdUkuoH1KsmRovbEqoptC5PjH2oUdzZnzz49hES2G53cVf9Spz89",
+        "slot": 479282037,
+        "utc": "2026-12-09T05:41:24+00:00",
+        "err": null,
+        "fee_payer": "6QifH5z5F8KDdn8QKPtWmsDNLPDMhBHYTCXU5XeaEjR8",
+        "signers": [
+          "6QifH5z5F8KDdn8QKPtWmsDNLPDMhBHYTCXU5XeaEjR8",
+          "j89W62i22fRuDWcm4VtVBqXP6HCNzcgRzi73MKhmdao"
+        ],
+        "fee_lamports": 22437,
+        "explorer": "https://solscan.io/tx/5EjZLsgNqdbCizKeF1zTCPvUTRCyJHn88GAELdUkuoH1KsmRovbEqoptC5PjH2oUdzZnzz49hES2G53cVf9Spz89",
+        "brand": "daoszn.fun",
+        "mint": "j89W62i22fRuDWcm4VtVBqXP6HCNzcgRzi73MKhmdao",
+        "platform": "HyxFDYwhkCLW6iaa1xpxVtxcENPFwargnT5NXtjAy9Jb",
+        "pool": "4sAX9gNgd5rUiYswV9wjVWGGj8sooUYznDGNh9Wjz3HU",
+        "initializer": "initialize_v2",
+        "instruction_payer": "6QifH5z5F8KDdn8QKPtWmsDNLPDMhBHYTCXU5XeaEjR8",
+        "creator": "6QifH5z5F8KDdn8QKPtWmsDNLPDMhBHYTCXU5XeaEjR8",
+        "creator_signed": true,
+        "public_mint_api_creator": "6QifH5z5F8KDdn8QKPtWmsDNLPDMhBHYTCXU5XeaEjR8"
+      },
+      {
+        "signature": "3dk2N1WcDiPwpxo3y48FcaV5tQG8jtcT94Gdy1zYwovCbC2z6SoAvjGDDZLYS96zZv7jaCqkDrEfLJXm95Yy4Zn6",
+        "slot": 451984445,
+        "utc": "2026-09-30T13:56:42+00:00",
+        "err": null,
+        "fee_payer": "Et8dPTThN1EdPj4U4UboVzxz6A47ZSepFnhLXU3Zum7",
+        "signers": [
+          "Et8dPTThN1EdPj4U4UboVzxz6A47ZSepFnhLXU3Zum7",
+          "GxQSM9p28Kgoyrx82oi3xbtkK9VyoX3tMYNHWUhTxdAo"
+        ],
+        "fee_lamports": 20001,
+        "explorer": "https://solscan.io/tx/3dk2N1WcDiPwpxo3y48FcaV5tQG8jtcT94Gdy1zYwovCbC2z6SoAvjGDDZLYS96zZv7jaCqkDrEfLJXm95Yy4Zn6",
+        "brand": "daoszn.fun",
+        "mint": "GxQSM9p28Kgoyrx82oi3xbtkK9VyoX3tMYNHWUhTxdAo",
+        "platform": "HyxFDYwhkCLW6iaa1xpxVtxcENPFwargnT5NXtjAy9Jb",
+        "pool": "6sK5aozWPWAK6oAtriyrngPh98Pd3cD2ST7Z2UkFAXns",
+        "initializer": "initialize_v2",
+        "instruction_payer": "Et8dPTThN1EdPj4U4UboVzxz6A47ZSepFnhLXU3Zum7",
+        "creator": "Et8dPTThN1EdPj4U4UboVzxz6A47ZSepFnhLXU3Zum7",
+        "creator_signed": true,
+        "public_mint_api_creator": "Et8dPTThN1EdPj4U4UboVzxz6A47ZSepFnhLXU3Zum7"
+      },
+      {
+        "signature": "2VgBoThTQ1qGBDgXMh2pY3fgW9tws5PyfdWcScugU1EiZDqX6CLBJtoLcCKtVDrW8BEGCP1GGBtySEfm7BZN8Ei2",
+        "slot": 449800668,
+        "utc": "2026-09-23T19:39:38+00:00",
+        "err": null,
+        "fee_payer": "Et8dPTThN1EdPj4U4UboVzxz6A47ZSepFnhLXU3Zum7",
+        "signers": [
+          "Et8dPTThN1EdPj4U4UboVzxz6A47ZSepFnhLXU3Zum7",
+          "245APGk2uzcHKQ3891M5yDWHJdGHFw7aEhNqy4sG1dao"
+        ],
+        "fee_lamports": 20001,
+        "explorer": "https://solscan.io/tx/2VgBoThTQ1qGBDgXMh2pY3fgW9tws5PyfdWcScugU1EiZDqX6CLBJtoLcCKtVDrW8BEGCP1GGBtySEfm7BZN8Ei2",
+        "brand": "daoszn.fun",
+        "mint": "245APGk2uzcHKQ3891M5yDWHJdGHFw7aEhNqy4sG1dao",
+        "platform": "HyxFDYwhkCLW6iaa1xpxVtxcENPFwargnT5NXtjAy9Jb",
+        "pool": "srgzNfC3GFqvJrffizxRb9g3qCoeAhaT6fgbp669XPP",
+        "initializer": "initialize_v2",
+        "instruction_payer": "Et8dPTThN1EdPj4U4UboVzxz6A47ZSepFnhLXU3Zum7",
+        "creator": "Et8dPTThN1EdPj4U4UboVzxz6A47ZSepFnhLXU3Zum7",
+        "creator_signed": true,
+        "public_mint_api_creator": "Et8dPTThN1EdPj4U4UboVzxz6A47ZSepFnhLXU3Zum7"
+      },
+      {
+        "signature": "iyzxF5vwSmdEA8WtaZYWfT5AZAj9Vb2cXdoKsGxYzgVcBwpGEFcgKsqNfQQvQ68KrTtwsWtneaXw4n8KyfrgMQX",
+        "slot": 448785925,
+        "utc": "2026-09-20T16:29:36+00:00",
+        "err": null,
+        "fee_payer": "Et8dPTThN1EdPj4U4UboVzxz6A47ZSepFnhLXU3Zum7",
+        "signers": [
+          "Et8dPTThN1EdPj4U4UboVzxz6A47ZSepFnhLXU3Zum7",
+          "2PixmeL5fQR3v2jYn5ifRhZLPobU4cfG9sF5LvNgMdAo"
+        ],
+        "fee_lamports": 20001,
+        "explorer": "https://solscan.io/tx/iyzxF5vwSmdEA8WtaZYWfT5AZAj9Vb2cXdoKsGxYzgVcBwpGEFcgKsqNfQQvQ68KrTtwsWtneaXw4n8KyfrgMQX",
+        "brand": "daoszn.fun",
+        "mint": "2PixmeL5fQR3v2jYn5ifRhZLPobU4cfG9sF5LvNgMdAo",
+        "platform": "HyxFDYwhkCLW6iaa1xpxVtxcENPFwargnT5NXtjAy9Jb",
+        "pool": "CzebF34qZ9LUr18Jiz7bbmuPn7uQ1PsDeb829yUBCKYH",
+        "initializer": "initialize_v2",
+        "instruction_payer": "Et8dPTThN1EdPj4U4UboVzxz6A47ZSepFnhLXU3Zum7",
+        "creator": "Et8dPTThN1EdPj4U4UboVzxz6A47ZSepFnhLXU3Zum7",
+        "creator_signed": true,
+        "public_mint_api_creator": "Et8dPTThN1EdPj4U4UboVzxz6A47ZSepFnhLXU3Zum7"
+      },
+      {
+        "signature": "3gfoYHBh2ivVk1rbsiTbsNqLmfpc1Kz36x1GEuT7V5oE2q7nKUnumq3LoxM15CYAEATvPdPLgKw3imLirJFheuqG",
+        "slot": 443365541,
+        "utc": "2026-09-01T07:21:39+00:00",
+        "err": null,
+        "fee_payer": "EUisgNmineB4u1WA8K1UDCZMGdXjuPjwGQuZq3RtLq1d",
+        "signers": [
+          "EUisgNmineB4u1WA8K1UDCZMGdXjuPjwGQuZq3RtLq1d",
+          "HCgxkMeYqHVpdLny2JbKD9LnSNqkFfc5NLC7xEV8YdAo"
+        ],
+        "fee_lamports": 25000,
+        "explorer": "https://solscan.io/tx/3gfoYHBh2ivVk1rbsiTbsNqLmfpc1Kz36x1GEuT7V5oE2q7nKUnumq3LoxM15CYAEATvPdPLgKw3imLirJFheuqG",
+        "brand": "daoszn.fun",
+        "mint": "HCgxkMeYqHVpdLny2JbKD9LnSNqkFfc5NLC7xEV8YdAo",
+        "platform": "HyxFDYwhkCLW6iaa1xpxVtxcENPFwargnT5NXtjAy9Jb",
+        "pool": "J4Eroh1n5AbtodGRrwkM6LoHsrEGiXgrtNa5PBBrxaP9",
+        "initializer": "initialize_v2",
+        "instruction_payer": "EUisgNmineB4u1WA8K1UDCZMGdXjuPjwGQuZq3RtLq1d",
+        "creator": "EUisgNmineB4u1WA8K1UDCZMGdXjuPjwGQuZq3RtLq1d",
+        "creator_signed": true,
+        "public_mint_api_creator": "EUisgNmineB4u1WA8K1UDCZMGdXjuPjwGQuZq3RtLq1d"
+      },
+      {
+        "signature": "3a8jFfZhpqWTpBh37Z8LHuMkwm9b29sv41yrBPhBqSAvXpfTU8mZd8y95sugg98egG7aZVuh6X46gm1j3MEHzqdW",
+        "slot": 477082516,
+        "utc": "2026-12-03T19:07:33+00:00",
+        "err": null,
+        "fee_payer": "A3FxnmikWd8idkVVADYsVFvSS83zgZSASopMKqWUAKXC",
+        "signers": [
+          "A3FxnmikWd8idkVVADYsVFvSS83zgZSASopMKqWUAKXC",
+          "DGN2Y1LjPjCFv7CpgvqDMwhgnayuof5auTK7zoVSbXnG"
+        ],
+        "fee_lamports": 10000,
+        "explorer": "https://solscan.io/tx/3a8jFfZhpqWTpBh37Z8LHuMkwm9b29sv41yrBPhBqSAvXpfTU8mZd8y95sugg98egG7aZVuh6X46gm1j3MEHzqdW",
+        "brand": "DegenSafe",
+        "mint": "DGN2Y1LjPjCFv7CpgvqDMwhgnayuof5auTK7zoVSbXnG",
+        "platform": "GKLyKXb8XbvEZqif3C4ksRyYf7BP1ASQTLbRScM8oGnB",
+        "pool": "BU1vZG7kzxmQqTrXHPisDtf5ugbtrq5kJh1M5iyBE6nv",
+        "initializer": "initialize_v2",
+        "instruction_payer": "A3FxnmikWd8idkVVADYsVFvSS83zgZSASopMKqWUAKXC",
+        "creator": "A3FxnmikWd8idkVVADYsVFvSS83zgZSASopMKqWUAKXC",
+        "creator_signed": true,
+        "public_mint_api_creator": "A3FxnmikWd8idkVVADYsVFvSS83zgZSASopMKqWUAKXC"
+      },
+      {
+        "signature": "3ZzHFnUB1v9kVpebnMoDMSbQhg2uoE87igThR7qiaXf7y1LKQMQMtRpKdVeAYXNTBEeCuV9up6Ea8NDQSzYQYUSi",
+        "slot": 475634995,
+        "utc": "2026-11-30T04:55:13+00:00",
+        "err": null,
+        "fee_payer": "G4ocJrxgTKKpmAyoffbVog3WfWxMBNsKURXTMp17dwK2",
+        "signers": [
+          "G4ocJrxgTKKpmAyoffbVog3WfWxMBNsKURXTMp17dwK2",
+          "DGNfaBv8Lo1PtkCzz2o4B41Aq9Rq1WqweZMQ1CjTL7s7"
+        ],
+        "fee_lamports": 10338,
+        "explorer": "https://solscan.io/tx/3ZzHFnUB1v9kVpebnMoDMSbQhg2uoE87igThR7qiaXf7y1LKQMQMtRpKdVeAYXNTBEeCuV9up6Ea8NDQSzYQYUSi",
+        "brand": "DegenSafe",
+        "mint": "DGNfaBv8Lo1PtkCzz2o4B41Aq9Rq1WqweZMQ1CjTL7s7",
+        "platform": "GKLyKXb8XbvEZqif3C4ksRyYf7BP1ASQTLbRScM8oGnB",
+        "pool": "DSnfG7ZL7nhdhguzMo1M99k4QZwLQTVm4dWpU5MyXXKp",
+        "initializer": "initialize_v2",
+        "instruction_payer": "G4ocJrxgTKKpmAyoffbVog3WfWxMBNsKURXTMp17dwK2",
+        "creator": "G4ocJrxgTKKpmAyoffbVog3WfWxMBNsKURXTMp17dwK2",
+        "creator_signed": true,
+        "public_mint_api_creator": "G4ocJrxgTKKpmAyoffbVog3WfWxMBNsKURXTMp17dwK2"
+      },
+      {
+        "signature": "3DeFkvzFeu21AJ22gXCvftC4HtWxfXWxZXh1cnYAqLnm64rbQmiTcpJ97jSNk8LvWbz8dmfkG8CdFCKdgoE43ZDt",
+        "slot": 470994927,
+        "utc": "2026-11-18T16:04:52+00:00",
+        "err": null,
+        "fee_payer": "AfbPodebres8FYyBxoD8Xw6EYqWvonxJ4FedsVd4ZXFQ",
+        "signers": [
+          "AfbPodebres8FYyBxoD8Xw6EYqWvonxJ4FedsVd4ZXFQ",
+          "DGNygiGUQb6LSUUL1BuVxYiiqv1vQqQgA4jbMjPeAQEY"
+        ],
+        "fee_lamports": 130000,
+        "explorer": "https://solscan.io/tx/3DeFkvzFeu21AJ22gXCvftC4HtWxfXWxZXh1cnYAqLnm64rbQmiTcpJ97jSNk8LvWbz8dmfkG8CdFCKdgoE43ZDt",
+        "brand": "DegenSafe",
+        "mint": "DGNygiGUQb6LSUUL1BuVxYiiqv1vQqQgA4jbMjPeAQEY",
+        "platform": "GKLyKXb8XbvEZqif3C4ksRyYf7BP1ASQTLbRScM8oGnB",
+        "pool": "8pUNPDb36nmiq4iRLwsBaFnuL9v1PzyUjAnpe6Y5RYUJ",
+        "initializer": "initialize_v2",
+        "instruction_payer": "AfbPodebres8FYyBxoD8Xw6EYqWvonxJ4FedsVd4ZXFQ",
+        "creator": "AfbPodebres8FYyBxoD8Xw6EYqWvonxJ4FedsVd4ZXFQ",
+        "creator_signed": true,
+        "public_mint_api_creator": "AfbPodebres8FYyBxoD8Xw6EYqWvonxJ4FedsVd4ZXFQ"
+      },
+      {
+        "signature": "3ur2PJWCyKXTjt4xsWYyibSjqJ2gfjRZf8yeXRrygnkCXrC9LKafvEbYnJsEWShgoKJjQ1zJSvh1YPTh5fmkCBQ6",
+        "slot": 468559107,
+        "utc": "2026-11-12T14:29:31+00:00",
+        "err": null,
+        "fee_payer": "DuRwTzMiLnS8kygXv1ZPPqZTGELJATRpvEGv8AoL7EeD",
+        "signers": [
+          "DuRwTzMiLnS8kygXv1ZPPqZTGELJATRpvEGv8AoL7EeD",
+          "DGNG4q6n6XFr7bQxrohULjBKX3o7x7ez9c38BWU188Us"
+        ],
+        "fee_lamports": 10338,
+        "explorer": "https://solscan.io/tx/3ur2PJWCyKXTjt4xsWYyibSjqJ2gfjRZf8yeXRrygnkCXrC9LKafvEbYnJsEWShgoKJjQ1zJSvh1YPTh5fmkCBQ6",
+        "brand": "DegenSafe",
+        "mint": "DGNG4q6n6XFr7bQxrohULjBKX3o7x7ez9c38BWU188Us",
+        "platform": "GKLyKXb8XbvEZqif3C4ksRyYf7BP1ASQTLbRScM8oGnB",
+        "pool": "EVwmQd48e9TzphMm5K5VyBYiVga4n3cAwgbMzb6oFMMW",
+        "initializer": "initialize_v2",
+        "instruction_payer": "DuRwTzMiLnS8kygXv1ZPPqZTGELJATRpvEGv8AoL7EeD",
+        "creator": "DuRwTzMiLnS8kygXv1ZPPqZTGELJATRpvEGv8AoL7EeD",
+        "creator_signed": true,
+        "public_mint_api_creator": "DuRwTzMiLnS8kygXv1ZPPqZTGELJATRpvEGv8AoL7EeD"
+      },
+      {
+        "signature": "3CXLDXSGCdDZ8u4Fmeb25YXDd2Wzok3PDt8RGTykdZBd8GBeuLCJYpqr7jwdM6CffNKpzko8WugcvnkkAAGEV7Su",
+        "slot": 454281133,
+        "utc": "2026-10-07T16:48:51+00:00",
+        "err": null,
+        "fee_payer": "HmipGDeDQuzVTByPh6XEEUrpAXLvGzKKAkVcZm5K3y5K",
+        "signers": [
+          "HmipGDeDQuzVTByPh6XEEUrpAXLvGzKKAkVcZm5K3y5K",
+          "DGNoiAkQScJLjA88NfMg8v5yUEssmnzke7Jxxjk7Za9K"
+        ],
+        "fee_lamports": 85000,
+        "explorer": "https://solscan.io/tx/3CXLDXSGCdDZ8u4Fmeb25YXDd2Wzok3PDt8RGTykdZBd8GBeuLCJYpqr7jwdM6CffNKpzko8WugcvnkkAAGEV7Su",
+        "brand": "DegenSafe",
+        "mint": "DGNoiAkQScJLjA88NfMg8v5yUEssmnzke7Jxxjk7Za9K",
+        "platform": "GKLyKXb8XbvEZqif3C4ksRyYf7BP1ASQTLbRScM8oGnB",
+        "pool": "7gRJHRjcJn8u5gBr41Kk54Nvo91NTyamg68tABEUNtU6",
+        "initializer": "initialize_v2",
+        "instruction_payer": "HmipGDeDQuzVTByPh6XEEUrpAXLvGzKKAkVcZm5K3y5K",
+        "creator": "HmipGDeDQuzVTByPh6XEEUrpAXLvGzKKAkVcZm5K3y5K",
+        "creator_signed": true,
+        "public_mint_api_creator": "HmipGDeDQuzVTByPh6XEEUrpAXLvGzKKAkVcZm5K3y5K"
+      },
+      {
+        "signature": "4H8vdb8J1gvMc7LEKWaagot8EGwzT6z2ijndWobityuUtFrE7mHoYkdPoDedefabWUsKWM6aWB2mdX1Ecy6MxUD5",
+        "slot": 458676004,
+        "utc": "2026-10-19T03:00:46+00:00",
+        "err": null,
+        "fee_payer": "FxHDsjxznAUSwb2NyoH3Dothqsd3SHouNQxh8JYNen5Q",
+        "signers": [
+          "FxHDsjxznAUSwb2NyoH3Dothqsd3SHouNQxh8JYNen5Q",
+          "Br4MD1xxWqNC62fmMnu3zJdDkgrQCSCz8NSzUKDSzjjN"
+        ],
+        "fee_lamports": 10000,
+        "explorer": "https://solscan.io/tx/4H8vdb8J1gvMc7LEKWaagot8EGwzT6z2ijndWobityuUtFrE7mHoYkdPoDedefabWUsKWM6aWB2mdX1Ecy6MxUD5",
+        "brand": "1UP",
+        "mint": "Br4MD1xxWqNC62fmMnu3zJdDkgrQCSCz8NSzUKDSzjjN",
+        "platform": "Fik3rwATFhbW8sXY2bampmguK9c1SDxjkkgRKFSLDNZo",
+        "pool": "G5D5ajnk1f8kPJAEXzKwbYgqMhszddwux6UCDVJbjbdk",
+        "initializer": "initialize_v2",
+        "instruction_payer": "FxHDsjxznAUSwb2NyoH3Dothqsd3SHouNQxh8JYNen5Q",
+        "creator": "FxHDsjxznAUSwb2NyoH3Dothqsd3SHouNQxh8JYNen5Q",
+        "creator_signed": true,
+        "public_mint_api_creator": "FxHDsjxznAUSwb2NyoH3Dothqsd3SHouNQxh8JYNen5Q"
+      },
+      {
+        "signature": "z2Jjirm171SV1XnSy2To9AHH5iGbLTscgvW7prbSDZ8hZWbHwiXT5MR5TSxWgDbFCcUv7QixHBCYoVjVDXDAFmr",
+        "slot": 458444968,
+        "utc": "2026-10-18T13:04:56+00:00",
+        "err": null,
+        "fee_payer": "63R4WnVQ5iX3UqVYSBzBfg5CM6T9RKEmiaKWRGSGAV8f",
+        "signers": [
+          "63R4WnVQ5iX3UqVYSBzBfg5CM6T9RKEmiaKWRGSGAV8f",
+          "EG7pvdq4afPRMw3Tga29jb5TDYKNmMRJuvfdFtJE8JNh"
+        ],
+        "fee_lamports": 10000,
+        "explorer": "https://solscan.io/tx/z2Jjirm171SV1XnSy2To9AHH5iGbLTscgvW7prbSDZ8hZWbHwiXT5MR5TSxWgDbFCcUv7QixHBCYoVjVDXDAFmr",
+        "brand": "1UP",
+        "mint": "EG7pvdq4afPRMw3Tga29jb5TDYKNmMRJuvfdFtJE8JNh",
+        "platform": "Fik3rwATFhbW8sXY2bampmguK9c1SDxjkkgRKFSLDNZo",
+        "pool": "3QcFL89m9nZBnu4d7RDuU2H2kzEfPHiUqjpGNUVaNtbh",
+        "initializer": "initialize_v2",
+        "instruction_payer": "63R4WnVQ5iX3UqVYSBzBfg5CM6T9RKEmiaKWRGSGAV8f",
+        "creator": "63R4WnVQ5iX3UqVYSBzBfg5CM6T9RKEmiaKWRGSGAV8f",
+        "creator_signed": true,
+        "public_mint_api_creator": "63R4WnVQ5iX3UqVYSBzBfg5CM6T9RKEmiaKWRGSGAV8f"
+      },
+      {
+        "signature": "3x5tnAuHciujKVQ3boGeLLiDYSektBuHdW2hDc2vfmunGShaYmM8Ha6JepdeXVqVfiJLSWk27vyr7oxov9Wu7K8T",
+        "slot": 458444756,
+        "utc": "2026-10-18T13:04:11+00:00",
+        "err": null,
+        "fee_payer": "63R4WnVQ5iX3UqVYSBzBfg5CM6T9RKEmiaKWRGSGAV8f",
+        "signers": [
+          "63R4WnVQ5iX3UqVYSBzBfg5CM6T9RKEmiaKWRGSGAV8f",
+          "29SbZ6pHPt4RdQn2uRPZK4sHFchneUvtAeptZFQrBb3g"
+        ],
+        "fee_lamports": 10000,
+        "explorer": "https://solscan.io/tx/3x5tnAuHciujKVQ3boGeLLiDYSektBuHdW2hDc2vfmunGShaYmM8Ha6JepdeXVqVfiJLSWk27vyr7oxov9Wu7K8T",
+        "brand": "1UP",
+        "mint": "29SbZ6pHPt4RdQn2uRPZK4sHFchneUvtAeptZFQrBb3g",
+        "platform": "Fik3rwATFhbW8sXY2bampmguK9c1SDxjkkgRKFSLDNZo",
+        "pool": "7BFH5Qvbgizih5z5aFp1h4XNXAY42hi4MvkKcnBorhkh",
+        "initializer": "initialize_v2",
+        "instruction_payer": "63R4WnVQ5iX3UqVYSBzBfg5CM6T9RKEmiaKWRGSGAV8f",
+        "creator": "63R4WnVQ5iX3UqVYSBzBfg5CM6T9RKEmiaKWRGSGAV8f",
+        "creator_signed": true,
+        "public_mint_api_creator": "63R4WnVQ5iX3UqVYSBzBfg5CM6T9RKEmiaKWRGSGAV8f"
+      },
+      {
+        "signature": "3ixaoupsHo5ZcrcZDbRyboNFro1MJvqnRMfY1PB9LbG1stEaWuxUiNk3h5N4GnCX5E192HeSYbkBn9EAH9DhKLVp",
+        "slot": 378804506,
+        "utc": "2025-11-08T20:51:08+00:00",
+        "err": null,
+        "fee_payer": "3qXUzeQEhW6WBheae1WZFJCVyHZcbWacPq7JbVWgP9WE",
+        "signers": [
+          "3qXUzeQEhW6WBheae1WZFJCVyHZcbWacPq7JbVWgP9WE",
+          "FetCVigww6eAwVy2nfNHbBkT3akpBp7jLhZDy64u6csM"
+        ],
+        "fee_lamports": 10000,
+        "explorer": "https://solscan.io/tx/3ixaoupsHo5ZcrcZDbRyboNFro1MJvqnRMfY1PB9LbG1stEaWuxUiNk3h5N4GnCX5E192HeSYbkBn9EAH9DhKLVp",
+        "brand": "1UP",
+        "mint": "FetCVigww6eAwVy2nfNHbBkT3akpBp7jLhZDy64u6csM",
+        "platform": "Fik3rwATFhbW8sXY2bampmguK9c1SDxjkkgRKFSLDNZo",
+        "pool": "5oE4JANu5oHZejYwMdvVRYAqEJkwsx9joEsG8sbgFeR8",
+        "initializer": "initialize_v2",
+        "instruction_payer": "3qXUzeQEhW6WBheae1WZFJCVyHZcbWacPq7JbVWgP9WE",
+        "creator": "3qXUzeQEhW6WBheae1WZFJCVyHZcbWacPq7JbVWgP9WE",
+        "creator_signed": true,
+        "public_mint_api_creator": "3qXUzeQEhW6WBheae1WZFJCVyHZcbWacPq7JbVWgP9WE"
+      },
+      {
+        "signature": "mp95Kbd4fKzDzd27WcitdbcZQ5mWk43Uhx6SsHH3Mo4iFTWD3yieV8f1Xv8fXmhcvgMud8R3tUJHUvcePeT35Bg",
+        "slot": 378532645,
+        "utc": "2025-11-07T14:36:36+00:00",
+        "err": null,
+        "fee_payer": "3qXUzeQEhW6WBheae1WZFJCVyHZcbWacPq7JbVWgP9WE",
+        "signers": [
+          "3qXUzeQEhW6WBheae1WZFJCVyHZcbWacPq7JbVWgP9WE",
+          "4MtKcwehwqBoPANmSYUnHfpxzqUUnagP5vXPzrUCXm6B"
+        ],
+        "fee_lamports": 10000,
+        "explorer": "https://solscan.io/tx/mp95Kbd4fKzDzd27WcitdbcZQ5mWk43Uhx6SsHH3Mo4iFTWD3yieV8f1Xv8fXmhcvgMud8R3tUJHUvcePeT35Bg",
+        "brand": "1UP",
+        "mint": "4MtKcwehwqBoPANmSYUnHfpxzqUUnagP5vXPzrUCXm6B",
+        "platform": "Fik3rwATFhbW8sXY2bampmguK9c1SDxjkkgRKFSLDNZo",
+        "pool": "4fwycsRPwtGWSHWPTRonVHWzSsvdXRP8ydbAbzSJ6A9i",
+        "initializer": "initialize_v2",
+        "instruction_payer": "3qXUzeQEhW6WBheae1WZFJCVyHZcbWacPq7JbVWgP9WE",
+        "creator": "3qXUzeQEhW6WBheae1WZFJCVyHZcbWacPq7JbVWgP9WE",
+        "creator_signed": true,
+        "public_mint_api_creator": "3qXUzeQEhW6WBheae1WZFJCVyHZcbWacPq7JbVWgP9WE"
+      }
+    ]
+  },
+  "public_directory_bonk_ids": [
+    "8pCtbn9iatQ8493mDQax4xfEUjhoVBpUWYVQoRU18333",
+    "FfYek5vEz23cMkWsdJwG2oa6EphsvXSHrGpdALN4g6W1",
+    "BuM6KDpWiTcxvrpXywWFiw45R2RNH8WURdvqoTDV1BW4"
+  ],
+  "public_client_discovery_ids": [
+    "FfYek5vEz23cMkWsdJwG2oa6EphsvXSHrGpdALN4g6W1",
+    "BuM6KDpWiTcxvrpXywWFiw45R2RNH8WURdvqoTDV1BW4",
+    "82NMHVCKwehXgbXMyzL41mvv3sdkypaMCtTxvJ4CtTzm"
+  ]
 }

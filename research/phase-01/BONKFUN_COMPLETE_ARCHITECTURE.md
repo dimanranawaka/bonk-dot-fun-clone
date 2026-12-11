@@ -45,3 +45,16 @@ Arrows show observed data or value dependencies. The link from review to transac
 | Other services | BONKfun revenue dashboard, separate reward portal, trading competition and external social/chat/streaming services | **CONFIRMED BY OFFICIAL SOURCE** for public entry points. The public client references gated.chat, Kick, optional locking and competition integrations. Their presence in shipped code does not establish continuous availability or the identity of every backend operator. [BONKfun app entry](https://www.letsbonk.fun/assets/index-CgMZk6UN.js) [revenue dashboard](https://revenue.letsbonk.fun/) [bond reward pool](https://rewards.bonk.fun/) |
 
 The on-chain edge of a BONKfun-branded launch is identifiable by its LaunchLab platform account. The stronger evidence for a distinct BONKfun-dependent layer is the combination of a different executable, its account schema in the rewards client, and a signed change followed by payment to the publicly named community. [finalized mainnet evidence](ONCHAIN_EVIDENCE.json) [creator rewards view](https://www.letsbonk.fun/assets/CreatorRewardsView-D86QYzpH.js) [BUNKS team’s approval statement](https://x.com/SolBunks/status/1950478338297880984) [first BUNKS payout after assignment](https://solscan.io/tx/bwgjNxC9cf38wLDpJM7kibyVPKKMQnAJ5f8pz7TGHTbMNzQJ56wkErhL26R4D4RB9iEpUuu9rbpEj2twktMay5y)
+
+## Exposed service boundaries
+
+| Host | Observed purpose | Observation |
+|---|---|---|
+| `api.letsbonk.fun` | Wallet authentication and user/profile features | First-party client reference; message-based sessions and on-chain transaction signatures are separate. |
+| `storage.letsbonk.fun` | Media and metadata creation | Public bundle references `/upload/img` and `/upload/meta`. Public metadata samples resolve via IPFS gateway URLs. |
+| `launch.letsbonk.fun` | Transaction construction | Public client references `/launchpad/createMint`. Server implementation and normalization of migration parameters remain private. |
+| `launch-mint-v1.raydium.io` | Discovery, search, creator and pool details | Public GET examples include `/main/platforms`, `/main/configs`, `/get/list` and `/get/by/mints`. |
+| `launch-history-v1.raydium.io`, `birdeye-proxy.raydium.io` | Trading history, candles and chart integrations | Public coin view selects data paths according to market state; historical provider retention is unknown. |
+| `gated.chat`, Kick and Streamflow | Price/social, streaming and optional lock integrations | Client references establish integration points. Account-specific service contracts and operator arrangements were not observed. |
+
+**CONFIRMED BY OFFICIAL SOURCE** for client references. **NOT PUBLICLY ACCESSIBLE** for the private service implementations. [App entry](https://www.letsbonk.fun/assets/index-CgMZk6UN.js) · [Create view](https://www.letsbonk.fun/assets/CreateTokenView-Cr8UwPpM.js) · [Coin view](https://www.letsbonk.fun/assets/CoinView-WcfbBssU.js)

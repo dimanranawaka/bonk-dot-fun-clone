@@ -15,3 +15,9 @@
 
 - Added the deployed-program catalogue, historical interfaces, registration receipts and four decoded platform configurations.
 - Documented the public application and SDK boundaries, including the separate rewards program.
+
+### Beneficiaries, indexing and wallets
+
+- Recovered all four platform registrations and reconciled the public directory with the BONKfun discovery filter.
+- Verified eight signed beneficiary assignments and subsequent payments, including all 85 entries in the BUNKS reward-address history.
+- Added a 51-transaction signer comparison, external indexer checks, fee flows and ordinary-token controls.
