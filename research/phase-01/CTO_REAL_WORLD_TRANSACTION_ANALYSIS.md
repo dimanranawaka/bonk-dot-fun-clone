@@ -2,6 +2,18 @@
 
 Eleven mints have a finalized, successful BR336 beneficiary assignment and a later positive credit to the assigned wallet. Three communities explicitly describe BONKfun involvement: BUNKS, Capybara and Sleepless. BUNKS and Capybara also identify the exact assigned wallet. BELIEFLESS independently identifies its assigned treasury in a community whitepaper. The remaining cases have different levels of social and economic corroboration. Five separately attested official BONKfun decisions could not be established from public sources. [CTO case evidence](CTO_EVIDENCE.json) [BUNKS team’s approval statement](https://x.com/SolBunks/status/1950478338297880984) [Beliefless whitepaper, p. 2](https://thebelieflesscoin.com/Whitepaper.pdf#page=2)
 
+## How much public evidence identifies the community?
+
+| Public evidence | Mints | What can be attributed |
+|---|---|---|
+| Participant identifies BONKfun involvement and exact beneficiary wallet | BUNKS, Capybara | The signed payout destination matches the published community wallet. BUNKS explicitly reports approval; Capybara reports working with BONKfun and submitting the request. |
+| Participant reports completed BONKfun redirection, and chain shows a switch | Sleepless | Community participation is explicit. The post itself does not name the wallet. |
+| Community publication identifies exact treasury used on-chain | BELIEFLESS | The whitepaper wallet matches the signed assignment. The private approval correspondence was unavailable. |
+| Public community description plus signed change | MOMO, Valentine | Both communities identify a takeover and both markets have signed beneficiary routing. The reason for the particular change and the approval date are not independently documented. |
+| Economic change with weaker public attribution | Ani, CryBaby, Company/SOL, just memecoin, Friendly Takeover/USD1 | These are signed changes with payments. A DEX order, project name or unexplained setter does not identify a BONKfun review decision. |
+
+Evidence for each tier is linked in the individual case files. [Case evidence](CTO_EVIDENCE.json)
+
 ## BUNKS from launch to payment
 
 | UTC | Event and evidence |

@@ -1,7 +1,12 @@
 {
   "as_of": "2026-12-12",
+  "timezone": "Asia/Colombo",
   "phase": 1,
-  "status": "in_progress",
+  "status": "partially_complete",
+  "deliverable_status": "All 15 Markdown reports and four evidence/progress registers are present. The critical questions below remain open.",
+  "scope": "Public read-only research; repository documentation and Git publication authorized. No production implementation or protocol transactions.",
+  "architecture_decision": null,
+  "phase_2_started": false,
   "completed": [
     "Connected empty origin and verified main",
     "Pinned public SDK, program IDLs, CPMM, documentation, client build and API configurations",
@@ -16,22 +21,171 @@
     "Checked 51 distinct historical launch transactions for fee payer versus declared creator, plus the separate BUNKS beneficiary.",
     "Linked Capybara and Sleepless community statements to signed changes and subsequent payouts.",
     "Expanded all 98 Friendly Takeover USD1 reward transactions, found 64 delegated USD1 credits and measured 120,849 raw USD1 of launch-transaction creator-vault accrual.",
-    "Two actual StonkFun Token-2022 launches separate payer A from program-owned creator B; compared finalized pools and divergent Solscan/Raydium creation attribution."
+    "Two actual StonkFun Token-2022 launches separate payer A from program-owned creator B; compared finalized pools and divergent Solscan/Raydium creation attribution.",
+    "Completed the feature parity matrix, the A/B/C/D architecture assessment, authority review, 20-question summary and owner-review roadmap."
   ],
-  "sources_examined": "SOURCE_REGISTRY.json",
+  "sources_examined": {
+    "register": "SOURCE_REGISTRY.json",
+    "entries": 241,
+    "method": "Read-only public HTTP GET, published code/releases, finalized mainnet RPC and public explorer or participant testimony. ProgramData snapshots contain header bytes only."
+  },
+  "evidence_coverage": {
+    "individual_account_snapshots": 98,
+    "branded_platform_registrations": 4,
+    "verified_loader_receipts": 31,
+    "launchlab_idl_december_instruction_entries": 29,
+    "core_branded_launches": 13,
+    "same_payer_creator_comparison_distinct_signatures": 51,
+    "external_positive_split_payer_launches": 2,
+    "reward_recipient_case_mints": 11,
+    "communities_explicitly_reporting_bonkfun_involvement": [
+      "BUNKS",
+      "Capybara",
+      "Sleepless"
+    ],
+    "additional_wallet_matched_community_treasury": "BELIEFLESS",
+    "delegated_record_snapshot_slot": 480360343,
+    "delegated_records": 507,
+    "distinct_delegate_wallets": 484,
+    "fully_expanded_reward_histories": {
+      "BUNKS": 85,
+      "Friendly Takeover USD1": 98
+    }
+  },
   "confirmed_discoveries": [
-    "Public listing includes three entries named letsbonk.fun",
-    "BONKfun client includes BONK-branded services and Raydium services",
-    "August 2025 announcement distinguishes creator and CTO team rewards",
-    "BONKfun reward UI reads a distinct deployed program",
-    "BUNKS retains the original LaunchLab creator after the reward delegate instruction"
+    "Validated four branded platform registrations; the public Raydium list and BONKfun UI each identify three with an intersection of two.",
+    "BR336 is a separate upgradeable Solana rewards program; 11 case mints have a signed beneficiary change and later positive credit.",
+    "BUNKS originally paid its historical creator, then paid the publicly named community wallet after a one-byte signed assignment. Capybara’s announced multisig matches its delegate; Sleepless separately described its change.",
+    "Two actual StonkFun CPI initializations demonstrate distinct paying/signing A and program-owned, non-transaction-signing B as PoolState.creator. Raydium and Solscan show different creator fields for the same mint.",
+    "A later USD1 mint accrued 120849 raw quote units to the original creator vault at launch, later reassigned the BR336 delegate, and made 64 positive USD1 credits to that delegate.",
+    "Current Raydium and historical BONKfun fee arrangements depend on pool generation, quote asset, rights and the effective configuration."
   ],
   "unsuccessful_attempts": [
-    "Direct X page unavailable in web reader. Retrieved public posts by status ID using a syndication mirror."
+    "Several exact provider pages returned generic HTML, HTTP 403/404, or omitted a token-specific creation field. Axiom and Birdeye BUNKS creator/beneficiary derivations remain unverified.",
+    "An archived December 2025 applicant poll and approval post did not identify a mint in their text. Public image display could not be verified; this lead is excluded from case counts.",
+    "Public sources did not establish five separately attested, named BONKfun approval decisions, current eligibility/rejection or a documented reversal.",
+    "Standard finalized RPC supplies current account bytes and historical transaction metadata, not archived arbitrary before/after account images.",
+    "A full August 2025 dual-reward volume-period reconciliation or an economic pre-graduation CTO was not recovered.",
+    "No split-at-genesis example was found in the dedicated BONKfun comparison. The external StonkFun proof concerns a program-owned beneficiary and cannot establish a human attribution or consent."
+  ],
+  "outstanding_questions": [
+    {
+      "id": "Q1",
+      "topic": "Current CTO intake and decision criteria",
+      "priority": "critical"
+    },
+    {
+      "id": "Q2",
+      "topic": "Coverage of named public approval decisions",
+      "priority": "critical"
+    },
+    {
+      "id": "Q3",
+      "topic": "August cohort dual-reward amounts and funding",
+      "priority": "critical"
+    },
+    {
+      "id": "Q4",
+      "topic": "Pre-graduation CTO economics",
+      "priority": "critical"
+    },
+    {
+      "id": "Q5",
+      "topic": "Reversal and appeal",
+      "priority": "open"
+    },
+    {
+      "id": "Q6",
+      "topic": "BR336 roles, versions and audit",
+      "priority": "open"
+    },
+    {
+      "id": "Q7",
+      "topic": "BONKfun-specific human A/B split at initialization",
+      "priority": "open"
+    },
+    {
+      "id": "Q8",
+      "topic": "Provider attribution and branded integration",
+      "priority": "open"
+    },
+    {
+      "id": "Q9",
+      "topic": "Historical account-write archives",
+      "priority": "open"
+    },
+    {
+      "id": "Q10",
+      "topic": "Private infrastructure",
+      "priority": "open"
+    },
+    {
+      "id": "Q11",
+      "topic": "Future dated upgrade and current demo compatibility",
+      "priority": "open"
+    },
+    {
+      "id": "Q12",
+      "topic": "Treasury / reserve reconciliation",
+      "priority": "open"
+    }
   ],
   "next_steps": [
-    "Publish the research/architecture review package and precise open questions.",
-    "Run repository verification and compare local and live GitHub hashes."
+    "Start with UNRESOLVED_QUESTIONS.md Q1–Q4. Seek a dated public policy or operator-attributable decision tied to a mint whose BR336 setter and first payout are known.",
+    "Reconcile one August 2025 meme-config token across initial creator, destination CPMM pool, LP Fee Key, community wallet, volume interval and effective fees. Reuse existing genesis and migration data.",
+    "For pre-graduation behavior, find an authorization and actual settlement while LaunchLab status is 0. Record effective slot and refund/deferral handling.",
+    "Use a publicly documented, owner-attributable BONKfun-sponsored genesis to extend the StonkFun signer proof to the branded route. Preserve third-party label differences.",
+    "Owner reviews the matrix, options and evidence gaps before deciding whether Phase 2 starts."
   ],
-  "architecture_decision": null
+  "resume_files": [
+    "PHASE_1_EXECUTIVE_SUMMARY.md",
+    "UNRESOLVED_QUESTIONS.md",
+    "CTO_REAL_WORLD_TRANSACTION_ANALYSIS.md",
+    "CTO_EVIDENCE.json",
+    "ONCHAIN_EVIDENCE.json",
+    "SOURCE_REGISTRY.json"
+  ],
+  "repository": {
+    "remote": "https://github.com/dimanranawaka/bonk-dot-fun-clone.git",
+    "branch": "main",
+    "prior_pushed_checkpoints": [
+      {
+        "commit": "7f0a4496cd3e038dd0623bb51fcf45c8e88bb796",
+        "description": "Document Phase 1 source baseline and research checkpoints"
+      },
+      {
+        "commit": "2df2f237a806f8f7d0ddb458959613904d9fd5d7",
+        "description": "Trace BONKfun reward delegation and capture finalized launch accounts"
+      },
+      {
+        "commit": "b62d45b1883fd06294ef097017ac211b52d9728f",
+        "description": "Document deployed LaunchLab interfaces and BONKfun platform configurations"
+      },
+      {
+        "commit": "23a98ec250cc7a934919e3eef954b4c2c3983ea3",
+        "description": "Verify eight reward delegations and document creator attribution and fee flows"
+      },
+      {
+        "commit": "977f3a339441cfd86c34f58be70e74e1bbb2c0af",
+        "description": "Corroborate community reward claims and reconcile the USD1 fee ledger"
+      },
+      {
+        "commit": "3956951308b6df0c7d39588d2b0eca2b3803f83a",
+        "description": "Prove split-payer LaunchLab creation and compare indexer attribution"
+      }
+    ],
+    "delivery_commit_lookup": "The delivery commit is the Git commit containing this register; compare git rev-parse HEAD with git ls-remote --heads origin main."
+  },
+  "validation": {
+    "phase_directory_deliverables": 19,
+    "review_questions_answered": 20,
+    "architecture_and_fee_flow_diagrams": 3,
+    "evidence_checks": [
+      "SHA-256 and length of all captured account bytes and 507 delegate records",
+      "Base58 public key and signature lengths, registered admin/PDA derivation for all four BONKfun platform accounts and seeds for all sampled global configs",
+      "Per-case signed assignment, unchanged launch creator, graduated pool, and positive following credit",
+      "Chronological uniqueness of both complete transaction ledgers, raw USD1 balance delta and provider fields for the split-payer case"
+    ],
+    "final_commit_and_push": "Obtain the containing commit hash from Git; the delivery response records a direct local/live-GitHub comparison."
+  }
 }

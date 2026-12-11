@@ -33,3 +33,9 @@
 - Confirmed two genuine StonkFun LaunchLab deployments with a separate, unsigned, program-owned creator.
 - Matched Raydium’s recorded creator and Solscan’s distinct genesis payer for the same successful creation transaction.
 - Added the October CPMM loader receipt and Token-2022 base-mint initialization evidence.
+
+### Phase 1 review package
+
+- Completed all 19 Phase 1 research deliverables and indexed them in the README.
+- Published the feature inventory, four architecture alternatives, authority review, proposed Phase 2 roadmap and answers to all twenty review questions.
+- Preserved all 507 delegated record snapshots and documented the read-only follow-up tests for critical open mechanisms. Phase 1 is partially complete pending stronger public evidence.

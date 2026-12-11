@@ -405,6 +405,52 @@
       "response_sha256": "abf61a57ec0b549507b39fd2823452c28dc5c57053b32353d925ac0e15780a65"
     },
     {
+      "id": "public-bonding-guide.md",
+      "url": "https://docs.raydium.io/products/launchlab/bonding-curve",
+      "accessed_date": "2026-12-12",
+      "kind": "Public documentation, repository or API checked directly",
+      "retrieval": "HTTP success",
+      "bytes": 311680,
+      "response_sha256": "7faab2560976c63cb57cfcee13ab5ac1bdfaef449e1c2002c8dbebb432a09585"
+    },
+    {
+      "id": "public-idl-guide.md",
+      "url": "https://docs.raydium.io/reference/idl/launchlab",
+      "accessed_date": "2026-12-12",
+      "kind": "Public documentation, repository or API checked directly",
+      "retrieval": "HTTP success",
+      "bytes": 221274,
+      "response_sha256": "99ca28286f4fceef1cd0e91d4b3bf519188b0639df4260c42db79bdd3791a21a"
+    },
+    {
+      "id": "unofficial-pinned.html",
+      "url": "https://github.com/artgas1/LetsbonkSDK/tree/e9e1e0bf685f016d0905ff2304e539729a8c5302",
+      "accessed_date": "2026-12-12",
+      "kind": "Public documentation, repository or API checked directly",
+      "retrieval": "HTTP success",
+      "bytes": 279798,
+      "response_sha256": "299c10a2049e690a31cab623b9ee9bf3afcbf9f9be49af66109f03d115ebbfca",
+      "commit": "e9e1e0bf685f016d0905ff2304e539729a8c5302"
+    },
+    {
+      "id": "public-sdk-pr.html",
+      "url": "https://github.com/raydium-io/raydium-sdk-V2/pull/170",
+      "accessed_date": "2026-12-12",
+      "kind": "Public documentation, repository or API checked directly",
+      "retrieval": "HTTP success",
+      "bytes": 244619,
+      "response_sha256": "4f3c8f2e6d4159cff0bc78822a1ac7ffe5896553e7d59485563a11d02c08c695"
+    },
+    {
+      "id": "bunks-mint-api-single.json",
+      "url": "https://launch-mint-v1.raydium.io/get/by/mints?ids=67Gcb2zHQZKAv7kLXhNkDQRvP6MYW6MZRAcahKjybonk",
+      "accessed_date": "2026-12-12",
+      "kind": "Public documentation, repository or API checked directly",
+      "retrieval": "HTTP success",
+      "bytes": 3166,
+      "response_sha256": "67377a4b5e5421f3c8690607819bbede3c6d39992d4a723f41c2bba3881e34a8"
+    },
+    {
       "id": "ref-c773e9417c",
       "url": "https://alphagrowth.io/ko/spaces/looks-good-send-it-bonk-szn-ep-39-w-momo",
       "accessed_date": "2026-12-12",

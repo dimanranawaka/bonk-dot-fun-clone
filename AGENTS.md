@@ -7,3 +7,7 @@ Phase 1 permits public reads, local analysis, diagrams and documentation. Use re
 Classify findings with the evidence labels in the research brief, pin source dates and commits, and distinguish declarations in an interface from observed behavior. Record unknowns explicitly. Preserve historical deployer, pool creator, metadata authority, beneficiary and community representative as distinct identities.
 
 At each significant milestone, update the README, changelog and progress as applicable, commit descriptive changes and verify the push to the specified GitHub origin.
+
+## Resuming the Phase 1 evidence review
+
+Read the executive summary, progress register and unresolved questions before collecting more data. The evidence registers include capture slots, raw bytes, signed transactions and separate confidence grades for community testimony and economic assignments. The project remote is `https://github.com/dimanranawaka/bonk-dot-fun-clone.git`. Verify synchronization against the live branch at research milestones and preserve all existing commits.
