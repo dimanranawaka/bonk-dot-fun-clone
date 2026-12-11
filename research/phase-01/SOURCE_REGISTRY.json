@@ -378,6 +378,33 @@
       "response_sha256": "0d6e434065afa6880a14d0ee10539aafa8791c34f21dde63a4e80ecda02df7c5"
     },
     {
+      "id": "split-rays.json",
+      "url": "https://launch-mint-v1.raydium.io/get/by/mints?ids=9uKKRcc5KbdrnG3Ap3QTSu7y7EHbZx8281AnsoJ9eRN2,EN3TwsNSVK16RZ1jpnU41DQuUagAqqjv5xhu6VAFYozE",
+      "accessed_date": "2026-12-12",
+      "kind": "Public API or explorer cross-check",
+      "retrieval": "HTTP success",
+      "bytes": 5717,
+      "response_sha256": "35faf01429ce3c3a98fb7aa62c6d083248163798596d2170065759cc4b17b09f"
+    },
+    {
+      "id": "split-explorer-4.html",
+      "url": "https://solscan.io/token/9uKKRcc5KbdrnG3Ap3QTSu7y7EHbZx8281AnsoJ9eRN2",
+      "accessed_date": "2026-12-12",
+      "kind": "Public API or explorer cross-check",
+      "retrieval": "HTTP success",
+      "bytes": 136067,
+      "response_sha256": "63dde14847ec62443190429a26c4c94d650cc3e08c2b1bf8bcf7a7a12ed9e729"
+    },
+    {
+      "id": "split-explorer-5.html",
+      "url": "https://solscan.io/token/EN3TwsNSVK16RZ1jpnU41DQuUagAqqjv5xhu6VAFYozE",
+      "accessed_date": "2026-12-12",
+      "kind": "Public API or explorer cross-check",
+      "retrieval": "HTTP success",
+      "bytes": 43826,
+      "response_sha256": "abf61a57ec0b549507b39fd2823452c28dc5c57053b32353d925ac0e15780a65"
+    },
+    {
       "id": "ref-c773e9417c",
       "url": "https://alphagrowth.io/ko/spaces/looks-good-send-it-bonk-szn-ep-39-w-momo",
       "accessed_date": "2026-12-12",

@@ -27,3 +27,9 @@
 - Matched the Capybara multisig and the Sleepless beneficiary change to public community statements and finalized payments.
 - Added a full 98-receipt USD1 ledger and quantified launch-transaction accrual to the original creator’s native Raydium fee vault.
 - Recorded eleven successful recipient changes and differentiated operator participation, independent community evidence and economic-only observations.
+
+### Split-payer deployment evidence
+
+- Confirmed two genuine StonkFun LaunchLab deployments with a separate, unsigned, program-owned creator.
+- Matched Raydium’s recorded creator and Solscan’s distinct genesis payer for the same successful creation transaction.
+- Added the October CPMM loader receipt and Token-2022 base-mint initialization evidence.

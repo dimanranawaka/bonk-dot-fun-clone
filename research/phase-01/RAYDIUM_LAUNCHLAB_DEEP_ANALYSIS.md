@@ -95,3 +95,9 @@ Fields are in serialization order after the eight-byte discriminator. Arrays sho
 | VestingRecord | 6af3ddcde67e5553 | epoch u64, pool pubkey, beneficiary pubkey, claimed_amount u64, token_share_amount u64, padding u64[8] |
 
 Events in this interface include ClaimVestedEvent, CreateVestingEvent, DustFinalizedEvent, PoolCreateEvent, TradeEvent. The IDL specifies 32 program errors. Logs, emitted events and RPC account ownership can be cross-checked at the transaction slot. [Published interface history](https://docs.raydium.io/reference/idl/launchlab)
+
+## Observed upgrade and token-standard boundaries
+
+**CONFIRMED ON-CHAIN**. The CPMM loader receipt at slot 463522946 matches the latest deployment slot in its header and contains an actual program upgrade. LaunchLab loader events include August 17 and 24, September 2 and 11, and December 7. A documentation date and a deployment date should be recorded separately; the public ledger alone does not map every Git change to a unique binary. [CPMM upgrade](https://solscan.io/tx/3uC1smBDLJumaqjLcHJ6Hht73xLK76Jq4a5fsZpU4QEQmsdZYo5gnnhmAu2jTh1Cb2NsdCV2eVLhKA1epZ22f8uY) · [Loader event table](ONCHAIN_EVIDENCE.json)
+
+**CONFIRMED ON-CHAIN**. In both positive StonkFun comparisons the public transaction invoked LaunchLab via CPI, and the token program initialized a Token-2022 mint and metadata pointer. This is deployed compatibility evidence for the base token, independent of whether a BONKfun UI offers that launch configuration. [First launch](https://solscan.io/tx/2sXZiB6UeSJv9JVMHhCdtRh9LMQB7iLGo7jPDPELbHfcuu3zMxwvmz3yaL4UYgp5XJww6esaiwj5nmkZiQKbkALV) · [Second launch](https://solscan.io/tx/34gpGbx56gTaX1YZuu4QQikvFy9sfQZWQnK2SipqtR5i3ej7ZBRYzWNqSMvfmAN5WZs8wBUT3EgwGdwT4pXVjaAB) · [Solscan creator field](https://solscan.io/token/9uKKRcc5KbdrnG3Ap3QTSu7y7EHbZx8281AnsoJ9eRN2) · [Raw accounts and indexer fields](ONCHAIN_EVIDENCE.json)

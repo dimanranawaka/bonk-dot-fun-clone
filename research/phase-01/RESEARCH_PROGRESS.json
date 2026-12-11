@@ -15,7 +15,8 @@
     "Expanded all 85 BUNKS reward-record transactions; verified signed assignments and following receipts for seven further mints.",
     "Checked 51 distinct historical launch transactions for fee payer versus declared creator, plus the separate BUNKS beneficiary.",
     "Linked Capybara and Sleepless community statements to signed changes and subsequent payouts.",
-    "Expanded all 98 Friendly Takeover USD1 reward transactions, found 64 delegated USD1 credits and measured 120,849 raw USD1 of launch-transaction creator-vault accrual."
+    "Expanded all 98 Friendly Takeover USD1 reward transactions, found 64 delegated USD1 credits and measured 120,849 raw USD1 of launch-transaction creator-vault accrual.",
+    "Two actual StonkFun Token-2022 launches separate payer A from program-owned creator B; compared finalized pools and divergent Solscan/Raydium creation attribution."
   ],
   "sources_examined": "SOURCE_REGISTRY.json",
   "confirmed_discoveries": [

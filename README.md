@@ -7,3 +7,5 @@ The [research progress register](research/phase-01/RESEARCH_PROGRESS.json) recor
 The [finalized account and transaction evidence](research/phase-01/ONCHAIN_EVIDENCE.json) and [CTO case evidence](research/phase-01/CTO_EVIDENCE.json) include the BUNKS delegation and its matching public wallet.
 
 Read the [system map](research/phase-01/BONKFUN_COMPLETE_ARCHITECTURE.md), [signed takeover cases](research/phase-01/CTO_REAL_WORLD_TRANSACTION_ANALYSIS.md) and [wallet-role analysis](research/phase-01/CREATOR_AND_WALLET_ROLE_ANALYSIS.md) for the current findings.
+
+Two [split-payer launches](research/phase-01/CREATOR_AND_WALLET_ROLE_ANALYSIS.md) demonstrate separate execution and creator attribution on mainnet. The [indexer comparison](research/phase-01/CREATOR_ATTRIBUTION_AND_INDEXING.md) shows how Raydium and Solscan labeled the same transaction.
