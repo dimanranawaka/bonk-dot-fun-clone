@@ -58,3 +58,5 @@ The on-chain edge of a BONKfun-branded launch is identifiable by its LaunchLab p
 | `gated.chat`, Kick and Streamflow | Price/social, streaming and optional lock integrations | Client references establish integration points. Account-specific service contracts and operator arrangements were not observed. |
 
 **CONFIRMED BY OFFICIAL SOURCE** for client references. **NOT PUBLICLY ACCESSIBLE** for the private service implementations. [App entry](https://www.letsbonk.fun/assets/index-CgMZk6UN.js) · [Create view](https://www.letsbonk.fun/assets/CreateTokenView-Cr8UwPpM.js) · [Coin view](https://www.letsbonk.fun/assets/CoinView-WcfbBssU.js)
+
+**CONFIRMED BY OFFICIAL SOURCE** for the attributed developer statement. Graphite Protocol describes building technology for BONKfun and overhauling post-migration claims so new USD1 launches could settle on the quote side. The FTO receipts demonstrate that collection path. Attribution of any specific program upgrade key to a company or individual remains unverified. [Graphite developer statement](https://site.twstalker.com/GraphiteProto) · [USD1 fee evidence](FEE_AND_REWARD_LIFECYCLE.md)

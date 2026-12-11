@@ -86,7 +86,7 @@
     "community_contact_notice": "https://x.com/SolBunks/status/1948997779340050444",
     "evidence_class": "SUPPORTED BY TRANSACTION EVIDENCE"
   },
-  "notes": "Eight finalized beneficiary assignments. Public community evidence ranges from wallet-matched approval testimony to no public explanation. An on-chain setter proves authorization by this deployed program in that transaction.",
+  "notes": "Eleven mints with finalized beneficiary assignments and subsequent credits, including ten SOL markets and one USD1 case. Evidence of formal community review is graded in each case. BUNKS and the USD1 case include every surfaced reward-address transaction.",
   "cases": {
     "bunks": {
       "name": "Bunks",
@@ -3840,6 +3840,1370 @@
         "source": "https://api.dexscreener.com/orders/v1/solana/4daoTLufDmV3ods48Zh8rymaZKBLtgEvuH9qALYLbonk",
         "community_orders": []
       }
+    },
+    "friendly_takeover_usd1": {
+      "name": "Friendly Takeover",
+      "symbol": "FTO",
+      "mint": "CgryN6PvwKpzXH2NULHYDeLdWvnfcULsa9zRnAzsbonk",
+      "deployment": {
+        "signature": "B3E9hTQUaQyCF3aRkLsV6JrWNQ2TLexYwYeXbFaVB8kKgCSjc4v8tB7ANSVjjDUR22FqUjrAjtyEwT9DtgfDA2p",
+        "slot": 403124491,
+        "utc": "2026-02-27T19:15:07+00:00",
+        "err": null,
+        "fee_payer": "F5Ue6NKAZwRqhHjRN3u6feLdEuuXqV2q6bhMuaB9w1Jk",
+        "signers": [
+          "F5Ue6NKAZwRqhHjRN3u6feLdEuuXqV2q6bhMuaB9w1Jk",
+          "CgryN6PvwKpzXH2NULHYDeLdWvnfcULsa9zRnAzsbonk"
+        ],
+        "fee_lamports": 10000,
+        "explorer": "https://solscan.io/tx/B3E9hTQUaQyCF3aRkLsV6JrWNQ2TLexYwYeXbFaVB8kKgCSjc4v8tB7ANSVjjDUR22FqUjrAjtyEwT9DtgfDA2p",
+        "version": 0,
+        "launch_instruction": "4399af27da102620",
+        "instruction_payer": "F5Ue6NKAZwRqhHjRN3u6feLdEuuXqV2q6bhMuaB9w1Jk",
+        "creator": "F5Ue6NKAZwRqhHjRN3u6feLdEuuXqV2q6bhMuaB9w1Jk",
+        "global_config": "EPiZbnrThjyLnoQ6QQzkxeFqyL5uyg9RzNHHAudUPxBz",
+        "platform": "82NMHVCKwehXgbXMyzL41mvv3sdkypaMCtTxvJ4CtTzm",
+        "pool": "Ax8kLpoVyZsrChv6ng4TVLqPMiJs6SXxZQHPwTcHuCLR",
+        "mint": "CgryN6PvwKpzXH2NULHYDeLdWvnfcULsa9zRnAzsbonk",
+        "quote_mint": "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB"
+      },
+      "reward_account": {
+        "address": "2c2DzbrCy2KawKCvYsmz6AS44tXujmApamhatVEkdW9y",
+        "platform": "82NMHVCKwehXgbXMyzL41mvv3sdkypaMCtTxvJ4CtTzm",
+        "cp_pool": "DocNy8vwmWa1PuqLC5dPXythKFdNm2SsU7LC1Pjo6Sqb",
+        "mint_a": "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB",
+        "mint_b": "CgryN6PvwKpzXH2NULHYDeLdWvnfcULsa9zRnAzsbonk",
+        "delegate": "GFBr2Gcn185ApwYmMA4eYwegd7sS9ogcHo1r5wTNXDqk",
+        "created": 1772219892,
+        "updated": 1777017618,
+        "claimed_a": 204545157,
+        "claimed_b": 0,
+        "total_sol_claimed_raw": 204545157
+      },
+      "reward_history": {
+        "signature_count": 98,
+        "earliest_utc": "2026-02-27T19:18:12+00:00",
+        "latest_utc": "2026-05-28T10:36:30+00:00",
+        "first_record_activity": {
+          "signature": "2eUUp9yWM9M4X73Jz3v2bYDzBcHV4uAdNis9zZj1UFH35bN6fMcGKGrHGReZWuP11csFvw2GjaYo7RrB7bs27NnY",
+          "slot": 403124954,
+          "utc": "2026-02-27T19:18:12+00:00",
+          "err": null,
+          "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+          "signers": [
+            "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+          ],
+          "fee_lamports": 185000,
+          "explorer": "https://solscan.io/tx/2eUUp9yWM9M4X73Jz3v2bYDzBcHV4uAdNis9zZj1UFH35bN6fMcGKGrHGReZWuP11csFvw2GjaYo7RrB7bs27NnY",
+          "reward_instruction_hex": [
+            "04"
+          ],
+          "original_wallet_delta": {
+            "mentioned": true,
+            "native_lamports_net": 0,
+            "token_net_raw_by_mint": {
+              "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 37476501
+            }
+          },
+          "delegate_wallet_delta": {
+            "mentioned": false,
+            "native_lamports_net": 0,
+            "token_net_raw_by_mint": {}
+          }
+        },
+        "previous_record_activity": {
+          "signature": "5AgDH7GjWq8C7A8sCk1iXi2BHcQtvXYGXV5LEmFndBc8MGyjovxSTksibQMdELkkUi64oLJic29JiXGgLes7NSkZ",
+          "slot": 403138694,
+          "utc": "2026-02-27T20:48:11+00:00",
+          "err": null,
+          "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+          "signers": [
+            "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+          ],
+          "fee_lamports": 185000,
+          "explorer": "https://solscan.io/tx/5AgDH7GjWq8C7A8sCk1iXi2BHcQtvXYGXV5LEmFndBc8MGyjovxSTksibQMdELkkUi64oLJic29JiXGgLes7NSkZ",
+          "reward_instruction_hex": [
+            "04"
+          ],
+          "original_wallet_delta": {
+            "mentioned": true,
+            "native_lamports_net": 0,
+            "token_net_raw_by_mint": {
+              "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 410920
+            }
+          },
+          "delegate_wallet_delta": {
+            "mentioned": false,
+            "native_lamports_net": 0,
+            "token_net_raw_by_mint": {}
+          }
+        },
+        "assignment": {
+          "signature": "4Umnzx36HSMJcasmQxbGfsxiaKjU1Ntzf6f5pnnPAjAmULeJbtUtCnVAPtSfTuysJ7itruc5mFR9i8EGC5dFmEoG",
+          "slot": 403138993,
+          "utc": "2026-02-27T20:50:08+00:00",
+          "err": null,
+          "fee_payer": "7kMsDfcbAntBYhBAP7u7ho1vYQgxYRMnAo39zsoRsZFB",
+          "signers": [
+            "7kMsDfcbAntBYhBAP7u7ho1vYQgxYRMnAo39zsoRsZFB"
+          ],
+          "fee_lamports": 12500,
+          "explorer": "https://solscan.io/tx/4Umnzx36HSMJcasmQxbGfsxiaKjU1Ntzf6f5pnnPAjAmULeJbtUtCnVAPtSfTuysJ7itruc5mFR9i8EGC5dFmEoG",
+          "reward_instruction_hex": [
+            "01"
+          ],
+          "original_wallet_delta": {
+            "mentioned": false,
+            "native_lamports_net": 0,
+            "token_net_raw_by_mint": {}
+          },
+          "delegate_wallet_delta": {
+            "mentioned": true,
+            "native_lamports_net": 0,
+            "token_net_raw_by_mint": {}
+          },
+          "reward_instruction_accounts": [
+            [
+              {
+                "address": "7kMsDfcbAntBYhBAP7u7ho1vYQgxYRMnAo39zsoRsZFB",
+                "signer": true,
+                "writable": true
+              },
+              {
+                "address": "Ax8kLpoVyZsrChv6ng4TVLqPMiJs6SXxZQHPwTcHuCLR",
+                "signer": false,
+                "writable": false
+              },
+              {
+                "address": "DocNy8vwmWa1PuqLC5dPXythKFdNm2SsU7LC1Pjo6Sqb",
+                "signer": false,
+                "writable": false
+              },
+              {
+                "address": "2c2DzbrCy2KawKCvYsmz6AS44tXujmApamhatVEkdW9y",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "11111111111111111111111111111111",
+                "signer": false,
+                "writable": false
+              },
+              {
+                "address": "GFBr2Gcn185ApwYmMA4eYwegd7sS9ogcHo1r5wTNXDqk",
+                "signer": false,
+                "writable": false
+              }
+            ]
+          ],
+          "invoked_programs": [
+            "BR336QJpcFE9a5DEnMSmjG3kNPzto4fyp32xdjZFAVTx",
+            "ComputeBudget111111111111111111111111111111"
+          ],
+          "selected_logs": []
+        },
+        "next_record_activity": {
+          "signature": "bv4naWxmW43U3Rd71Sgxi9LX7NF1xyyDdG5V9aMoQJmT8MX9VrCHnXanHMWERj4DWT6rmAZxUxPzZC11xKkPPfn",
+          "slot": 403139153,
+          "utc": "2026-02-27T20:51:11+00:00",
+          "err": null,
+          "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+          "signers": [
+            "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+          ],
+          "fee_lamports": 185000,
+          "explorer": "https://solscan.io/tx/bv4naWxmW43U3Rd71Sgxi9LX7NF1xyyDdG5V9aMoQJmT8MX9VrCHnXanHMWERj4DWT6rmAZxUxPzZC11xKkPPfn",
+          "reward_instruction_hex": [
+            "04"
+          ],
+          "original_wallet_delta": {
+            "mentioned": false,
+            "native_lamports_net": 0,
+            "token_net_raw_by_mint": {}
+          },
+          "delegate_wallet_delta": {
+            "mentioned": true,
+            "native_lamports_net": 0,
+            "token_net_raw_by_mint": {
+              "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 294845
+            }
+          }
+        },
+        "latest_collection": {
+          "signature": "5C3tt4exADGTni7dYHu36wYkGsGTncqRCA1eTu5v98Pzwg6186qK6Cfez1VLCRDh1UNbZdiQHmGA5Bcri5Kt9aKd",
+          "slot": 415305454,
+          "utc": "2026-04-24T08:00:18+00:00",
+          "err": null,
+          "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+          "signers": [
+            "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+          ],
+          "fee_lamports": 185000,
+          "explorer": "https://solscan.io/tx/5C3tt4exADGTni7dYHu36wYkGsGTncqRCA1eTu5v98Pzwg6186qK6Cfez1VLCRDh1UNbZdiQHmGA5Bcri5Kt9aKd",
+          "reward_instruction_hex": [
+            "04"
+          ],
+          "original_wallet_delta": {
+            "mentioned": false,
+            "native_lamports_net": 0,
+            "token_net_raw_by_mint": {}
+          },
+          "delegate_wallet_delta": {
+            "mentioned": true,
+            "native_lamports_net": 0,
+            "token_net_raw_by_mint": {
+              "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 1177956
+            }
+          },
+          "reward_instruction_accounts": [
+            [
+              {
+                "address": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+                "signer": true,
+                "writable": true
+              },
+              {
+                "address": "F8b4Rd7dNzCKW7vJL1GjVNCnTNKUv3un5mmUYUUDcKuP",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "3f7GcQFG397GAaEnv51zR6tsTVihYRydnydDD1cXekxH",
+                "signer": false,
+                "writable": false
+              },
+              {
+                "address": "CL39mGM4ReZansS1zXdNiKqAUXSD1AqRGFwcSDbNjbNY",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "FcovXJJEs7e3rEtm792qQeJ3WSrEtVKmkt7hYS9bjSkG",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "CPMMoo8L3F4NbTegBCKVNunggL7H1ZpdTHKxQB5qKP1C",
+                "signer": false,
+                "writable": false
+              },
+              {
+                "address": "GpMZbSM2GgvTKHJirzeGfMFoaZ8UR2X7F4v8vHTvxFbL",
+                "signer": false,
+                "writable": false
+              },
+              {
+                "address": "8sLbNZoA1cfnvMJLPfp98ZLAnFSYCFApfJKMbiXNLwxj",
+                "signer": false,
+                "writable": false
+              },
+              {
+                "address": "Ax8kLpoVyZsrChv6ng4TVLqPMiJs6SXxZQHPwTcHuCLR",
+                "signer": false,
+                "writable": false
+              },
+              {
+                "address": "DocNy8vwmWa1PuqLC5dPXythKFdNm2SsU7LC1Pjo6Sqb",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "CRRS5ieQmBrZjWhcj99JuGrT5tyuWDaGAXLXLFjbAtjQ",
+                "signer": false,
+                "writable": false
+              },
+              {
+                "address": "2c2DzbrCy2KawKCvYsmz6AS44tXujmApamhatVEkdW9y",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "E6HowaEqsMhnhxWE4rfTYDkc9x21BeMB7MJpSFcdUEDP",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "FRVonF92464n2TJhDvmJ5jmpM7W3c7ZydiJppX13KSiF",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "6Suewvo8FWNoGytDCAMutLKPpup29dtFzvR5PrSfTFSa",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "DtyWLfq2gubsMsrx5RbowyYLgZs9pXkEpHN5k2X23UFJ",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "CqHCg6ptcuyZPnr87bHka4cJ5KgDSjY5Vmn2gE1MH7Tq",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB",
+                "signer": false,
+                "writable": false
+              },
+              {
+                "address": "CgryN6PvwKpzXH2NULHYDeLdWvnfcULsa9zRnAzsbonk",
+                "signer": false,
+                "writable": false
+              },
+              {
+                "address": "AitW3bosJkpG6QVPAP5mbMwuDctZNEAQFzfCnAC8WJP7",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "6TpVp3iubRG9gYZe3Qcj7LsfU2zSibjymnWkV4AKTNqa",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "29wNeRcfsJgg3ZtD4t1vHEfRfc7CTVN6qAUzXfBbxCBL",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "GFBr2Gcn185ApwYmMA4eYwegd7sS9ogcHo1r5wTNXDqk",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "Hvv2axQqDSuRkCzrBM7h2h3t3Tr6AHSap3sBaasZUCD4",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "4GPLYLXr2bJzv9DXmfqLp5wgTegKUrSJnaHXGHVTX9QG",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "4GPLYLXr2bJzv9DXmfqLp5wgTegKUrSJnaHXGHVTX9QG",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "FzmNfEYwajTcB5Tj5SrRSi8QxBE2HxpWTGvaiXRTJGPi",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+                "signer": false,
+                "writable": false
+              },
+              {
+                "address": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+                "signer": false,
+                "writable": false
+              },
+              {
+                "address": "MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr",
+                "signer": false,
+                "writable": false
+              },
+              {
+                "address": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+                "signer": false,
+                "writable": false
+              },
+              {
+                "address": "11111111111111111111111111111111",
+                "signer": false,
+                "writable": false
+              },
+              {
+                "address": "LockrWmn6K5twhz3y9w1dQERbmgSaRkfnTeTKbpofwE",
+                "signer": false,
+                "writable": false
+              },
+              {
+                "address": "Sysvar1nstructions1111111111111111111111111",
+                "signer": false,
+                "writable": false
+              },
+              {
+                "address": "BCDdHonby65iduz3Ev3c9v5XjNkzyu5e56KRFHpBM4T9",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "TtSNXdvEKwV5i6wn5nY3CDBG6CNC3JmFDyk5chjjgQ5",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "3w56cG4MWzoNAiZdkFdiLZi4Gehdm9kJAB4CaBQbVghU",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "7Hk3ksR3aGRKAKyQjUkvfAwvFubDtieqDyGnNPAAZMFf",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "Dfbe9WA6v9khWSK9xpn5zbG6canpcZEkoMLtJevVHNM8",
+                "signer": false,
+                "writable": true
+              }
+            ]
+          ],
+          "invoked_programs": [
+            "11111111111111111111111111111111",
+            "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+            "BR336QJpcFE9a5DEnMSmjG3kNPzto4fyp32xdjZFAVTx",
+            "CPMMoo8L3F4NbTegBCKVNunggL7H1ZpdTHKxQB5qKP1C",
+            "ComputeBudget111111111111111111111111111111",
+            "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+          ],
+          "selected_logs": [
+            "Program log: Instruction: CollectCreatorFee",
+            "Program log: t bps: 0",
+            "Program log: c bps: 5000",
+            "Program log: p bps: 5000"
+          ]
+        }
+      },
+      "sampled_state": {
+        "launch_pool": "Ax8kLpoVyZsrChv6ng4TVLqPMiJs6SXxZQHPwTcHuCLR",
+        "launch_creator": "F5Ue6NKAZwRqhHjRN3u6feLdEuuXqV2q6bhMuaB9w1Jk",
+        "launch_status": 2,
+        "cp_pool": "DocNy8vwmWa1PuqLC5dPXythKFdNm2SsU7LC1Pjo6Sqb",
+        "cp_creator": "F8b4Rd7dNzCKW7vJL1GjVNCnTNKUv3un5mmUYUUDcKuP",
+        "metadata": {
+          "update_authority": "WLHv2UAZm6z4KyaaELi5pjdbJh6RESMva1Rnn8pJVVh",
+          "mint": "CgryN6PvwKpzXH2NULHYDeLdWvnfcULsa9zRnAzsbonk",
+          "name": "Friendly Takeover",
+          "symbol": "FTO",
+          "uri": "https://metadata.rapidlaunch.io/metadata/882738e6-c28c-4305-a6e3-74a01d970dcd.json",
+          "is_mutable": false
+        },
+        "mint_authorities": {
+          "mint_authority": null,
+          "supply_raw": 999883307010860,
+          "decimals": 6,
+          "freeze_authority": null
+        }
+      },
+      "public_evidence": {
+        "assessment": "Confirmed signed assignment and USD1 payout; public community approval not established. The token name is not evidence for a CTO.",
+        "public_representative": "Unverified",
+        "sources": [
+          "https://launch-mint-v1.raydium.io/get/by/mints?ids=CgryN6PvwKpzXH2NULHYDeLdWvnfcULsa9zRnAzsbonk"
+        ]
+      },
+      "additional_assignments": []
+    },
+    "capy": {
+      "name": "Capybara",
+      "symbol": "CAPY",
+      "mint": "7VENy6wCjBChAMGpjPQCPYJDeYJGFr5NZUxk7uQ7bonk",
+      "deployment": {
+        "signature": "s69z6fdkVGyq5ooUq2udh8BJnP4bAszZ3i42hPUvQBwBYkeUK7dXxqUY2HqykdsBoRwbi516FCiRsyqwjp8qe9x",
+        "slot": 351939565,
+        "utc": "2025-07-08T12:57:48+00:00",
+        "err": null,
+        "fee_payer": "EaW68tDG8GKZFHjFJzd1hP4WwV8jYoeBR6MgbLKt9rs3",
+        "signers": [
+          "EaW68tDG8GKZFHjFJzd1hP4WwV8jYoeBR6MgbLKt9rs3",
+          "7VENy6wCjBChAMGpjPQCPYJDeYJGFr5NZUxk7uQ7bonk"
+        ],
+        "fee_lamports": 10000,
+        "explorer": "https://solscan.io/tx/s69z6fdkVGyq5ooUq2udh8BJnP4bAszZ3i42hPUvQBwBYkeUK7dXxqUY2HqykdsBoRwbi516FCiRsyqwjp8qe9x",
+        "version": 0,
+        "launch_instruction": "afaf6d1f0d989bed",
+        "instruction_payer": "EaW68tDG8GKZFHjFJzd1hP4WwV8jYoeBR6MgbLKt9rs3",
+        "creator": "EaW68tDG8GKZFHjFJzd1hP4WwV8jYoeBR6MgbLKt9rs3",
+        "global_config": "6s1xP3hpbAfFoNtUNF8mfHsjr2Bd97JxFJRWLbL6aHuX",
+        "platform": "FfYek5vEz23cMkWsdJwG2oa6EphsvXSHrGpdALN4g6W1",
+        "pool": "Aru3p7qQTcNHkTXy8rfpV7LWWqLiB7ruMACuam4TayoH",
+        "mint": "7VENy6wCjBChAMGpjPQCPYJDeYJGFr5NZUxk7uQ7bonk",
+        "quote_mint": "So11111111111111111111111111111111111111112"
+      },
+      "public_evidence": {
+        "assessment": "The project reports working with BONKfun to reroute creator rewards, announces its submitted request and publishes the exact community multisig matched by the setter and following payment.",
+        "public_representative": "@thecapytoken; project named @bobdotjpg, @cryptoklotz and @008Nate as multisig signers. On-chain multisig threshold and signer list unverified.",
+        "sources": [
+          "https://ngntipkolamrenang.twstalker.com/GerladC_"
+        ]
+      },
+      "reward_account": {
+        "address": "BYCqCvcweAEnJ9jYQ4r4vyxkeiiMtSp6bZwfDihL4For",
+        "platform": "FfYek5vEz23cMkWsdJwG2oa6EphsvXSHrGpdALN4g6W1",
+        "cp_pool": "9grDkuZggLTSapbdcmSFBpqGZb3iP4ZiSDAiQeeW9D3R",
+        "mint_a": "So11111111111111111111111111111111111111112",
+        "mint_b": "7VENy6wCjBChAMGpjPQCPYJDeYJGFr5NZUxk7uQ7bonk",
+        "delegate": "GWYGwTnNppAgbN4dYrDtC8toTQ1nzi23dUCEfTRfRNM6",
+        "created": 1751990541,
+        "updated": 1796884304,
+        "claimed_a": 36626950388,
+        "claimed_b": 5398821172238473,
+        "total_sol_claimed_raw": 55167631968
+      },
+      "sampled_state": {
+        "launch_pool": "Aru3p7qQTcNHkTXy8rfpV7LWWqLiB7ruMACuam4TayoH",
+        "launch_creator": "EaW68tDG8GKZFHjFJzd1hP4WwV8jYoeBR6MgbLKt9rs3",
+        "launch_status": 2,
+        "cp_pool": "9grDkuZggLTSapbdcmSFBpqGZb3iP4ZiSDAiQeeW9D3R",
+        "cp_creator": "WLHv2UAZm6z4KyaaELi5pjdbJh6RESMva1Rnn8pJVVh",
+        "metadata": {
+          "update_authority": "WLHv2UAZm6z4KyaaELi5pjdbJh6RESMva1Rnn8pJVVh",
+          "mint": "7VENy6wCjBChAMGpjPQCPYJDeYJGFr5NZUxk7uQ7bonk",
+          "name": "Capybara",
+          "symbol": "CAPY",
+          "uri": "https://ipfs.io/ipfs/bafkreifoljzl46cyqgfarzjb247egsxuf4efc26wlnvcgxzzdesk7umexa",
+          "is_mutable": false
+        },
+        "mint_authorities": {
+          "mint_authority": null,
+          "supply_raw": 999650560967701004,
+          "decimals": 6,
+          "freeze_authority": null
+        }
+      },
+      "reward_history": {
+        "signature_count": 1700,
+        "earliest_utc": "2025-07-08T16:02:21+00:00",
+        "latest_utc": "2026-12-10T06:31:44+00:00",
+        "first_record_activity": {
+          "signature": "5nBbRYvw2NchMTFmhuBVC6ex1HCupSfryykCpWSw9v4t5xqxR8FmYmqeZhEBaDw8BMSpRbg2YHMfPy6fCMHW3vE7",
+          "slot": 351967231,
+          "utc": "2025-07-08T16:02:21+00:00",
+          "err": null,
+          "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+          "signers": [
+            "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+          ],
+          "fee_lamports": 11000,
+          "explorer": "https://solscan.io/tx/5nBbRYvw2NchMTFmhuBVC6ex1HCupSfryykCpWSw9v4t5xqxR8FmYmqeZhEBaDw8BMSpRbg2YHMfPy6fCMHW3vE7",
+          "reward_instruction_hex": [
+            "00"
+          ],
+          "original_wallet_delta": {
+            "mentioned": true,
+            "native_lamports_net": 0,
+            "token_net_raw_by_mint": {}
+          },
+          "delegate_wallet_delta": {
+            "mentioned": false,
+            "native_lamports_net": 0,
+            "token_net_raw_by_mint": {}
+          }
+        },
+        "previous_record_activity": {
+          "signature": "4fWnz7rpUTpYeBA7tnhptQAVubwRKi4DyxYmFwgQSxPCTFhe7GQg6hLMRYmEaPgnqSKVrTGKWeiCMH8sT4gjUaQy",
+          "slot": 354160485,
+          "utc": "2025-07-18T17:07:29+00:00",
+          "err": null,
+          "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+          "signers": [
+            "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+          ],
+          "fee_lamports": 65000,
+          "explorer": "https://solscan.io/tx/4fWnz7rpUTpYeBA7tnhptQAVubwRKi4DyxYmFwgQSxPCTFhe7GQg6hLMRYmEaPgnqSKVrTGKWeiCMH8sT4gjUaQy",
+          "reward_instruction_hex": [
+            "00"
+          ],
+          "original_wallet_delta": {
+            "mentioned": true,
+            "native_lamports_net": 13227486,
+            "token_net_raw_by_mint": {
+              "7VENy6wCjBChAMGpjPQCPYJDeYJGFr5NZUxk7uQ7bonk": 18102837020312
+            }
+          },
+          "delegate_wallet_delta": {
+            "mentioned": false,
+            "native_lamports_net": 0,
+            "token_net_raw_by_mint": {}
+          }
+        },
+        "assignment": {
+          "signature": "4ztBSxQGszBfg22JNAW5JKqrQtLz1AcwPUkeFiSw6Tcmsj8p7878Lxew9MaN6cpRZYiH9EwvjsTm7H5wK5hLx8At",
+          "slot": 354174624,
+          "utc": "2025-07-18T18:40:25+00:00",
+          "err": null,
+          "fee_payer": "3peVWiJedDuGuQiqsTraPcaUrJwGnPNCVbqvAe5DeVeu",
+          "signers": [
+            "3peVWiJedDuGuQiqsTraPcaUrJwGnPNCVbqvAe5DeVeu"
+          ],
+          "fee_lamports": 5000,
+          "explorer": "https://solscan.io/tx/4ztBSxQGszBfg22JNAW5JKqrQtLz1AcwPUkeFiSw6Tcmsj8p7878Lxew9MaN6cpRZYiH9EwvjsTm7H5wK5hLx8At",
+          "reward_instruction_hex": [
+            "01"
+          ],
+          "original_wallet_delta": {
+            "mentioned": false,
+            "native_lamports_net": 0,
+            "token_net_raw_by_mint": {}
+          },
+          "delegate_wallet_delta": {
+            "mentioned": true,
+            "native_lamports_net": 0,
+            "token_net_raw_by_mint": {}
+          },
+          "reward_instruction_accounts": [
+            [
+              {
+                "address": "3peVWiJedDuGuQiqsTraPcaUrJwGnPNCVbqvAe5DeVeu",
+                "signer": true,
+                "writable": true
+              },
+              {
+                "address": "Aru3p7qQTcNHkTXy8rfpV7LWWqLiB7ruMACuam4TayoH",
+                "signer": false,
+                "writable": false
+              },
+              {
+                "address": "9grDkuZggLTSapbdcmSFBpqGZb3iP4ZiSDAiQeeW9D3R",
+                "signer": false,
+                "writable": false
+              },
+              {
+                "address": "BYCqCvcweAEnJ9jYQ4r4vyxkeiiMtSp6bZwfDihL4For",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "11111111111111111111111111111111",
+                "signer": false,
+                "writable": false
+              },
+              {
+                "address": "GWYGwTnNppAgbN4dYrDtC8toTQ1nzi23dUCEfTRfRNM6",
+                "signer": false,
+                "writable": false
+              }
+            ]
+          ],
+          "invoked_programs": [
+            "BR336QJpcFE9a5DEnMSmjG3kNPzto4fyp32xdjZFAVTx"
+          ],
+          "selected_logs": []
+        },
+        "next_record_activity": {
+          "signature": "41GFyvpeduYNAJUZmfFoFvroxqwyh4cNzHBePvAFScgaGnaT6mD1aLkXfB6ZfwJvnW2FAmKXuYvTJzgDxo9UtBXr",
+          "slot": 354205281,
+          "utc": "2025-07-18T22:02:26+00:00",
+          "err": null,
+          "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+          "signers": [
+            "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+          ],
+          "fee_lamports": 65000,
+          "explorer": "https://solscan.io/tx/41GFyvpeduYNAJUZmfFoFvroxqwyh4cNzHBePvAFScgaGnaT6mD1aLkXfB6ZfwJvnW2FAmKXuYvTJzgDxo9UtBXr",
+          "reward_instruction_hex": [
+            "00"
+          ],
+          "original_wallet_delta": {
+            "mentioned": false,
+            "native_lamports_net": 0,
+            "token_net_raw_by_mint": {}
+          },
+          "delegate_wallet_delta": {
+            "mentioned": true,
+            "native_lamports_net": 8204532,
+            "token_net_raw_by_mint": {
+              "7VENy6wCjBChAMGpjPQCPYJDeYJGFr5NZUxk7uQ7bonk": 13567925860408
+            }
+          }
+        },
+        "latest_collection": {
+          "signature": "mS9fhqWkHZbK6QEmFykA3MLruJXB1utqymcXYQQP2SqKMQz3PVigEH8QpzEySPYwofKprijZucBncGkD6oLbNev",
+          "slot": 479699688,
+          "utc": "2026-12-10T06:31:44+00:00",
+          "err": null,
+          "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+          "signers": [
+            "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+          ],
+          "fee_lamports": 185000,
+          "explorer": "https://solscan.io/tx/mS9fhqWkHZbK6QEmFykA3MLruJXB1utqymcXYQQP2SqKMQz3PVigEH8QpzEySPYwofKprijZucBncGkD6oLbNev",
+          "reward_instruction_hex": [
+            "03"
+          ],
+          "original_wallet_delta": {
+            "mentioned": false,
+            "native_lamports_net": 0,
+            "token_net_raw_by_mint": {}
+          },
+          "delegate_wallet_delta": {
+            "mentioned": true,
+            "native_lamports_net": 7022486,
+            "token_net_raw_by_mint": {}
+          },
+          "reward_instruction_accounts": [
+            [
+              {
+                "address": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+                "signer": true,
+                "writable": true
+              },
+              {
+                "address": "5jFLVBsJ6uVdFd89pqfG9eytCLjtqjwcGwTuwYu5ZKQu",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "3f7GcQFG397GAaEnv51zR6tsTVihYRydnydDD1cXekxH",
+                "signer": false,
+                "writable": false
+              },
+              {
+                "address": "EiCS5nfvWTJhkdd76cEHNrhcjrzm3Wb82LB82uxfT73s",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "AVFeCNPfWyHqZyxJxg8ApM4962jzzevCBeQJbNLs9iDb",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "CPMMoo8L3F4NbTegBCKVNunggL7H1ZpdTHKxQB5qKP1C",
+                "signer": false,
+                "writable": false
+              },
+              {
+                "address": "GpMZbSM2GgvTKHJirzeGfMFoaZ8UR2X7F4v8vHTvxFbL",
+                "signer": false,
+                "writable": false
+              },
+              {
+                "address": "8sLbNZoA1cfnvMJLPfp98ZLAnFSYCFApfJKMbiXNLwxj",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "Aru3p7qQTcNHkTXy8rfpV7LWWqLiB7ruMACuam4TayoH",
+                "signer": false,
+                "writable": false
+              },
+              {
+                "address": "9grDkuZggLTSapbdcmSFBpqGZb3iP4ZiSDAiQeeW9D3R",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "BYCqCvcweAEnJ9jYQ4r4vyxkeiiMtSp6bZwfDihL4For",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "8S7uViTzf3F7FLNDmUqv5LR3uvPVyEcktTFQ5Gfo25Ro",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "7ME8ocRPUG9N1gvzqbQPaHqtN1H7iSv8yWbUPNHwFnPs",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "3TgUBcEMFaGphmoaECXhi96gVVaFHgK83ABPJ9bCccyP",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "GD71i7p8XBoDtybsFR7HLdZzGiRpSoWnQDXN4raAjMex",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "9tMPfUq6CaPuquYaBL1QLG1Lqr5xQ3zFUq53HUqkreYx",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "So11111111111111111111111111111111111111112",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "7VENy6wCjBChAMGpjPQCPYJDeYJGFr5NZUxk7uQ7bonk",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "52ym4xEFSwVrwrGV3Zz4dFj8JzdJbP2AXqpeUCWKgPsF",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "28C2r3qQFjuP1YndLAYnH5VaLWTfQXstkXkZfns3379j",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "4tdseu1C7Lf5Z1tQC9ygVVNrkPPYyVRgwcYgMbbUDX2c",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "GWYGwTnNppAgbN4dYrDtC8toTQ1nzi23dUCEfTRfRNM6",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "BABTZ17WuGvJszmLFVRUfjb2nJ1u3WRNi1UoyhyWWZNA",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "HCGZE3Z3PkPR2kSGT8GweNigpg3ev7HhqQektseVCRPJ",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "HCGZE3Z3PkPR2kSGT8GweNigpg3ev7HhqQektseVCRPJ",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "GTJwqieUjEjdnxSXQrR9Db9y5tbzWSUm8nK7haNLvpir",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+                "signer": false,
+                "writable": false
+              },
+              {
+                "address": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+                "signer": false,
+                "writable": false
+              },
+              {
+                "address": "MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr",
+                "signer": false,
+                "writable": false
+              },
+              {
+                "address": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+                "signer": false,
+                "writable": false
+              },
+              {
+                "address": "11111111111111111111111111111111",
+                "signer": false,
+                "writable": false
+              },
+              {
+                "address": "LockrWmn6K5twhz3y9w1dQERbmgSaRkfnTeTKbpofwE",
+                "signer": false,
+                "writable": false
+              },
+              {
+                "address": "Sysvar1nstructions1111111111111111111111111",
+                "signer": false,
+                "writable": false
+              },
+              {
+                "address": "8sLbNZoA1cfnvMJLPfp98ZLAnFSYCFApfJKMbiXNLwxj",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "HjYozJMavD4YosjoEmT6sjPJEVGV5L3C8PXqM8xo1tvi",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "E8mCuN8GcAUnQMxtt7ygFPCsXm3tu41Sd6dY7TTEfzDU",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "Gfc3gXgr8cxL4bE27SS5G6KAbZQYhY7swFX4QM4ER1v5",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "HcVpUdgtxScZBXgUw9jrphCJrHmsm5YwJPC6SvoiVRXq",
+                "signer": false,
+                "writable": true
+              }
+            ]
+          ],
+          "invoked_programs": [
+            "11111111111111111111111111111111",
+            "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+            "BR336QJpcFE9a5DEnMSmjG3kNPzto4fyp32xdjZFAVTx",
+            "CPMMoo8L3F4NbTegBCKVNunggL7H1ZpdTHKxQB5qKP1C",
+            "ComputeBudget111111111111111111111111111111",
+            "LockrWmn6K5twhz3y9w1dQERbmgSaRkfnTeTKbpofwE",
+            "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+          ],
+          "selected_logs": [
+            "Program log: Instruction: CollectCpFees",
+            "Program log: Instruction: Withdraw",
+            "Program log: t bps: 0",
+            "Program log: c bps: 7150",
+            "Program log: p bps: 2850"
+          ]
+        }
+      },
+      "additional_assignments": []
+    },
+    "sleepless": {
+      "name": "SLEEPLESS COIN",
+      "symbol": "SLEEPLESS",
+      "mint": "4SngaZ3N9ELjCqh6P3MeA3r4Hi2Dx1MDn2H4ijcDbonk",
+      "deployment": {
+        "signature": "2JwqNuDKtEGptBeyS9G3uSkfrxcd7kQwaSzGEAvBjxUEoMRaJXQFkVswGreR4yDR6DRi6SSqXQSdkJExCPrNAKPp",
+        "slot": 354300418,
+        "utc": "2025-07-19T08:29:57+00:00",
+        "err": null,
+        "fee_payer": "5SHDP8NgLMegGCKSAQF775DR6JaQa2XxjkXq9xhGEd6",
+        "signers": [
+          "5SHDP8NgLMegGCKSAQF775DR6JaQa2XxjkXq9xhGEd6",
+          "4SngaZ3N9ELjCqh6P3MeA3r4Hi2Dx1MDn2H4ijcDbonk"
+        ],
+        "fee_lamports": 90000,
+        "explorer": "https://solscan.io/tx/2JwqNuDKtEGptBeyS9G3uSkfrxcd7kQwaSzGEAvBjxUEoMRaJXQFkVswGreR4yDR6DRi6SSqXQSdkJExCPrNAKPp",
+        "version": 0,
+        "launch_instruction": "afaf6d1f0d989bed",
+        "instruction_payer": "5SHDP8NgLMegGCKSAQF775DR6JaQa2XxjkXq9xhGEd6",
+        "creator": "5SHDP8NgLMegGCKSAQF775DR6JaQa2XxjkXq9xhGEd6",
+        "global_config": "6s1xP3hpbAfFoNtUNF8mfHsjr2Bd97JxFJRWLbL6aHuX",
+        "platform": "FfYek5vEz23cMkWsdJwG2oa6EphsvXSHrGpdALN4g6W1",
+        "pool": "GQ8z4YUJvsx9G7x4FyEyQU4LYgWbkw9XTxVBUEHYGqMG",
+        "mint": "4SngaZ3N9ELjCqh6P3MeA3r4Hi2Dx1MDn2H4ijcDbonk",
+        "quote_mint": "So11111111111111111111111111111111111111112"
+      },
+      "public_evidence": {
+        "assessment": "The community reports a completed BONKfun reward transfer after two days of contact. The identified Sleepless coin has a signed change and a subsequent payment. The published statement did not specify its wallet.",
+        "public_representative": "@996gang (archived community statement)",
+        "sources": [
+          "https://ngntipkolamrenang.twstalker.com/cryptor_jj",
+          "https://www.coingecko.com/en/coins/sleepless-coin"
+        ]
+      },
+      "reward_account": {
+        "address": "6njxaqjGqVcs6xLhdGHYVFHnUzqBvqSWYmSS7JVMTMQs",
+        "platform": "FfYek5vEz23cMkWsdJwG2oa6EphsvXSHrGpdALN4g6W1",
+        "cp_pool": "HtmCNaEGiZiafkaPM1AV639V1cgHZQPeTHb9o69WQSGc",
+        "mint_a": "So11111111111111111111111111111111111111112",
+        "mint_b": "4SngaZ3N9ELjCqh6P3MeA3r4Hi2Dx1MDn2H4ijcDbonk",
+        "delegate": "SLph93GMShb8FH3ymJFML5K4hUEYDFxVoRbRDfEfkb4",
+        "created": 1752919322,
+        "updated": 1782759825,
+        "claimed_a": 19139287238,
+        "claimed_b": 9109435244958,
+        "total_sol_claimed_raw": 38090501441
+      },
+      "sampled_state": {
+        "launch_pool": "GQ8z4YUJvsx9G7x4FyEyQU4LYgWbkw9XTxVBUEHYGqMG",
+        "launch_creator": "5SHDP8NgLMegGCKSAQF775DR6JaQa2XxjkXq9xhGEd6",
+        "launch_status": 2,
+        "cp_pool": "HtmCNaEGiZiafkaPM1AV639V1cgHZQPeTHb9o69WQSGc",
+        "cp_creator": "WLHv2UAZm6z4KyaaELi5pjdbJh6RESMva1Rnn8pJVVh",
+        "metadata": {
+          "update_authority": "WLHv2UAZm6z4KyaaELi5pjdbJh6RESMva1Rnn8pJVVh",
+          "mint": "4SngaZ3N9ELjCqh6P3MeA3r4Hi2Dx1MDn2H4ijcDbonk",
+          "name": "SLEEPLESS COIN",
+          "symbol": "SLEEPLESS",
+          "uri": "https://ipfs.io/ipfs/bafkreihcbe7dijrvaiogr3e6ng7766g3v52ihonotrkqxe6cmkvhyfy5vm",
+          "is_mutable": false
+        },
+        "mint_authorities": {
+          "mint_authority": null,
+          "supply_raw": 998857087642110,
+          "decimals": 6,
+          "freeze_authority": null
+        }
+      },
+      "reward_history": {
+        "signature_count": 361,
+        "earliest_utc": "2025-07-19T10:02:02+00:00",
+        "latest_utc": "2026-06-29T19:03:45+00:00",
+        "first_record_activity": {
+          "signature": "4LoHRFHJCVMdHicFFfh7jJTuh1bUrD9F9cf4XEXKb6ZEsGdhGWYdC2y1HWFk4ZXdoD2YMJGTHMiTFZFWTBPBVQen",
+          "slot": 354314442,
+          "utc": "2025-07-19T10:02:02+00:00",
+          "err": null,
+          "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+          "signers": [
+            "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+          ],
+          "fee_lamports": 65000,
+          "explorer": "https://solscan.io/tx/4LoHRFHJCVMdHicFFfh7jJTuh1bUrD9F9cf4XEXKb6ZEsGdhGWYdC2y1HWFk4ZXdoD2YMJGTHMiTFZFWTBPBVQen",
+          "reward_instruction_hex": [
+            "00"
+          ],
+          "original_wallet_delta": {
+            "mentioned": true,
+            "native_lamports_net": 569882620,
+            "token_net_raw_by_mint": {
+              "4SngaZ3N9ELjCqh6P3MeA3r4Hi2Dx1MDn2H4ijcDbonk": 584527542890
+            }
+          },
+          "delegate_wallet_delta": {
+            "mentioned": false,
+            "native_lamports_net": 0,
+            "token_net_raw_by_mint": {}
+          }
+        },
+        "previous_record_activity": {
+          "signature": "22epoFoDLPn8QgFQsk99rxTNFpGSG2Ry9Hs3WaVVE37Qk6EYHYAVQYsf4uv8fVV9pdheNkn5ToZJQ9muaMoYTVkN",
+          "slot": 355070091,
+          "utc": "2025-07-22T21:03:09+00:00",
+          "err": null,
+          "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+          "signers": [
+            "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+          ],
+          "fee_lamports": 185000,
+          "explorer": "https://solscan.io/tx/22epoFoDLPn8QgFQsk99rxTNFpGSG2Ry9Hs3WaVVE37Qk6EYHYAVQYsf4uv8fVV9pdheNkn5ToZJQ9muaMoYTVkN",
+          "reward_instruction_hex": [
+            "00"
+          ],
+          "original_wallet_delta": {
+            "mentioned": true,
+            "native_lamports_net": 9129489,
+            "token_net_raw_by_mint": {
+              "4SngaZ3N9ELjCqh6P3MeA3r4Hi2Dx1MDn2H4ijcDbonk": 20735445690
+            }
+          },
+          "delegate_wallet_delta": {
+            "mentioned": false,
+            "native_lamports_net": 0,
+            "token_net_raw_by_mint": {}
+          }
+        },
+        "assignment": {
+          "signature": "5qSx2hQNriDZupFuf4PyFmATuJT2HJwucnVi6t5Ck1KeVJVuWjrMdZrSdctYj2Ys7HtrJaaFoNvLD8xNZPmy6KAg",
+          "slot": 355075309,
+          "utc": "2025-07-22T21:37:35+00:00",
+          "err": null,
+          "fee_payer": "3peVWiJedDuGuQiqsTraPcaUrJwGnPNCVbqvAe5DeVeu",
+          "signers": [
+            "3peVWiJedDuGuQiqsTraPcaUrJwGnPNCVbqvAe5DeVeu"
+          ],
+          "fee_lamports": 5000,
+          "explorer": "https://solscan.io/tx/5qSx2hQNriDZupFuf4PyFmATuJT2HJwucnVi6t5Ck1KeVJVuWjrMdZrSdctYj2Ys7HtrJaaFoNvLD8xNZPmy6KAg",
+          "reward_instruction_hex": [
+            "01"
+          ],
+          "original_wallet_delta": {
+            "mentioned": false,
+            "native_lamports_net": 0,
+            "token_net_raw_by_mint": {}
+          },
+          "delegate_wallet_delta": {
+            "mentioned": true,
+            "native_lamports_net": 0,
+            "token_net_raw_by_mint": {}
+          },
+          "reward_instruction_accounts": [
+            [
+              {
+                "address": "3peVWiJedDuGuQiqsTraPcaUrJwGnPNCVbqvAe5DeVeu",
+                "signer": true,
+                "writable": true
+              },
+              {
+                "address": "GQ8z4YUJvsx9G7x4FyEyQU4LYgWbkw9XTxVBUEHYGqMG",
+                "signer": false,
+                "writable": false
+              },
+              {
+                "address": "HtmCNaEGiZiafkaPM1AV639V1cgHZQPeTHb9o69WQSGc",
+                "signer": false,
+                "writable": false
+              },
+              {
+                "address": "6njxaqjGqVcs6xLhdGHYVFHnUzqBvqSWYmSS7JVMTMQs",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "11111111111111111111111111111111",
+                "signer": false,
+                "writable": false
+              },
+              {
+                "address": "SLph93GMShb8FH3ymJFML5K4hUEYDFxVoRbRDfEfkb4",
+                "signer": false,
+                "writable": false
+              }
+            ]
+          ],
+          "invoked_programs": [
+            "BR336QJpcFE9a5DEnMSmjG3kNPzto4fyp32xdjZFAVTx"
+          ],
+          "selected_logs": []
+        },
+        "next_record_activity": {
+          "signature": "29mvoY1dcv4XfZbM9HhsRV2XZAw3QrEYNKjMxwcQ93CwKxmyDPqscXD62szzCfGaFaY3eutMjdmgyQtxmnbPtBpZ",
+          "slot": 355088226,
+          "utc": "2025-07-22T23:03:09+00:00",
+          "err": null,
+          "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+          "signers": [
+            "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+          ],
+          "fee_lamports": 185000,
+          "explorer": "https://solscan.io/tx/29mvoY1dcv4XfZbM9HhsRV2XZAw3QrEYNKjMxwcQ93CwKxmyDPqscXD62szzCfGaFaY3eutMjdmgyQtxmnbPtBpZ",
+          "reward_instruction_hex": [
+            "00"
+          ],
+          "original_wallet_delta": {
+            "mentioned": false,
+            "native_lamports_net": 0,
+            "token_net_raw_by_mint": {}
+          },
+          "delegate_wallet_delta": {
+            "mentioned": true,
+            "native_lamports_net": 15794413,
+            "token_net_raw_by_mint": {
+              "4SngaZ3N9ELjCqh6P3MeA3r4Hi2Dx1MDn2H4ijcDbonk": 27802283199
+            }
+          }
+        },
+        "latest_collection": {
+          "signature": "5GJUqAMeMQYEvKnSDpNkAz8wTp8XXZrMmp6WoabTUMJ1s7xghMtYM8NXDht6dQSZE2VeMpQ5Vh3Bi7EYhvNiwY2M",
+          "slot": 429723289,
+          "utc": "2026-06-29T19:03:45+00:00",
+          "err": null,
+          "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+          "signers": [
+            "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+          ],
+          "fee_lamports": 185000,
+          "explorer": "https://solscan.io/tx/5GJUqAMeMQYEvKnSDpNkAz8wTp8XXZrMmp6WoabTUMJ1s7xghMtYM8NXDht6dQSZE2VeMpQ5Vh3Bi7EYhvNiwY2M",
+          "reward_instruction_hex": [
+            "03"
+          ],
+          "original_wallet_delta": {
+            "mentioned": false,
+            "native_lamports_net": 0,
+            "token_net_raw_by_mint": {}
+          },
+          "delegate_wallet_delta": {
+            "mentioned": true,
+            "native_lamports_net": 0,
+            "token_net_raw_by_mint": {}
+          },
+          "reward_instruction_accounts": [
+            [
+              {
+                "address": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+                "signer": true,
+                "writable": true
+              },
+              {
+                "address": "5jFLVBsJ6uVdFd89pqfG9eytCLjtqjwcGwTuwYu5ZKQu",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "3f7GcQFG397GAaEnv51zR6tsTVihYRydnydDD1cXekxH",
+                "signer": false,
+                "writable": false
+              },
+              {
+                "address": "CK1CzPc1FJrfTTToLjaKJrJN9tr4BSw7A6n3EnQexNJM",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "9PWLBPhD6VUYe8hYN7Ex1fFEG3P43RMsYwUKgUedQFQa",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "CPMMoo8L3F4NbTegBCKVNunggL7H1ZpdTHKxQB5qKP1C",
+                "signer": false,
+                "writable": false
+              },
+              {
+                "address": "GpMZbSM2GgvTKHJirzeGfMFoaZ8UR2X7F4v8vHTvxFbL",
+                "signer": false,
+                "writable": false
+              },
+              {
+                "address": "8sLbNZoA1cfnvMJLPfp98ZLAnFSYCFApfJKMbiXNLwxj",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "GQ8z4YUJvsx9G7x4FyEyQU4LYgWbkw9XTxVBUEHYGqMG",
+                "signer": false,
+                "writable": false
+              },
+              {
+                "address": "HtmCNaEGiZiafkaPM1AV639V1cgHZQPeTHb9o69WQSGc",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "6njxaqjGqVcs6xLhdGHYVFHnUzqBvqSWYmSS7JVMTMQs",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "AaqQ82awJEA9u8ahrPw96PyqxYL4eCABFybRicjqHDXS",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "7ME8ocRPUG9N1gvzqbQPaHqtN1H7iSv8yWbUPNHwFnPs",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "JC5hSC1MteoS6oWmP6b9aLUo4oRNtGqXp3e8HaodvZsd",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "4ZCG8dXybZqs19hybv4b5TMHWFzw4mLMAXy9G1XDBKXT",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "E3RrBYYAoD5mZYk5GPUJ2PuVSAsudZCzTMbbmK9XvuSY",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "So11111111111111111111111111111111111111112",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "4SngaZ3N9ELjCqh6P3MeA3r4Hi2Dx1MDn2H4ijcDbonk",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "CHo2pteHxyixajnAr9ubGGodGEWAh2SZH6eq9ku3tVyL",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "28C2r3qQFjuP1YndLAYnH5VaLWTfQXstkXkZfns3379j",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "4iUsjHtABfQ4D17v2JaWbkpBaoWaTcxxfgVo35ASscsv",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "SLph93GMShb8FH3ymJFML5K4hUEYDFxVoRbRDfEfkb4",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "DnFG8Bz7S4Q5MQuqSzbHjXLyMWV8XAaaNa1TYVFcJT3a",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "HCGZE3Z3PkPR2kSGT8GweNigpg3ev7HhqQektseVCRPJ",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "HCGZE3Z3PkPR2kSGT8GweNigpg3ev7HhqQektseVCRPJ",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "AKLqLhyeX36SR1DZYovvXT74PBSRztgaMUTrLQZr3jBo",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+                "signer": false,
+                "writable": false
+              },
+              {
+                "address": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+                "signer": false,
+                "writable": false
+              },
+              {
+                "address": "MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr",
+                "signer": false,
+                "writable": false
+              },
+              {
+                "address": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+                "signer": false,
+                "writable": false
+              },
+              {
+                "address": "11111111111111111111111111111111",
+                "signer": false,
+                "writable": false
+              },
+              {
+                "address": "LockrWmn6K5twhz3y9w1dQERbmgSaRkfnTeTKbpofwE",
+                "signer": false,
+                "writable": false
+              },
+              {
+                "address": "Sysvar1nstructions1111111111111111111111111",
+                "signer": false,
+                "writable": false
+              },
+              {
+                "address": "8sLbNZoA1cfnvMJLPfp98ZLAnFSYCFApfJKMbiXNLwxj",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "HjYozJMavD4YosjoEmT6sjPJEVGV5L3C8PXqM8xo1tvi",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "E8mCuN8GcAUnQMxtt7ygFPCsXm3tu41Sd6dY7TTEfzDU",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "GZK5wVKfyBUhWKvmcDQxGwSyTstsF2mg39qeZShw6GFz",
+                "signer": false,
+                "writable": true
+              },
+              {
+                "address": "HcVpUdgtxScZBXgUw9jrphCJrHmsm5YwJPC6SvoiVRXq",
+                "signer": false,
+                "writable": true
+              }
+            ]
+          ],
+          "invoked_programs": [
+            "11111111111111111111111111111111",
+            "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+            "BR336QJpcFE9a5DEnMSmjG3kNPzto4fyp32xdjZFAVTx",
+            "CPMMoo8L3F4NbTegBCKVNunggL7H1ZpdTHKxQB5qKP1C",
+            "ComputeBudget111111111111111111111111111111",
+            "LockrWmn6K5twhz3y9w1dQERbmgSaRkfnTeTKbpofwE",
+            "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+          ],
+          "selected_logs": [
+            "Program log: Instruction: CollectCpFees",
+            "Program log: Instruction: Withdraw",
+            "Program log: t bps: 7150",
+            "Program log: c bps: 0",
+            "Program log: p bps: 2850"
+          ]
+        }
+      },
+      "additional_assignments": []
     }
   },
   "controls": {
@@ -4317,7 +5681,7 @@
   },
   "evidence_limitations": [
     "Standard finalized getAccountInfo supplies current bytes. Receipt accounts, logs, balance differences and follow-on state establish observable changes; historical account bytes at arbitrary slots were unavailable.",
-    "Signature history is scoped to the reward-state address. BUNKS has a fully expanded 85-transaction ledger. Other cases include signed assignment(s), adjacent receipts and the latest observed collection, not every transfer.",
+    "Signature history is scoped to the reward-state address. The BUNKS and USD1 ledgers cover all 85 and 98 returned records respectively. Other cases include the assignment, adjacent receipts, first activity and a recent collection.",
     "Native changes include fees or rent where the wallet funds those actions. Token deltas sum SPL pre/post balances by owner and mint. DEX paymentTimestamp is separate from internal approval time."
   ],
   "bunks_reward_ledger": [
@@ -6610,5 +7974,2690 @@
         "token_net_raw_by_mint": {}
       }
     }
-  ]
+  ],
+  "usd1_reward_ledger": [
+    {
+      "signature": "2eUUp9yWM9M4X73Jz3v2bYDzBcHV4uAdNis9zZj1UFH35bN6fMcGKGrHGReZWuP11csFvw2GjaYo7RrB7bs27NnY",
+      "slot": 403124954,
+      "utc": "2026-02-27T19:18:12+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/2eUUp9yWM9M4X73Jz3v2bYDzBcHV4uAdNis9zZj1UFH35bN6fMcGKGrHGReZWuP11csFvw2GjaYo7RrB7bs27NnY",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 37476501
+        }
+      },
+      "delegate_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      }
+    },
+    {
+      "signature": "5TSM1kz4XFwvng1E4MnLH2mpfNE47xutDcGHt2eEcims1MV7mMKo2aUu8zcojFC4V2171JVciupuajCVTJoGXC4o",
+      "slot": 403125411,
+      "utc": "2026-02-27T19:21:12+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/5TSM1kz4XFwvng1E4MnLH2mpfNE47xutDcGHt2eEcims1MV7mMKo2aUu8zcojFC4V2171JVciupuajCVTJoGXC4o",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 7126315
+        }
+      },
+      "delegate_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      }
+    },
+    {
+      "signature": "WAodu3PE4fbM2Q8cBoAs8V5G8eod9Su6ZASTqYqwTDUpzU7owt4WahBbBCqRXMnKvxSva3ZUaKwyDSzk7UX7DMX",
+      "slot": 403125872,
+      "utc": "2026-02-27T19:24:12+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/WAodu3PE4fbM2Q8cBoAs8V5G8eod9Su6ZASTqYqwTDUpzU7owt4WahBbBCqRXMnKvxSva3ZUaKwyDSzk7UX7DMX",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 3572286
+        }
+      },
+      "delegate_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      }
+    },
+    {
+      "signature": "whfRhXxkK7txtxU3UFoKLaqpdA8ZrYzchsbGkkSBa1fmmxUNabkkw3Q6tGHJH4oNgVhC2ySw5qTGnedDNK6Lwaj",
+      "slot": 403126323,
+      "utc": "2026-02-27T19:27:11+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/whfRhXxkK7txtxU3UFoKLaqpdA8ZrYzchsbGkkSBa1fmmxUNabkkw3Q6tGHJH4oNgVhC2ySw5qTGnedDNK6Lwaj",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 3917568
+        }
+      },
+      "delegate_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      }
+    },
+    {
+      "signature": "7TptoNsY3SmNzhofUZ8RCXaDzpRNF9ygX3cRFvneKr5PmAmjrxtWF5xDURf5K26GFKJkGAXX1L16Kq5cycPPAoj",
+      "slot": 403126788,
+      "utc": "2026-02-27T19:30:12+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/7TptoNsY3SmNzhofUZ8RCXaDzpRNF9ygX3cRFvneKr5PmAmjrxtWF5xDURf5K26GFKJkGAXX1L16Kq5cycPPAoj",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 2699195
+        }
+      },
+      "delegate_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      }
+    },
+    {
+      "signature": "vpqRUgEw7VtsLKmcGEaJWLCsbgc5fwMDrLk8quWQo4SFYqKS2iFsVQiYvPoNwywYJGUvSYACYHT1FNq4oQ39T3n",
+      "slot": 403127245,
+      "utc": "2026-02-27T19:33:11+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/vpqRUgEw7VtsLKmcGEaJWLCsbgc5fwMDrLk8quWQo4SFYqKS2iFsVQiYvPoNwywYJGUvSYACYHT1FNq4oQ39T3n",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 3724539
+        }
+      },
+      "delegate_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      }
+    },
+    {
+      "signature": "CvdjdgzeSUPJAtXYECveiW41gLPLjQqfYBd24jmfJ5PGYJYMVcGc4a9rqkc4pBGUrrTNxKcPREawCtJ5KXXzS7X",
+      "slot": 403127703,
+      "utc": "2026-02-27T19:36:11+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/CvdjdgzeSUPJAtXYECveiW41gLPLjQqfYBd24jmfJ5PGYJYMVcGc4a9rqkc4pBGUrrTNxKcPREawCtJ5KXXzS7X",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 7945731
+        }
+      },
+      "delegate_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      }
+    },
+    {
+      "signature": "4kLMVBCv9QrYtiRHaf4qTakk8un4PfxWd4R3rw2gLoLT17ddc9aRctoa5an6xq1yTniZzkFqgswhu49CtDQRszXG",
+      "slot": 403128163,
+      "utc": "2026-02-27T19:39:11+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/4kLMVBCv9QrYtiRHaf4qTakk8un4PfxWd4R3rw2gLoLT17ddc9aRctoa5an6xq1yTniZzkFqgswhu49CtDQRszXG",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 5974194
+        }
+      },
+      "delegate_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      }
+    },
+    {
+      "signature": "4nEkuPcviR8eBiKymbEH9RrJhQnwDyohpTCCygGnJ7o74biPK37RbFwkLxyoqbqVGS2xS15Gha7ySGSS66sDtemk",
+      "slot": 403128626,
+      "utc": "2026-02-27T19:42:12+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/4nEkuPcviR8eBiKymbEH9RrJhQnwDyohpTCCygGnJ7o74biPK37RbFwkLxyoqbqVGS2xS15Gha7ySGSS66sDtemk",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 8858814
+        }
+      },
+      "delegate_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      }
+    },
+    {
+      "signature": "36xyXpSF7ejqw3JPvFM7P4wqdVkWGxGdEHUoimwRp33pcKzbAuHgmN2xwwRXNyS5H3kmSyqsQRWjNSu4r22oHx7m",
+      "slot": 403129090,
+      "utc": "2026-02-27T19:45:11+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/36xyXpSF7ejqw3JPvFM7P4wqdVkWGxGdEHUoimwRp33pcKzbAuHgmN2xwwRXNyS5H3kmSyqsQRWjNSu4r22oHx7m",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 5524689
+        }
+      },
+      "delegate_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      }
+    },
+    {
+      "signature": "57D5jpNCogTzXx51CrhYfV98ABh73Bt23YLKnwqc3NjqNc8xiR5qDjTNMBzNNExp9hDd1rfuiusc7n7QVeQZ7wbg",
+      "slot": 403129548,
+      "utc": "2026-02-27T19:48:13+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/57D5jpNCogTzXx51CrhYfV98ABh73Bt23YLKnwqc3NjqNc8xiR5qDjTNMBzNNExp9hDd1rfuiusc7n7QVeQZ7wbg",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 9725973
+        }
+      },
+      "delegate_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      }
+    },
+    {
+      "signature": "44Y9HBcCPMkEZ79pacay42e3QLZHWM4CkkpkuCxevkvxg5vdHkALPkvjf34FVsjXdmEwk4oaUFT74dS13dXriCwF",
+      "slot": 403129998,
+      "utc": "2026-02-27T19:51:10+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/44Y9HBcCPMkEZ79pacay42e3QLZHWM4CkkpkuCxevkvxg5vdHkALPkvjf34FVsjXdmEwk4oaUFT74dS13dXriCwF",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 8396759
+        }
+      },
+      "delegate_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      }
+    },
+    {
+      "signature": "5jmuAWKNyFnKRn9HgvyQXZaW92vD7LS1a3CP3GXkXZ6bieS9FvLiNpyAUPABSxB7KAGEwv5EXFj9S6YFLUmZCwXj",
+      "slot": 403130465,
+      "utc": "2026-02-27T19:54:11+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/5jmuAWKNyFnKRn9HgvyQXZaW92vD7LS1a3CP3GXkXZ6bieS9FvLiNpyAUPABSxB7KAGEwv5EXFj9S6YFLUmZCwXj",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 9621717
+        }
+      },
+      "delegate_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      }
+    },
+    {
+      "signature": "oy7dvMhJkkG5pdQbmbfBoaKaMuZwms5VYyuqocqVcfhyaDkyN8RUYYsc1SGeYiRfbFTken1KYgb2VEN8o8f9Y45",
+      "slot": 403130917,
+      "utc": "2026-02-27T19:57:11+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/oy7dvMhJkkG5pdQbmbfBoaKaMuZwms5VYyuqocqVcfhyaDkyN8RUYYsc1SGeYiRfbFTken1KYgb2VEN8o8f9Y45",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 3692972
+        }
+      },
+      "delegate_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      }
+    },
+    {
+      "signature": "5BSa4qk6VFK4m3pMKTEGrVXvfGCbaFiYfrsMDLUKKLSmgk2dQEVu5gSrTZj66zBAggvddWCACE81uM72KS7LZqTr",
+      "slot": 403131375,
+      "utc": "2026-02-27T20:00:12+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/5BSa4qk6VFK4m3pMKTEGrVXvfGCbaFiYfrsMDLUKKLSmgk2dQEVu5gSrTZj66zBAggvddWCACE81uM72KS7LZqTr",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 10421342
+        }
+      },
+      "delegate_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      }
+    },
+    {
+      "signature": "68DW7JZLp5NpKCmCQxHzA9ZAiZbNsUJeuYP1TYtpYsUdK4jTBU4CwMAvFXmYd5drLrFEApQfy23zf6WNEUaX5U1",
+      "slot": 403131833,
+      "utc": "2026-02-27T20:03:10+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/68DW7JZLp5NpKCmCQxHzA9ZAiZbNsUJeuYP1TYtpYsUdK4jTBU4CwMAvFXmYd5drLrFEApQfy23zf6WNEUaX5U1",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 6515138
+        }
+      },
+      "delegate_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      }
+    },
+    {
+      "signature": "2feK1hBCmLL3n45z7677DPzeVdLRWzV6R18y87sFBUenuUq6S6373Y52fTEGzq3VVUMHg5i8wfJT5RZ9ECsDrAyg",
+      "slot": 403132294,
+      "utc": "2026-02-27T20:06:11+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/2feK1hBCmLL3n45z7677DPzeVdLRWzV6R18y87sFBUenuUq6S6373Y52fTEGzq3VVUMHg5i8wfJT5RZ9ECsDrAyg",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 379316
+        }
+      },
+      "delegate_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      }
+    },
+    {
+      "signature": "42uyz1XTn6CGgkxQZ4P7J5TDZqkvDhPz92L5tgz3HfZeYeznQJCTv3CfbXxNgtysu6Su6Ymfb8acNP8tNFzkZG88",
+      "slot": 403132757,
+      "utc": "2026-02-27T20:09:13+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/42uyz1XTn6CGgkxQZ4P7J5TDZqkvDhPz92L5tgz3HfZeYeznQJCTv3CfbXxNgtysu6Su6Ymfb8acNP8tNFzkZG88",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 1380737
+        }
+      },
+      "delegate_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      }
+    },
+    {
+      "signature": "hsfQmdbfcH21LAzBRZzdziVhKkNvjbCq6NDZQCeCFjUY1aMPd3hYkbHqiEHmNoDAiDM1LM32nP7jW11Zbndsab4",
+      "slot": 403133202,
+      "utc": "2026-02-27T20:12:11+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/hsfQmdbfcH21LAzBRZzdziVhKkNvjbCq6NDZQCeCFjUY1aMPd3hYkbHqiEHmNoDAiDM1LM32nP7jW11Zbndsab4",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 3583719
+        }
+      },
+      "delegate_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      }
+    },
+    {
+      "signature": "zRp4GVbnXRDGocezqz6zetws6F5GTrtQ66i3n3X9U6FFnxP2CM2Ld1iwTAqeCtgBtJBTH3byhjudNsxqCMBvtpH",
+      "slot": 403133660,
+      "utc": "2026-02-27T20:15:12+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/zRp4GVbnXRDGocezqz6zetws6F5GTrtQ66i3n3X9U6FFnxP2CM2Ld1iwTAqeCtgBtJBTH3byhjudNsxqCMBvtpH",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 1367155
+        }
+      },
+      "delegate_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      }
+    },
+    {
+      "signature": "3zqQtHeLL1QoF4gjEVDBS35Hn2VrTkq16N5jhTNhRLFsZQNbLqQNtU1RYGqnzc63Pq46K5rQGkk7ZJfedZJLoAtu",
+      "slot": 403134117,
+      "utc": "2026-02-27T20:18:11+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/3zqQtHeLL1QoF4gjEVDBS35Hn2VrTkq16N5jhTNhRLFsZQNbLqQNtU1RYGqnzc63Pq46K5rQGkk7ZJfedZJLoAtu",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 1328913
+        }
+      },
+      "delegate_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      }
+    },
+    {
+      "signature": "5DJfe9JyPfMEkWff2PPDpPMEWVRNQm8SmYczwZR9Ag8c7XbAF4cd7iThvugAYz6xiehsgatxT92HPPW7Zaru237M",
+      "slot": 403134574,
+      "utc": "2026-02-27T20:21:11+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/5DJfe9JyPfMEkWff2PPDpPMEWVRNQm8SmYczwZR9Ag8c7XbAF4cd7iThvugAYz6xiehsgatxT92HPPW7Zaru237M",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 1035244
+        }
+      },
+      "delegate_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      }
+    },
+    {
+      "signature": "idBSeBmwBm1Yb9rVGuMegRimgGhvGm6who3cBYa3MN89rNDN87VcDC7X9oB5pKX9Fwa9bJqYEQKwPtigQkMCiF2",
+      "slot": 403135025,
+      "utc": "2026-02-27T20:24:11+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/idBSeBmwBm1Yb9rVGuMegRimgGhvGm6who3cBYa3MN89rNDN87VcDC7X9oB5pKX9Fwa9bJqYEQKwPtigQkMCiF2",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 2768507
+        }
+      },
+      "delegate_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      }
+    },
+    {
+      "signature": "4zPHCr377tRYfwKES5vvXCyKXoBKpivBuWx59uT6p7wBKbp433bs9aGf6h2FDs92CpNHQuiypETkj5knxkXdK4CG",
+      "slot": 403135481,
+      "utc": "2026-02-27T20:27:10+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/4zPHCr377tRYfwKES5vvXCyKXoBKpivBuWx59uT6p7wBKbp433bs9aGf6h2FDs92CpNHQuiypETkj5knxkXdK4CG",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 616951
+        }
+      },
+      "delegate_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      }
+    },
+    {
+      "signature": "3x2vBFQDm3XKC7ZC6nFSm3bgGWhhwQxXZKsPZsyQGq7kvffvwCHqW1eA79aWNoHqzkEnVHx91UTYu3ZU2UXQe4VJ",
+      "slot": 403135945,
+      "utc": "2026-02-27T20:30:13+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/3x2vBFQDm3XKC7ZC6nFSm3bgGWhhwQxXZKsPZsyQGq7kvffvwCHqW1eA79aWNoHqzkEnVHx91UTYu3ZU2UXQe4VJ",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 520041
+        }
+      },
+      "delegate_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      }
+    },
+    {
+      "signature": "ggdA8wDfvhsn9fCV98sjXLKFSfL99kdbANvpdGTsMsU8hXBmtvrjt1BTc49F1gYox9RAMwnx4qoExi9J9k3Jpw6",
+      "slot": 403136404,
+      "utc": "2026-02-27T20:33:13+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/ggdA8wDfvhsn9fCV98sjXLKFSfL99kdbANvpdGTsMsU8hXBmtvrjt1BTc49F1gYox9RAMwnx4qoExi9J9k3Jpw6",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 1050817
+        }
+      },
+      "delegate_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      }
+    },
+    {
+      "signature": "2gm6YqXefHEe8rjpnMWnp96CyXkjmHYCbDp736MuTNJhpPsHgru7f5cwkEanxQaog3VGiLDjLvrJKN72bqPpL1BM",
+      "slot": 403136855,
+      "utc": "2026-02-27T20:36:10+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/2gm6YqXefHEe8rjpnMWnp96CyXkjmHYCbDp736MuTNJhpPsHgru7f5cwkEanxQaog3VGiLDjLvrJKN72bqPpL1BM",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 4313800
+        }
+      },
+      "delegate_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      }
+    },
+    {
+      "signature": "29as9Reyy7TZr4QbS92EbBuzrquz8DZMptZYy8NmbDX3fw1c6b7i9AYHZEEZ7iRYCxufks3r3Cg591wMBXmkc6d8",
+      "slot": 403137318,
+      "utc": "2026-02-27T20:39:11+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/29as9Reyy7TZr4QbS92EbBuzrquz8DZMptZYy8NmbDX3fw1c6b7i9AYHZEEZ7iRYCxufks3r3Cg591wMBXmkc6d8",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 2671324
+        }
+      },
+      "delegate_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      }
+    },
+    {
+      "signature": "vykxvA22UdXKuVSoBpEGRChYbK554bzYBGyv6xnKEZjmRByBsxPrdKfB8ygtbCqEtGKeaSrSjkNfzEkSa1X38Eq",
+      "slot": 403137776,
+      "utc": "2026-02-27T20:42:10+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/vykxvA22UdXKuVSoBpEGRChYbK554bzYBGyv6xnKEZjmRByBsxPrdKfB8ygtbCqEtGKeaSrSjkNfzEkSa1X38Eq",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 543330
+        }
+      },
+      "delegate_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      }
+    },
+    {
+      "signature": "2w2QbXT9dSLqcQreoUMkqxkESymVqya7tcPUGkovUGN4SDwaGycU5qZoEqAwEh1TYfD9Y2LVKm8fJnGVihJ3W7Qk",
+      "slot": 403138239,
+      "utc": "2026-02-27T20:45:12+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/2w2QbXT9dSLqcQreoUMkqxkESymVqya7tcPUGkovUGN4SDwaGycU5qZoEqAwEh1TYfD9Y2LVKm8fJnGVihJ3W7Qk",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 891996
+        }
+      },
+      "delegate_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      }
+    },
+    {
+      "signature": "5AgDH7GjWq8C7A8sCk1iXi2BHcQtvXYGXV5LEmFndBc8MGyjovxSTksibQMdELkkUi64oLJic29JiXGgLes7NSkZ",
+      "slot": 403138694,
+      "utc": "2026-02-27T20:48:11+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/5AgDH7GjWq8C7A8sCk1iXi2BHcQtvXYGXV5LEmFndBc8MGyjovxSTksibQMdELkkUi64oLJic29JiXGgLes7NSkZ",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 410920
+        }
+      },
+      "delegate_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      }
+    },
+    {
+      "signature": "4Umnzx36HSMJcasmQxbGfsxiaKjU1Ntzf6f5pnnPAjAmULeJbtUtCnVAPtSfTuysJ7itruc5mFR9i8EGC5dFmEoG",
+      "slot": 403138993,
+      "utc": "2026-02-27T20:50:08+00:00",
+      "err": null,
+      "fee_payer": "7kMsDfcbAntBYhBAP7u7ho1vYQgxYRMnAo39zsoRsZFB",
+      "signers": [
+        "7kMsDfcbAntBYhBAP7u7ho1vYQgxYRMnAo39zsoRsZFB"
+      ],
+      "fee_lamports": 12500,
+      "explorer": "https://solscan.io/tx/4Umnzx36HSMJcasmQxbGfsxiaKjU1Ntzf6f5pnnPAjAmULeJbtUtCnVAPtSfTuysJ7itruc5mFR9i8EGC5dFmEoG",
+      "reward_instruction_hex": [
+        "01"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      }
+    },
+    {
+      "signature": "bv4naWxmW43U3Rd71Sgxi9LX7NF1xyyDdG5V9aMoQJmT8MX9VrCHnXanHMWERj4DWT6rmAZxUxPzZC11xKkPPfn",
+      "slot": 403139153,
+      "utc": "2026-02-27T20:51:11+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/bv4naWxmW43U3Rd71Sgxi9LX7NF1xyyDdG5V9aMoQJmT8MX9VrCHnXanHMWERj4DWT6rmAZxUxPzZC11xKkPPfn",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 294845
+        }
+      }
+    },
+    {
+      "signature": "2E7d1JPifmokHsj1mVavFRTYuQ5Z4jc4qghLKqr993ug46vpNDo9pMiAgmwzNEWuMrFHyYvfgKkDdD4BXXoSbtDC",
+      "slot": 403139617,
+      "utc": "2026-02-27T20:54:11+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/2E7d1JPifmokHsj1mVavFRTYuQ5Z4jc4qghLKqr993ug46vpNDo9pMiAgmwzNEWuMrFHyYvfgKkDdD4BXXoSbtDC",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 5257634
+        }
+      }
+    },
+    {
+      "signature": "36Z3nAuzVRHYxNS6LgCNYX75pe7kFMMnxJbLRvfkhXd2SMxjx4mK958mKPqfzhKf7niTzxRHqakX2bea75yAKwzk",
+      "slot": 403140073,
+      "utc": "2026-02-27T20:57:11+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/36Z3nAuzVRHYxNS6LgCNYX75pe7kFMMnxJbLRvfkhXd2SMxjx4mK958mKPqfzhKf7niTzxRHqakX2bea75yAKwzk",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 1512508
+        }
+      }
+    },
+    {
+      "signature": "64nvLwXa7jQsHtSc4yRYMYGfAB4dsB6542j7We7BNWv2vdXXjaDyHdfceb2no92UmDPJPo1eSd2aDqJjNB8LyMJK",
+      "slot": 403140528,
+      "utc": "2026-02-27T21:00:12+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/64nvLwXa7jQsHtSc4yRYMYGfAB4dsB6542j7We7BNWv2vdXXjaDyHdfceb2no92UmDPJPo1eSd2aDqJjNB8LyMJK",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 593696
+        }
+      }
+    },
+    {
+      "signature": "3KnYBfPKMucGxFEpx5efNkX9sRmP6hQrmADNbTQrndGuZcH1KYfg5Zs18VT97TUVNmimtmF5Sqn4HnisqRdih9aR",
+      "slot": 403140982,
+      "utc": "2026-02-27T21:03:11+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/3KnYBfPKMucGxFEpx5efNkX9sRmP6hQrmADNbTQrndGuZcH1KYfg5Zs18VT97TUVNmimtmF5Sqn4HnisqRdih9aR",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 883962
+        }
+      }
+    },
+    {
+      "signature": "5qVxMjugSPEDbXqKUn3cZtmkyQQs29T6ZSTL1dLJcDyCdJsqHjRDk6z2t8sxUpJxM4N16vSUBZ6ksPmsnH72Z97x",
+      "slot": 403141448,
+      "utc": "2026-02-27T21:06:12+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/5qVxMjugSPEDbXqKUn3cZtmkyQQs29T6ZSTL1dLJcDyCdJsqHjRDk6z2t8sxUpJxM4N16vSUBZ6ksPmsnH72Z97x",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 958880
+        }
+      }
+    },
+    {
+      "signature": "5aBB9TubsmQFafvxz28ad5UwMTHL6sLafi5uAA7X4HivKo9uNsSLv3EDjWEK7Q3aZmmb86TP7gtP2eAwL84cu9RE",
+      "slot": 403141908,
+      "utc": "2026-02-27T21:09:10+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/5aBB9TubsmQFafvxz28ad5UwMTHL6sLafi5uAA7X4HivKo9uNsSLv3EDjWEK7Q3aZmmb86TP7gtP2eAwL84cu9RE",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 1195333
+        }
+      }
+    },
+    {
+      "signature": "biFCxeimuNyh9xnCnJP83VZ2NWkrWJqBmFJUGc2YpXiC2VABPZpi47jyjgTM87iQEEpKKTq6Bgqo4mwgVzTwrXf",
+      "slot": 403142374,
+      "utc": "2026-02-27T21:12:12+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/biFCxeimuNyh9xnCnJP83VZ2NWkrWJqBmFJUGc2YpXiC2VABPZpi47jyjgTM87iQEEpKKTq6Bgqo4mwgVzTwrXf",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 372999
+        }
+      }
+    },
+    {
+      "signature": "4QXQsQ5366RyKFr8WWyoDicQE1LqfyC3MVnddCNds91sUJ78LBVNpuPfErWqjdtB3acw64Cp3jVjBWGwd8w7hpZD",
+      "slot": 403142829,
+      "utc": "2026-02-27T21:15:11+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/4QXQsQ5366RyKFr8WWyoDicQE1LqfyC3MVnddCNds91sUJ78LBVNpuPfErWqjdtB3acw64Cp3jVjBWGwd8w7hpZD",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 258259
+        }
+      }
+    },
+    {
+      "signature": "5FMNmREu6NDjrhDoJLANHTAdhEAMS18frMDHyTPyae5rvRAB5HUzqc5woeQk1gpFVP91GnDvLrRjzhme2hj6E4Lo",
+      "slot": 403143292,
+      "utc": "2026-02-27T21:18:11+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/5FMNmREu6NDjrhDoJLANHTAdhEAMS18frMDHyTPyae5rvRAB5HUzqc5woeQk1gpFVP91GnDvLrRjzhme2hj6E4Lo",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 430448
+        }
+      }
+    },
+    {
+      "signature": "55j7Popdc5tayC8hBPzTdFCsNnDmSqCvZKeNi93bJkeFTduFDQ8X9FEyDFoD97d7pp2WkqXNAYGiWy8FkoZ2thiN",
+      "slot": 403143750,
+      "utc": "2026-02-27T21:21:11+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/55j7Popdc5tayC8hBPzTdFCsNnDmSqCvZKeNi93bJkeFTduFDQ8X9FEyDFoD97d7pp2WkqXNAYGiWy8FkoZ2thiN",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 218527
+        }
+      }
+    },
+    {
+      "signature": "2toRvP9BDHXSBMnbBmULCWroMSUonafLtb7ZrsP71EEyfHHZ5EMZbTknKtKbj1q2b9Ak3YMPNinrUjayYVgL1wnu",
+      "slot": 403144670,
+      "utc": "2026-02-27T21:27:11+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/2toRvP9BDHXSBMnbBmULCWroMSUonafLtb7ZrsP71EEyfHHZ5EMZbTknKtKbj1q2b9Ak3YMPNinrUjayYVgL1wnu",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 545924
+        }
+      }
+    },
+    {
+      "signature": "4mPkrU13RCsGrYAgAHwRSTuUBhZsz6VxN5rUEhcTuL9hGXRSu2DteF5JSbs41vwyT7tb26B1ap6gtFbtgTUttkuk",
+      "slot": 403145131,
+      "utc": "2026-02-27T21:30:11+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/4mPkrU13RCsGrYAgAHwRSTuUBhZsz6VxN5rUEhcTuL9hGXRSu2DteF5JSbs41vwyT7tb26B1ap6gtFbtgTUttkuk",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 480211
+        }
+      }
+    },
+    {
+      "signature": "5SyhJV3HR212w2769EjZVXKM1sGzMMftY8ypZRZSWwqitAGCzCgoAgkyeTVQB19ev1bkaxbLQd5XE9yXaKnTWeRS",
+      "slot": 403146048,
+      "utc": "2026-02-27T21:36:11+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/5SyhJV3HR212w2769EjZVXKM1sGzMMftY8ypZRZSWwqitAGCzCgoAgkyeTVQB19ev1bkaxbLQd5XE9yXaKnTWeRS",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 340124
+        }
+      }
+    },
+    {
+      "signature": "3J9zpqAPXocDLs8Z3Lni5nY7WVkXFDjXFy3SiorssvVic5goFLgio17tRax9p3ciggfwVwcU2Gw4HgthZM54895u",
+      "slot": 403147865,
+      "utc": "2026-02-27T21:48:10+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/3J9zpqAPXocDLs8Z3Lni5nY7WVkXFDjXFy3SiorssvVic5goFLgio17tRax9p3ciggfwVwcU2Gw4HgthZM54895u",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 269705
+        }
+      }
+    },
+    {
+      "signature": "6657R4mxGvRRJ6skrq219zzkerXQ4sc3HbM1n5NWBxy7eWLgu5sMU62ARfGmgFqpHVKca55t3xYP7VNkULrh5y1b",
+      "slot": 403151085,
+      "utc": "2026-02-27T22:09:11+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/6657R4mxGvRRJ6skrq219zzkerXQ4sc3HbM1n5NWBxy7eWLgu5sMU62ARfGmgFqpHVKca55t3xYP7VNkULrh5y1b",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 364419
+        }
+      }
+    },
+    {
+      "signature": "4Em2eRvpxGVmBWsDk3GpvgbTRti6DLvVzaz8KdGdW6KSJw9oNB2VYLGB2mF4uFSxyF7DR63VKYvQNqMgtamvNBts",
+      "slot": 403154745,
+      "utc": "2026-02-27T22:33:10+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/4Em2eRvpxGVmBWsDk3GpvgbTRti6DLvVzaz8KdGdW6KSJw9oNB2VYLGB2mF4uFSxyF7DR63VKYvQNqMgtamvNBts",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 514472
+        }
+      }
+    },
+    {
+      "signature": "34uDu5F76xDUqMyV3UwTBRi5GMPn3xWwSxbo4B8vzavNEmcxZRdZgnsp4qmMwUnvADfg5c7XeeRgNy3BgtVW4tX5",
+      "slot": 403157032,
+      "utc": "2026-02-27T22:48:10+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/34uDu5F76xDUqMyV3UwTBRi5GMPn3xWwSxbo4B8vzavNEmcxZRdZgnsp4qmMwUnvADfg5c7XeeRgNy3BgtVW4tX5",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 216477
+        }
+      }
+    },
+    {
+      "signature": "3262AHHbbfgkxn3DY7GDnSvsu5pjHvSUo91ep7fNG1LYcuDQXJMJhGpLXsXoK2neS73cfThZ6yvWpq5yBBKgP2FN",
+      "slot": 403162540,
+      "utc": "2026-02-27T23:24:10+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/3262AHHbbfgkxn3DY7GDnSvsu5pjHvSUo91ep7fNG1LYcuDQXJMJhGpLXsXoK2neS73cfThZ6yvWpq5yBBKgP2FN",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 488829
+        }
+      }
+    },
+    {
+      "signature": "2gGtf1CFU2jyafnmpXDd2eJXvueuYtMpUSLKPDvNXNHSXFijBewG34Jbxk9dZfkip6XiG1fMpLB28EQZ4qrBMdPU",
+      "slot": 403164839,
+      "utc": "2026-02-27T23:39:11+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/2gGtf1CFU2jyafnmpXDd2eJXvueuYtMpUSLKPDvNXNHSXFijBewG34Jbxk9dZfkip6XiG1fMpLB28EQZ4qrBMdPU",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 200058
+        }
+      }
+    },
+    {
+      "signature": "2q82Jvp4297PWKeZnDosAqWX7aovzvT3dcCGvzrh6eCbQyJh2SA33MEjGcPfVWfzrhBEBWL2RMdtTV6HT386qQzn",
+      "slot": 403167585,
+      "utc": "2026-02-27T23:57:11+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/2q82Jvp4297PWKeZnDosAqWX7aovzvT3dcCGvzrh6eCbQyJh2SA33MEjGcPfVWfzrhBEBWL2RMdtTV6HT386qQzn",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 327405
+        }
+      }
+    },
+    {
+      "signature": "2gjD54ryfbmwQxE2cbLth4nDxn24z2tSsSQCdVFwQ74Sm6P9v9mxRhKwRqjDRDh1Kf8LaSFMkWpZikTiJ4PBgFQT",
+      "slot": 403170786,
+      "utc": "2026-02-28T00:18:11+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/2gjD54ryfbmwQxE2cbLth4nDxn24z2tSsSQCdVFwQ74Sm6P9v9mxRhKwRqjDRDh1Kf8LaSFMkWpZikTiJ4PBgFQT",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 212454
+        }
+      }
+    },
+    {
+      "signature": "4eo8tjKvAc8idzCpHe8xmM56NTUruCA7kC7EW2xHDhSyK669VpXxU7vxzbyDDSQukspkfupaqmwNYryh2RgY6Exc",
+      "slot": 403211584,
+      "utc": "2026-02-28T04:45:10+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/4eo8tjKvAc8idzCpHe8xmM56NTUruCA7kC7EW2xHDhSyK669VpXxU7vxzbyDDSQukspkfupaqmwNYryh2RgY6Exc",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 1042587
+        }
+      }
+    },
+    {
+      "signature": "2hhShfF2wwuAycGjVLWMCtYBr5x14BzFGo41iJrf6ZTfKxYtmmTQrs9wuQxsAe1m3b52BLqYpkiYAnXG9kQPJVky",
+      "slot": 403226257,
+      "utc": "2026-02-28T06:21:10+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/2hhShfF2wwuAycGjVLWMCtYBr5x14BzFGo41iJrf6ZTfKxYtmmTQrs9wuQxsAe1m3b52BLqYpkiYAnXG9kQPJVky",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 477903
+        }
+      }
+    },
+    {
+      "signature": "3jU2vDUvXr4smCZ94T52sXRmQKvKNLi97fCqtL5cCCn2ELhhbLeFSEuEs777qN34zW4VWBdcBaj6BS661WAK3Tzi",
+      "slot": 403238575,
+      "utc": "2026-02-28T07:42:10+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/3jU2vDUvXr4smCZ94T52sXRmQKvKNLi97fCqtL5cCCn2ELhhbLeFSEuEs777qN34zW4VWBdcBaj6BS661WAK3Tzi",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 3491330
+        }
+      }
+    },
+    {
+      "signature": "4frQPGLgRx6KjUvu1zEAyBKq1Dqqe21s54huf5ceYjvN14fUFXX4Jyomu6AaDYRzDAD1166wa49S3kWx6DJcyeHa",
+      "slot": 403239029,
+      "utc": "2026-02-28T07:45:10+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/4frQPGLgRx6KjUvu1zEAyBKq1Dqqe21s54huf5ceYjvN14fUFXX4Jyomu6AaDYRzDAD1166wa49S3kWx6DJcyeHa",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 1542293
+        }
+      }
+    },
+    {
+      "signature": "5nQjx7hCcvMpU19g3ict8uuxETzN6UBV4oPDr8hUhuh9RYWUXPEfyPZ3JPtFf5j6ysjpdmy3FZJV2bmgmy8gSGP",
+      "slot": 403239483,
+      "utc": "2026-02-28T07:48:11+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/5nQjx7hCcvMpU19g3ict8uuxETzN6UBV4oPDr8hUhuh9RYWUXPEfyPZ3JPtFf5j6ysjpdmy3FZJV2bmgmy8gSGP",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 3010143
+        }
+      }
+    },
+    {
+      "signature": "4rieuEZ4TwJD2dyNnaAp5DUEXCk6fmxkYJYbCZmBCk49eNmjwEshhyK1trNg6C6UgXpFh3qgbsQ66HthAp6RpBFu",
+      "slot": 403239934,
+      "utc": "2026-02-28T07:51:10+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/4rieuEZ4TwJD2dyNnaAp5DUEXCk6fmxkYJYbCZmBCk49eNmjwEshhyK1trNg6C6UgXpFh3qgbsQ66HthAp6RpBFu",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 1312066
+        }
+      }
+    },
+    {
+      "signature": "2qXAjcr8ge6BdZBQxHknTj4K1RkPL2E7YokFKNceXsrpJK79NofCAegUk7Q3e91MTGnu2PpRSczQAn87h2HUJZkk",
+      "slot": 403240847,
+      "utc": "2026-02-28T07:57:10+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/2qXAjcr8ge6BdZBQxHknTj4K1RkPL2E7YokFKNceXsrpJK79NofCAegUk7Q3e91MTGnu2PpRSczQAn87h2HUJZkk",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 537756
+        }
+      }
+    },
+    {
+      "signature": "2rLJxJzNFVjbGXPw6xnXLEeUXZxPXQP2b7kmbT4ymASapXwfCQviCTtQBw2Dm3dHKAteC3Uajae4nLf589Ekbknk",
+      "slot": 403241757,
+      "utc": "2026-02-28T08:03:10+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/2rLJxJzNFVjbGXPw6xnXLEeUXZxPXQP2b7kmbT4ymASapXwfCQviCTtQBw2Dm3dHKAteC3Uajae4nLf589Ekbknk",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 338678
+        }
+      }
+    },
+    {
+      "signature": "2hoxpZf15Eqr9X7GtGcKxUEYmtma7RRWzXKCWswYDF3vwfwJMw4yGnz4ok4at4yhTv29MicEnrHr7ZSYV3P2Bf4b",
+      "slot": 403260507,
+      "utc": "2026-02-28T10:06:10+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/2hoxpZf15Eqr9X7GtGcKxUEYmtma7RRWzXKCWswYDF3vwfwJMw4yGnz4ok4at4yhTv29MicEnrHr7ZSYV3P2Bf4b",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 283436
+        }
+      }
+    },
+    {
+      "signature": "2mgZxs5toWy8jpF8h5ViaXP1y6ddAibPmBKd6f1M3zkhHn68VQ9k1EFAJCgj2AWyV8SQqEnGh4YtuS9Yi7PkDNk9",
+      "slot": 403265556,
+      "utc": "2026-02-28T10:39:11+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/2mgZxs5toWy8jpF8h5ViaXP1y6ddAibPmBKd6f1M3zkhHn68VQ9k1EFAJCgj2AWyV8SQqEnGh4YtuS9Yi7PkDNk9",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 256974
+        }
+      }
+    },
+    {
+      "signature": "VR19E5QHzx65d3nMbCaUWeKzTT8WcHGWYLY2uuvrpWiRBekwnLxHemSXpxCGyJ5WjHbDs8scTFnSTr3WEQziQb5",
+      "slot": 403276966,
+      "utc": "2026-02-28T11:54:10+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/VR19E5QHzx65d3nMbCaUWeKzTT8WcHGWYLY2uuvrpWiRBekwnLxHemSXpxCGyJ5WjHbDs8scTFnSTr3WEQziQb5",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 1725152
+        }
+      }
+    },
+    {
+      "signature": "2GQUU1ESYbJi3NazvP6AcKZTDA8DfHjxRDTr8S6uMbsficsptBTwz5eoEsBQiRsevJpEGVDhBf8ap1cBE457F143",
+      "slot": 403278350,
+      "utc": "2026-02-28T12:03:10+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/2GQUU1ESYbJi3NazvP6AcKZTDA8DfHjxRDTr8S6uMbsficsptBTwz5eoEsBQiRsevJpEGVDhBf8ap1cBE457F143",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 236245
+        }
+      }
+    },
+    {
+      "signature": "3tPjWe2PYzq1ndmgGKLkNe7UyiUa57U5gXn9hfi3Xh11i7FTaEaviiXk51523SvLdr1uXZhdvQY4UTmFZvJ98Rj",
+      "slot": 403296149,
+      "utc": "2026-02-28T14:00:21+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/3tPjWe2PYzq1ndmgGKLkNe7UyiUa57U5gXn9hfi3Xh11i7FTaEaviiXk51523SvLdr1uXZhdvQY4UTmFZvJ98Rj",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 696671
+        }
+      }
+    },
+    {
+      "signature": "MBXUbDKNRYbHwHaNpB376WG3TPWf639f6ypiGK7b9xG2sthWL6T2Q7M1ADJam8VznFa1qRvCE9bpRjzis1REEWY",
+      "slot": 403343426,
+      "utc": "2026-02-28T19:12:13+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/MBXUbDKNRYbHwHaNpB376WG3TPWf639f6ypiGK7b9xG2sthWL6T2Q7M1ADJam8VznFa1qRvCE9bpRjzis1REEWY",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 293211
+        }
+      }
+    },
+    {
+      "signature": "5DUtjCUZxBjociJLkpzJGeSRYV9BvWmuMNanvrRUi5z35Smu7ReFwTeNxc5pCYJPQ8cica8KryVUyBhU3csLgWtR",
+      "slot": 403346172,
+      "utc": "2026-02-28T19:30:11+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/5DUtjCUZxBjociJLkpzJGeSRYV9BvWmuMNanvrRUi5z35Smu7ReFwTeNxc5pCYJPQ8cica8KryVUyBhU3csLgWtR",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 214128
+        }
+      }
+    },
+    {
+      "signature": "Y915P72Mu7GvpjYvJqLYb5HrbZmcnW3AtLmzFuWyDd22HERYAzZq4M7mmaTTUG42o3FrP1sv2Q5V1KJjHV7WeiU",
+      "slot": 403367077,
+      "utc": "2026-02-28T21:48:11+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/Y915P72Mu7GvpjYvJqLYb5HrbZmcnW3AtLmzFuWyDd22HERYAzZq4M7mmaTTUG42o3FrP1sv2Q5V1KJjHV7WeiU",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 257047
+        }
+      }
+    },
+    {
+      "signature": "5pgCMgBah2jSsZmVFLmJtwCoRNW3BwSgmQ1mcjfXamf388nnCJrt4tc5GYApWa5ihKjYiWQF9DEGbUJJdWPDECfS",
+      "slot": 403396749,
+      "utc": "2026-03-01T01:03:11+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/5pgCMgBah2jSsZmVFLmJtwCoRNW3BwSgmQ1mcjfXamf388nnCJrt4tc5GYApWa5ihKjYiWQF9DEGbUJJdWPDECfS",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 271723
+        }
+      }
+    },
+    {
+      "signature": "3BAsBGJ5KaqFWR3SaRvz4pa79DyKakL4qPUQbwvEmqtZmdio2a3U1gScMqAFBSL5aCvttXmH4HUw98eM4oxQocvR",
+      "slot": 403450312,
+      "utc": "2026-03-01T06:54:11+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/3BAsBGJ5KaqFWR3SaRvz4pa79DyKakL4qPUQbwvEmqtZmdio2a3U1gScMqAFBSL5aCvttXmH4HUw98eM4oxQocvR",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 306867
+        }
+      }
+    },
+    {
+      "signature": "5R6tzUkxx5tJtrNntKz5GSb65dqTMyy1bfxNs98hx8EqmRc56B7CQVkSSNnXfwms3BhiNgQpMc2EeFJ5wB7GLuaL",
+      "slot": 403563346,
+      "utc": "2026-03-01T19:18:10+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/5R6tzUkxx5tJtrNntKz5GSb65dqTMyy1bfxNs98hx8EqmRc56B7CQVkSSNnXfwms3BhiNgQpMc2EeFJ5wB7GLuaL",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 208340
+        }
+      }
+    },
+    {
+      "signature": "5TqK1B4YVcvq26iZ2KtQnekBELXhE6NEBKJ8HF5V9hn3ZmRCbWVvXK887bpLdhG1ZuaPWbkgwrLsrbnhA2gLKrmA",
+      "slot": 403579353,
+      "utc": "2026-03-01T21:03:11+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/5TqK1B4YVcvq26iZ2KtQnekBELXhE6NEBKJ8HF5V9hn3ZmRCbWVvXK887bpLdhG1ZuaPWbkgwrLsrbnhA2gLKrmA",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 326841
+        }
+      }
+    },
+    {
+      "signature": "4WmuvmFXoR6fJjK4ZzMj5ZUbniXDFULw5NF9e2P7bb6j8khDpAJC7b2xtyfvZneFbJ4gEFopswD5t2k3Aa3yJ6Pq",
+      "slot": 403607082,
+      "utc": "2026-03-02T00:06:11+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/4WmuvmFXoR6fJjK4ZzMj5ZUbniXDFULw5NF9e2P7bb6j8khDpAJC7b2xtyfvZneFbJ4gEFopswD5t2k3Aa3yJ6Pq",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 249606
+        }
+      }
+    },
+    {
+      "signature": "4YE5Qn9bQygpdo6B7jwLQ1FhU9JzQ2eFEy2BBWJs8bxYiw2Gz5q1TKJ8TgmLFTDpRL5rJdRZejYK3AQnMjkuReBx",
+      "slot": 403608916,
+      "utc": "2026-03-02T00:18:11+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/4YE5Qn9bQygpdo6B7jwLQ1FhU9JzQ2eFEy2BBWJs8bxYiw2Gz5q1TKJ8TgmLFTDpRL5rJdRZejYK3AQnMjkuReBx",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 245936
+        }
+      }
+    },
+    {
+      "signature": "2wpzUkecRcZVrT9jTx3Bf4Rywwfx6sTre3Cyq9d9QL6YczfHiPKCGTxRavVTqGaAgTCj7EzaDsuY3PZmqhFzMJvo",
+      "slot": 403618480,
+      "utc": "2026-03-02T01:21:11+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/2wpzUkecRcZVrT9jTx3Bf4Rywwfx6sTre3Cyq9d9QL6YczfHiPKCGTxRavVTqGaAgTCj7EzaDsuY3PZmqhFzMJvo",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 270974
+        }
+      }
+    },
+    {
+      "signature": "2tESLMktUb75TC79rDe4LLBL97DfAaXmk4qjcCqvWex2tfVHH9mrSd7hbi7zm6NfoZTnEc6i2cY8TPweHRtoB9MB",
+      "slot": 403692954,
+      "utc": "2026-03-02T09:30:10+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/2tESLMktUb75TC79rDe4LLBL97DfAaXmk4qjcCqvWex2tfVHH9mrSd7hbi7zm6NfoZTnEc6i2cY8TPweHRtoB9MB",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 371659
+        }
+      }
+    },
+    {
+      "signature": "5Z3bffwnteeGG6Gq1zxMWiQCwWFFdGDW7DNJTx5jg9hfx2ztBn323b92EJoV5u5ig4amwQYX3Sxuw9cCgZGcG7yL",
+      "slot": 403787431,
+      "utc": "2026-03-02T19:54:11+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/5Z3bffwnteeGG6Gq1zxMWiQCwWFFdGDW7DNJTx5jg9hfx2ztBn323b92EJoV5u5ig4amwQYX3Sxuw9cCgZGcG7yL",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 350116
+        }
+      }
+    },
+    {
+      "signature": "2MqT8KTMtBSEqJ3R3rWU89s1B27JbbPeM6M5FAUKcvoVXWspc9TCks4Y76VZg4RKyKznMuSfzUarf6fr4mZtbJjd",
+      "slot": 403790610,
+      "utc": "2026-03-02T20:15:11+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/2MqT8KTMtBSEqJ3R3rWU89s1B27JbbPeM6M5FAUKcvoVXWspc9TCks4Y76VZg4RKyKznMuSfzUarf6fr4mZtbJjd",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 238547
+        }
+      }
+    },
+    {
+      "signature": "4ThXzdv7gYm3nzqALJfmfxDwuG1yjKjTJ5UhXPCCDndJ2irLJX85cM8wijjP6YwEpB4WhEYhZ54F9L1p4ZPE8exu",
+      "slot": 404101800,
+      "utc": "2026-03-04T06:24:10+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/4ThXzdv7gYm3nzqALJfmfxDwuG1yjKjTJ5UhXPCCDndJ2irLJX85cM8wijjP6YwEpB4WhEYhZ54F9L1p4ZPE8exu",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 214681
+        }
+      }
+    },
+    {
+      "signature": "4Vpr9Hzjkx8R89hLFUoQQqrmSax1ee8pVkhA3EMGrmLA4WRys3vUjSTdtpUvQJHWx6i3BzNe1SFdp9rAZMWMtQGD",
+      "slot": 404239819,
+      "utc": "2026-03-04T21:30:13+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/4Vpr9Hzjkx8R89hLFUoQQqrmSax1ee8pVkhA3EMGrmLA4WRys3vUjSTdtpUvQJHWx6i3BzNe1SFdp9rAZMWMtQGD",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 286166
+        }
+      }
+    },
+    {
+      "signature": "2WnNBrakVKUCoq599anQKHpK6phcQudtKrxbDqJ2CLxo4fQmammsTvHKLFJTj7R9onkVxfdjULii3VCofWGzpwNb",
+      "slot": 404318149,
+      "utc": "2026-03-05T06:03:11+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/2WnNBrakVKUCoq599anQKHpK6phcQudtKrxbDqJ2CLxo4fQmammsTvHKLFJTj7R9onkVxfdjULii3VCofWGzpwNb",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 206370
+        }
+      }
+    },
+    {
+      "signature": "3ehQmguMCLtQapMoe2Xo6LiSdP19HUarishXwM1BzVMZ8iEvdSM3KtR64HxsGYYqqBudJXXNH6H9ueB1WMCs4TVM",
+      "slot": 404844950,
+      "utc": "2026-03-07T15:48:10+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/3ehQmguMCLtQapMoe2Xo6LiSdP19HUarishXwM1BzVMZ8iEvdSM3KtR64HxsGYYqqBudJXXNH6H9ueB1WMCs4TVM",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 980894
+        }
+      }
+    },
+    {
+      "signature": "3cWhXgx4iS4ZNGZbPe2sYmSBMkCZsthmy2sZtjnB7xVQFDsabcd5zySLeaPG3dPvvabtVzAwv6R2kUtWpijs8UP2",
+      "slot": 404845867,
+      "utc": "2026-03-07T15:54:10+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/3cWhXgx4iS4ZNGZbPe2sYmSBMkCZsthmy2sZtjnB7xVQFDsabcd5zySLeaPG3dPvvabtVzAwv6R2kUtWpijs8UP2",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 248934
+        }
+      }
+    },
+    {
+      "signature": "5FhRDbFA9NKsbYivUyJvzXavAYNiFzRAgbLmoXTTRDeGbmCDWewCVX26YzoRWHB9dD4TxjBXgq79c7qV3QYAYHhp",
+      "slot": 404848162,
+      "utc": "2026-03-07T16:09:11+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/5FhRDbFA9NKsbYivUyJvzXavAYNiFzRAgbLmoXTTRDeGbmCDWewCVX26YzoRWHB9dD4TxjBXgq79c7qV3QYAYHhp",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 235731
+        }
+      }
+    },
+    {
+      "signature": "NFXi3AJjtN9jq3ANU2QGgp6VZBbM7H5deYBDV8DEySK2BLayMsBmRWtGk74x1mq5XjoLE8Fq9tX8H1yEdRneKZo",
+      "slot": 404854580,
+      "utc": "2026-03-07T16:51:10+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/NFXi3AJjtN9jq3ANU2QGgp6VZBbM7H5deYBDV8DEySK2BLayMsBmRWtGk74x1mq5XjoLE8Fq9tX8H1yEdRneKZo",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 786329
+        }
+      }
+    },
+    {
+      "signature": "3e3sqHtMBUtUqRFewjBbLEpENp48pvhgyYFcsCkYwzvK65zvYzGSkLUhRuTSgraUzpgYAL7okL7BpMs8f1uG8cGh",
+      "slot": 404886473,
+      "utc": "2026-03-07T20:21:10+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/3e3sqHtMBUtUqRFewjBbLEpENp48pvhgyYFcsCkYwzvK65zvYzGSkLUhRuTSgraUzpgYAL7okL7BpMs8f1uG8cGh",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 228238
+        }
+      }
+    },
+    {
+      "signature": "4W8FnQmXCCu6uXmtQhGyv4MT3pH8xvqBTLvYpLw8mugQc8hBjt2G4miUXQfQSRt8T3uXopboE2RnUMpKxRi3EKYr",
+      "slot": 405344287,
+      "utc": "2026-03-09T22:27:12+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/4W8FnQmXCCu6uXmtQhGyv4MT3pH8xvqBTLvYpLw8mugQc8hBjt2G4miUXQfQSRt8T3uXopboE2RnUMpKxRi3EKYr",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 597239
+        }
+      }
+    },
+    {
+      "signature": "3cVLB2J2V3h2F15dSjyiyoBMg57gHFFBf3eVERezgdJu4KWiD8bSnhnicXPS7rPYjUbhTFhY8AadeV8VpHg9qpsv",
+      "slot": 405349756,
+      "utc": "2026-03-09T23:03:10+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/3cVLB2J2V3h2F15dSjyiyoBMg57gHFFBf3eVERezgdJu4KWiD8bSnhnicXPS7rPYjUbhTFhY8AadeV8VpHg9qpsv",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 555346
+        }
+      }
+    },
+    {
+      "signature": "3FyYYbWUQdkf97FWWaUSMznopKJNX2NPU2qa9PsY1oU4SpobFEJpsLRJWKh9o74237GQGceWhmxATG5qh1YsghkS",
+      "slot": 405350214,
+      "utc": "2026-03-09T23:06:10+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/3FyYYbWUQdkf97FWWaUSMznopKJNX2NPU2qa9PsY1oU4SpobFEJpsLRJWKh9o74237GQGceWhmxATG5qh1YsghkS",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 408850
+        }
+      }
+    },
+    {
+      "signature": "5MNanourZJrT2wfkx6cpbxEA5DoBqWRx7dvu8qY2Scstv1xNewMFsEeDAk5389PHbRC5DmdrJcbfNxxidLJkB1nu",
+      "slot": 405354319,
+      "utc": "2026-03-09T23:33:13+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/5MNanourZJrT2wfkx6cpbxEA5DoBqWRx7dvu8qY2Scstv1xNewMFsEeDAk5389PHbRC5DmdrJcbfNxxidLJkB1nu",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 438676
+        }
+      }
+    },
+    {
+      "signature": "5kMWsFCfejziNbzURvSjscUUd9WMxSZS7pvwQ7TQCBpKrNTSW2RMhz9xs7ABhKS1i6xhTv2Maj9sVFKCfvX7zuBr",
+      "slot": 405380785,
+      "utc": "2026-03-10T02:27:10+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/5kMWsFCfejziNbzURvSjscUUd9WMxSZS7pvwQ7TQCBpKrNTSW2RMhz9xs7ABhKS1i6xhTv2Maj9sVFKCfvX7zuBr",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 439876
+        }
+      }
+    },
+    {
+      "signature": "4SASFtDc2CpD2NHG8pdGZnhKdKMYZpe2vPbch9D85dpsi5VKMyTpqhbz1C3mQZrh2u2Mtqorsu3ayB1UtvioKjh7",
+      "slot": 405442455,
+      "utc": "2026-03-10T09:12:10+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/4SASFtDc2CpD2NHG8pdGZnhKdKMYZpe2vPbch9D85dpsi5VKMyTpqhbz1C3mQZrh2u2Mtqorsu3ayB1UtvioKjh7",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 272923
+        }
+      }
+    },
+    {
+      "signature": "3XdQeDZZxRNoFTZAGST2tsVTwKR9HDD3dp4r4JiiY6GXGt7n6ECw1xnXEy7ZT7T41meSQ2wUeG5NU7322JbVzLte",
+      "slot": 410528794,
+      "utc": "2026-04-02T12:11:00+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/3XdQeDZZxRNoFTZAGST2tsVTwKR9HDD3dp4r4JiiY6GXGt7n6ECw1xnXEy7ZT7T41meSQ2wUeG5NU7322JbVzLte",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 4917047
+        }
+      }
+    },
+    {
+      "signature": "5C3tt4exADGTni7dYHu36wYkGsGTncqRCA1eTu5v98Pzwg6186qK6Cfez1VLCRDh1UNbZdiQHmGA5Bcri5Kt9aKd",
+      "slot": 415305454,
+      "utc": "2026-04-24T08:00:18+00:00",
+      "err": null,
+      "fee_payer": "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv",
+      "signers": [
+        "BvG77GM6rFeiZp1qN5BVPmxhcQb3LqbkRHVkhLKJ4ufv"
+      ],
+      "fee_lamports": 185000,
+      "explorer": "https://solscan.io/tx/5C3tt4exADGTni7dYHu36wYkGsGTncqRCA1eTu5v98Pzwg6186qK6Cfez1VLCRDh1UNbZdiQHmGA5Bcri5Kt9aKd",
+      "reward_instruction_hex": [
+        "04"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": true,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {
+          "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": 1177956
+        }
+      }
+    },
+    {
+      "signature": "2AeUtyBvi53VmWvgstmoku4xMrDDcNXrdT1XsjMkNuV1LcmYWfzSQyLVM5tnbVG7dRw38dt7NSqMMgP76PweKgfA",
+      "slot": 422663981,
+      "utc": "2026-05-28T06:17:20+00:00",
+      "err": null,
+      "fee_payer": "7zfHvhKNyr6LV4ZNrAoXgydRDUrhRWrey2tFmo8x7Mzv",
+      "signers": [
+        "7zfHvhKNyr6LV4ZNrAoXgydRDUrhRWrey2tFmo8x7Mzv"
+      ],
+      "fee_lamports": 5000,
+      "explorer": "https://solscan.io/tx/2AeUtyBvi53VmWvgstmoku4xMrDDcNXrdT1XsjMkNuV1LcmYWfzSQyLVM5tnbVG7dRw38dt7NSqMMgP76PweKgfA",
+      "reward_instruction_hex": [
+        "02"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      }
+    },
+    {
+      "signature": "2oaemBR6tLD8ScA62Vp4ghveoa15ZKUEQqYsD4RPm6nBpa96x35n1hghGSdebQ6opUWA2jN62UwbEKhKZfCfnp87",
+      "slot": 422703323,
+      "utc": "2026-05-28T10:36:30+00:00",
+      "err": null,
+      "fee_payer": "7zfHvhKNyr6LV4ZNrAoXgydRDUrhRWrey2tFmo8x7Mzv",
+      "signers": [
+        "7zfHvhKNyr6LV4ZNrAoXgydRDUrhRWrey2tFmo8x7Mzv"
+      ],
+      "fee_lamports": 5000,
+      "explorer": "https://solscan.io/tx/2oaemBR6tLD8ScA62Vp4ghveoa15ZKUEQqYsD4RPm6nBpa96x35n1hghGSdebQ6opUWA2jN62UwbEKhKZfCfnp87",
+      "reward_instruction_hex": [
+        "02"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      }
+    }
+  ],
+  "usd1_crosscheck": {
+    "successful_receipts": 98,
+    "signed_beneficiary_changes": 1,
+    "positive_delegate_usd1_receipts": 64,
+    "positive_usd1_to_both_original_and_delegate_same_receipt": 0,
+    "quote_decimals": 6,
+    "first_delegate_credit_raw": 294845,
+    "curve_credit_to_original_creator_vault_raw": 120849,
+    "latest_record_activity": {
+      "signature": "2oaemBR6tLD8ScA62Vp4ghveoa15ZKUEQqYsD4RPm6nBpa96x35n1hghGSdebQ6opUWA2jN62UwbEKhKZfCfnp87",
+      "slot": 422703323,
+      "utc": "2026-05-28T10:36:30+00:00",
+      "err": null,
+      "fee_payer": "7zfHvhKNyr6LV4ZNrAoXgydRDUrhRWrey2tFmo8x7Mzv",
+      "signers": [
+        "7zfHvhKNyr6LV4ZNrAoXgydRDUrhRWrey2tFmo8x7Mzv"
+      ],
+      "fee_lamports": 5000,
+      "explorer": "https://solscan.io/tx/2oaemBR6tLD8ScA62Vp4ghveoa15ZKUEQqYsD4RPm6nBpa96x35n1hghGSdebQ6opUWA2jN62UwbEKhKZfCfnp87",
+      "reward_instruction_hex": [
+        "02"
+      ],
+      "original_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      },
+      "delegate_wallet_delta": {
+        "mentioned": false,
+        "native_lamports_net": 0,
+        "token_net_raw_by_mint": {}
+      }
+    },
+    "explanation": "LP/CPMM distributions and LaunchLab curve vault accrual are separate. This is a technical comparison, not evidence that the community filed a CTO."
+  },
+  "additional_review_testimony": {
+    "account": "@wassplol",
+    "poll": "https://x.com/wassplol/status/2001872551447007396",
+    "approval_statement": "https://x.com/wassplol/status/2002140168569151750",
+    "poll_utc": "2025-12-19T04:29:43Z",
+    "approval_post_utc": "2025-12-19T22:13:08Z",
+    "scope": "One participant said a poll was needed and BONK recognized the claim. The text does not give a mint. Attached image could not be verified; excluded from the named case count."
+  }
 }

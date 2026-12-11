@@ -21,3 +21,9 @@
 - Recovered all four platform registrations and reconciled the public directory with the BONKfun discovery filter.
 - Verified eight signed beneficiary assignments and subsequent payments, including all 85 entries in the BUNKS reward-address history.
 - Added a 51-transaction signer comparison, external indexer checks, fee flows and ordinary-token controls.
+
+### Community testimony and USD1 reconciliation
+
+- Matched the Capybara multisig and the Sleepless beneficiary change to public community statements and finalized payments.
+- Added a full 98-receipt USD1 ledger and quantified launch-transaction accrual to the original creator’s native Raydium fee vault.
+- Recorded eleven successful recipient changes and differentiated operator participation, independent community evidence and economic-only observations.

@@ -13,7 +13,9 @@
     "Recorded 30 verified loader events and two platform registration receipts.",
     "All four signed platform registrations are identified. Published the exact, differing membership of the Raydium directory and BONKfun client.",
     "Expanded all 85 BUNKS reward-record transactions; verified signed assignments and following receipts for seven further mints.",
-    "Checked 51 distinct historical launch transactions for fee payer versus declared creator, plus the separate BUNKS beneficiary."
+    "Checked 51 distinct historical launch transactions for fee payer versus declared creator, plus the separate BUNKS beneficiary.",
+    "Linked Capybara and Sleepless community statements to signed changes and subsequent payouts.",
+    "Expanded all 98 Friendly Takeover USD1 reward transactions, found 64 delegated USD1 credits and measured 120,849 raw USD1 of launch-transaction creator-vault accrual."
   ],
   "sources_examined": "SOURCE_REGISTRY.json",
   "confirmed_discoveries": [
@@ -27,8 +29,8 @@
     "Direct X page unavailable in web reader. Retrieved public posts by status ID using a syndication mirror."
   ],
   "next_steps": [
-    "Complete remaining fee cohort check, feature parity inventory, options, security model and review roadmap.",
-    "Record critical evidence gaps, run cross-file validation, and verify GitHub heads."
+    "Publish the research/architecture review package and precise open questions.",
+    "Run repository verification and compare local and live GitHub hashes."
   ],
   "architecture_decision": null
 }

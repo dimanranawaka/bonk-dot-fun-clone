@@ -1,6 +1,6 @@
 # Real-world takeover evidence and controls
 
-The corpus contains eight migrated tokens with a finalized, successful BR336 beneficiary assignment and a later payment to the assigned wallet. BUNKS has explicit project testimony naming both BONKfun approval and the exact wallet. BELIEFLESS independently identifies its assigned treasury in a community whitepaper. Other rows have varying degrees of community or DEX evidence. Five independently documented official BONKfun decisions could not be established from the public material. [CTO case evidence](CTO_EVIDENCE.json) [BUNKS team’s approval statement](https://x.com/SolBunks/status/1950478338297880984) [Beliefless whitepaper, p. 2](https://thebelieflesscoin.com/Whitepaper.pdf#page=2)
+Eleven mints have a finalized, successful BR336 beneficiary assignment and a later positive credit to the assigned wallet. Three communities explicitly describe BONKfun involvement: BUNKS, Capybara and Sleepless. BUNKS and Capybara also identify the exact assigned wallet. BELIEFLESS independently identifies its assigned treasury in a community whitepaper. The remaining cases have different levels of social and economic corroboration. Five separately attested official BONKfun decisions could not be established from public sources. [CTO case evidence](CTO_EVIDENCE.json) [BUNKS team’s approval statement](https://x.com/SolBunks/status/1950478338297880984) [Beliefless whitepaper, p. 2](https://thebelieflesscoin.com/Whitepaper.pdf#page=2)
 
 ## BUNKS from launch to payment
 
@@ -21,7 +21,7 @@ The corpus contains eight migrated tokens with a finalized, successful BR336 ben
 
 Select a BONKfun pool by mint and platform ID, resolve the official creation from its metadata/account history, and check its initializer against the deployed program. Join the migrated pool and the BR336 record by exact pubkeys. Page the reward account’s finalized signatures, find the transition to the currently recorded wallet, inspect both adjacent transactions, then compare the current LaunchLab creator and metadata. Search the mint, treasury and community handles for independent documentation. DEX order times are recorded as payments. A same-symbol token is a different case if its mint differs. [finalized mainnet evidence](ONCHAIN_EVIDENCE.json) [CTO case evidence](CTO_EVIDENCE.json) [Solana RPC reference](https://solana.com/docs/rpc/http/gettransaction)
 
-**CONFIRMED ON-CHAIN** applies to the launches, signed assignments, post-assignment receipts and observed authority fields below. **UNCONFIRMED** applies to an approval relationship if the cited public evidence only describes a community, records a DEX order or shows an administrative change. Not every transaction from the other seven ledgers was expanded. The recorded earliest/latest activity, signature counts, assignment, neighboring observations and recent claim allow independent continuation. [CTO case evidence](CTO_EVIDENCE.json)
+**CONFIRMED ON-CHAIN** applies to the launches, signed assignments, post-assignment receipts and observed authority fields below. **UNCONFIRMED** applies to an approval relationship if the cited public evidence only describes a community, records a DEX order or shows an administrative change. The USD1 case also has all 98 reward-address transactions expanded. For the other nine mints we inspected the change and surrounding activity; we did not expand every collection. The recorded earliest/latest activity, signature counts, assignment, neighboring observations and recent claim allow independent continuation. [CTO case evidence](CTO_EVIDENCE.json)
 
 ## Negative and ordinary controls
 
@@ -48,6 +48,9 @@ The “next credit” column is the beneficiary’s net native lamports in the f
 | CryBaby (CryBB) | 2025-10-04 06:50:58 | 2,144 | 12,945,652 | [Launch](https://solscan.io/tx/56jSzr8uyQ8JnTsJbwE7ESJrk1nQLBoEYZi9ayigG2j4d3zpCD8gpWrvSFtspXjwUqPpto9c1T89jVVZeLoT8zwG) · [Assignment](https://solscan.io/tx/2BQJ1MAuLN6GdEUJzEvfTseKkqAb9z2XtHNL1tv528tNwE9tsguUaSSekqLZ4bk6eAXeyTVn63AdrGDWSCJqnUBD) · [Next payment](https://solscan.io/tx/4exCGot5MwY3rABSWhnZpeW9hSRMMon4GYcxNR3ALNjwEBeYeU2M5EqySfV3vX2oABihJ3Na4SKMwD8zqfmq21gC) |
 | Company (Company) | 2025-08-15 20:09:05 | 1,628 | 13,725,718 | [Launch](https://solscan.io/tx/648Au8YHiVvEp7GGcZgGtSQPKrnJjvdFZWe8QfNd7c5KNRYtAuwAXz4edb2bi56qaN6mnyFHE55HrBeCjEzkErVt) · [Assignment](https://solscan.io/tx/5Ddv6suGvEtHPeUSmvsvEma8M7qsrje5myJAvELB62LScieEP4PX1aHvKGcygSnjrvUGeZAw5MXuUVyLDfDzmRhk) · [Next payment](https://solscan.io/tx/3DncKELPcVMJsBjw2vcwHPVckTTzk4dkHa9vtKtNu3TBVkRdU6j4SCEkrDdT5rKFhbnJ4DAhqigzrsehDBnKHK24) |
 | just memecoin (memecoin) | 2025-07-08 18:38:53 | 2,658 | 190,087,992 | [Launch](https://solscan.io/tx/4TkgGz8j4Z42ztz8vfu66oey7qtpmAWbaKiKnWK79t3HiybKanQZuThyqSquEfQi68SrF4YWmPjEfyuDsAuHLAmF) · [Assignment](https://solscan.io/tx/2auuixdnqdPknrRAKU5C75THTqKYg2XP2Zy74rFR1E3nPdiBG9CM9eAxxKgmoqSFrCLETVW24kyQAZVM9jegynki) · [Next payment](https://solscan.io/tx/9hLHbn8rZZuHDiuXBu2CRvXXt3yBFETSkLi3jSaTYnEwF7YCx4jte77nUk2WKYGiy52bY83csMcqxRQHhXiPbGT) |
+| Capybara (CAPY) | 2025-07-18 18:40:25 | 1,700 | 8,204,532 | [Launch](https://solscan.io/tx/s69z6fdkVGyq5ooUq2udh8BJnP4bAszZ3i42hPUvQBwBYkeUK7dXxqUY2HqykdsBoRwbi516FCiRsyqwjp8qe9x) · [Assignment](https://solscan.io/tx/4ztBSxQGszBfg22JNAW5JKqrQtLz1AcwPUkeFiSw6Tcmsj8p7878Lxew9MaN6cpRZYiH9EwvjsTm7H5wK5hLx8At) · [Next payment](https://solscan.io/tx/41GFyvpeduYNAJUZmfFoFvroxqwyh4cNzHBePvAFScgaGnaT6mD1aLkXfB6ZfwJvnW2FAmKXuYvTJzgDxo9UtBXr) |
+| SLEEPLESS COIN (SLEEPLESS) | 2025-07-22 21:37:35 | 361 | 15,794,413 | [Launch](https://solscan.io/tx/2JwqNuDKtEGptBeyS9G3uSkfrxcd7kQwaSzGEAvBjxUEoMRaJXQFkVswGreR4yDR6DRi6SSqXQSdkJExCPrNAKPp) · [Assignment](https://solscan.io/tx/5qSx2hQNriDZupFuf4PyFmATuJT2HJwucnVi6t5Ck1KeVJVuWjrMdZrSdctYj2Ys7HtrJaaFoNvLD8xNZPmy6KAg) · [Next payment](https://solscan.io/tx/29mvoY1dcv4XfZbM9HhsRV2XZAw3QrEYNKjMxwcQ93CwKxmyDPqscXD62szzCfGaFaY3eutMjdmgyQtxmnbPtBpZ) |
+| Friendly Takeover (FTO) | 2026-02-27 20:50:08 | 98 | 0 (USD1 credit below) | [Launch](https://solscan.io/tx/B3E9hTQUaQyCF3aRkLsV6JrWNQ2TLexYwYeXbFaVB8kKgCSjc4v8tB7ANSVjjDUR22FqUjrAjtyEwT9DtgfDA2p) · [Assignment](https://solscan.io/tx/4Umnzx36HSMJcasmQxbGfsxiaKjU1Ntzf6f5pnnPAjAmULeJbtUtCnVAPtSfTuysJ7itruc5mFR9i8EGC5dFmEoG) · [Next payment](https://solscan.io/tx/bv4naWxmW43U3Rd71Sgxi9LX7NF1xyyDdG5V9aMoQJmT8MX9VrCHnXanHMWERj4DWT6rmAZxUxPzZC11xKkPPfn) |
 
 ### Case files
 
@@ -134,3 +137,52 @@ On-chain delegation candidate. Publicly available evidence did not identify a co
 DEX Screener community order payments: no matching order in this response. [DEX orders](https://api.dexscreener.com/orders/v1/solana/4daoTLufDmV3ods48Zh8rymaZKBLtgEvuH9qALYLbonk)
 
 Reward address `DBuu6QdNjieFDQYKaFQD1JsjSN9maXqj39jo15452uii`. First observed activity 2025-07-04, most recent 2026-12-02. [Previous activity](https://solscan.io/tx/NhePm6GrcDCxug8WPULwvcWLV73fq1eQQVha91Uqfb1BF2E6vXUgdU1SA7EWECGM748A55ftyTKzMFRd2CdRDhg) · [Collection at snapshot](https://solscan.io/tx/2LJ74jW1t73JokqXorT36F2di8iHtyQ3PDiYHAJmuT56w6DMqBMwr4ziKD8f2aan3M2pSR9cZmq8MMFFfd7dM4iq)
+
+#### Capybara (CAPY)
+
+Mint `7VENy6wCjBChAMGpjPQCPYJDeYJGFr5NZUxk7uQ7bonk`. Launch 2025-07-08 12:57:48 UTC, payer and creator `EaW68tDG8GKZFHjFJzd1hP4WwV8jYoeBR6MgbLKt9rs3`. Graduated CPMM `9grDkuZggLTSapbdcmSFBpqGZb3iP4ZiSDAiQeeW9D3R`. Original creator still recorded on LaunchLab. [Launch](https://solscan.io/tx/s69z6fdkVGyq5ooUq2udh8BJnP4bAszZ3i42hPUvQBwBYkeUK7dXxqUY2HqykdsBoRwbi516FCiRsyqwjp8qe9x) · [Pool](https://solscan.io/account/Aru3p7qQTcNHkTXy8rfpV7LWWqLiB7ruMACuam4TayoH)
+
+The project reports working with BONKfun to reroute creator rewards, announces its submitted request and publishes the exact community multisig matched by the setter and following payment. Public representative: @thecapytoken; project named @bobdotjpg, @cryptoklotz and @008Nate as multisig signers. On-chain multisig threshold and signer list unverified. [Public source 1](https://ngntipkolamrenang.twstalker.com/GerladC_)
+
+Reward record `BYCqCvcweAEnJ9jYQ4r4vyxkeiiMtSp6bZwfDihL4For`, delegate `GWYGwTnNppAgbN4dYrDtC8toTQ1nzi23dUCEfTRfRNM6`. Activity from 2025-07-08 through 2026-12-10. Latest tracked recipient assignment 2025-07-18 18:40:25 UTC. [Previous receipt](https://solscan.io/tx/4fWnz7rpUTpYeBA7tnhptQAVubwRKi4DyxYmFwgQSxPCTFhe7GQg6hLMRYmEaPgnqSKVrTGKWeiCMH8sT4gjUaQy) · [Assignment](https://solscan.io/tx/4ztBSxQGszBfg22JNAW5JKqrQtLz1AcwPUkeFiSw6Tcmsj8p7878Lxew9MaN6cpRZYiH9EwvjsTm7H5wK5hLx8At) · [Next receipt](https://solscan.io/tx/41GFyvpeduYNAJUZmfFoFvroxqwyh4cNzHBePvAFScgaGnaT6mD1aLkXfB6ZfwJvnW2FAmKXuYvTJzgDxo9UtBXr) · [Collection](https://solscan.io/tx/mS9fhqWkHZbK6QEmFykA3MLruJXB1utqymcXYQQP2SqKMQz3PVigEH8QpzEySPYwofKprijZucBncGkD6oLbNev)
+
+#### SLEEPLESS COIN (SLEEPLESS)
+
+Mint `4SngaZ3N9ELjCqh6P3MeA3r4Hi2Dx1MDn2H4ijcDbonk`. Launch 2025-07-19 08:29:57 UTC, payer and creator `5SHDP8NgLMegGCKSAQF775DR6JaQa2XxjkXq9xhGEd6`. Graduated CPMM `HtmCNaEGiZiafkaPM1AV639V1cgHZQPeTHb9o69WQSGc`. Original creator still recorded on LaunchLab. [Launch](https://solscan.io/tx/2JwqNuDKtEGptBeyS9G3uSkfrxcd7kQwaSzGEAvBjxUEoMRaJXQFkVswGreR4yDR6DRi6SSqXQSdkJExCPrNAKPp) · [Pool](https://solscan.io/account/GQ8z4YUJvsx9G7x4FyEyQU4LYgWbkw9XTxVBUEHYGqMG)
+
+The community reports a completed BONKfun reward transfer after two days of contact. The identified Sleepless coin has a signed change and a subsequent payment. The published statement did not specify its wallet. Public representative: @996gang (archived community statement) [Public source 1](https://ngntipkolamrenang.twstalker.com/cryptor_jj) · [Public source 2](https://www.coingecko.com/en/coins/sleepless-coin)
+
+Reward record `6njxaqjGqVcs6xLhdGHYVFHnUzqBvqSWYmSS7JVMTMQs`, delegate `SLph93GMShb8FH3ymJFML5K4hUEYDFxVoRbRDfEfkb4`. Activity from 2025-07-19 through 2026-06-29. Latest tracked recipient assignment 2025-07-22 21:37:35 UTC. [Previous receipt](https://solscan.io/tx/22epoFoDLPn8QgFQsk99rxTNFpGSG2Ry9Hs3WaVVE37Qk6EYHYAVQYsf4uv8fVV9pdheNkn5ToZJQ9muaMoYTVkN) · [Assignment](https://solscan.io/tx/5qSx2hQNriDZupFuf4PyFmATuJT2HJwucnVi6t5Ck1KeVJVuWjrMdZrSdctYj2Ys7HtrJaaFoNvLD8xNZPmy6KAg) · [Next receipt](https://solscan.io/tx/29mvoY1dcv4XfZbM9HhsRV2XZAw3QrEYNKjMxwcQ93CwKxmyDPqscXD62szzCfGaFaY3eutMjdmgyQtxmnbPtBpZ) · [Collection](https://solscan.io/tx/5GJUqAMeMQYEvKnSDpNkAz8wTp8XXZrMmp6WoabTUMJ1s7xghMtYM8NXDht6dQSZE2VeMpQ5Vh3Bi7EYhvNiwY2M)
+
+#### Friendly Takeover (FTO)
+
+Mint `CgryN6PvwKpzXH2NULHYDeLdWvnfcULsa9zRnAzsbonk`. Launch 2026-02-27 19:15:07 UTC, payer and creator `F5Ue6NKAZwRqhHjRN3u6feLdEuuXqV2q6bhMuaB9w1Jk`. Graduated CPMM `DocNy8vwmWa1PuqLC5dPXythKFdNm2SsU7LC1Pjo6Sqb`. Original creator still recorded on LaunchLab. [Launch](https://solscan.io/tx/B3E9hTQUaQyCF3aRkLsV6JrWNQ2TLexYwYeXbFaVB8kKgCSjc4v8tB7ANSVjjDUR22FqUjrAjtyEwT9DtgfDA2p) · [Pool](https://solscan.io/account/Ax8kLpoVyZsrChv6ng4TVLqPMiJs6SXxZQHPwTcHuCLR)
+
+Confirmed signed assignment and USD1 payout; public community approval not established. The token name is not evidence for a CTO. Public representative: Unverified [Public source 1](https://launch-mint-v1.raydium.io/get/by/mints?ids=CgryN6PvwKpzXH2NULHYDeLdWvnfcULsa9zRnAzsbonk)
+
+Reward record `2c2DzbrCy2KawKCvYsmz6AS44tXujmApamhatVEkdW9y`, delegate `GFBr2Gcn185ApwYmMA4eYwegd7sS9ogcHo1r5wTNXDqk`. Activity from 2026-02-27 through 2026-05-28. Latest tracked recipient assignment 2026-02-27 20:50:08 UTC. [Previous receipt](https://solscan.io/tx/5AgDH7GjWq8C7A8sCk1iXi2BHcQtvXYGXV5LEmFndBc8MGyjovxSTksibQMdELkkUi64oLJic29JiXGgLes7NSkZ) · [Assignment](https://solscan.io/tx/4Umnzx36HSMJcasmQxbGfsxiaKjU1Ntzf6f5pnnPAjAmULeJbtUtCnVAPtSfTuysJ7itruc5mFR9i8EGC5dFmEoG) · [Next receipt](https://solscan.io/tx/bv4naWxmW43U3Rd71Sgxi9LX7NF1xyyDdG5V9aMoQJmT8MX9VrCHnXanHMWERj4DWT6rmAZxUxPzZC11xKkPPfn) · [Collection](https://solscan.io/tx/5C3tt4exADGTni7dYHu36wYkGsGTncqRCA1eTu5v98Pzwg6186qK6Cfez1VLCRDh1UNbZdiQHmGA5Bcri5Kt9aKd)
+
+The December 19, 2025 approval testimony by @wassplol is a separate lead. Its public text links to a recognition poll but omits a mint. The attachment was not verified, so it is excluded from all token counts. [Poll](https://x.com/wassplol/status/2001872551447007396) · [Approval statement](https://x.com/wassplol/status/2002140168569151750)
+
+## Reproduce one primary receipt
+
+This PowerShell request reads the BUNKS setter directly from Solana mainnet. Expected slot 356326745, one top-level signer, and one BR336 instruction whose base58 data `2` decodes to the single byte `01`. In the successful reply the rewards account is writable, both pools and the new delegate are read-only. The network fee is 5,000 lamports. [Solana RPC contract](https://solana.com/docs/rpc/http/gettransaction)
+
+```powershell
+$receiptRequest = @{
+    jsonrpc = '2.0'
+    id = 1
+    method = 'getTransaction'
+    params = @(
+        'HYT2uErMx9QMyHJaC2bkWMPCsTTBxXhwkWVRrGAbL8MgAwTPWTouCw4UgU8wQFSQRUUQt5UFh4FvSTheZSyVh2u'
+        @{ encoding = 'jsonParsed'; commitment = 'finalized'; maxSupportedTransactionVersion = 1 }
+    )
+}
+$receiptBody = $receiptRequest | ConvertTo-Json -Depth 6
+$receiptReply = Invoke-RestMethod -Method Post -Uri 'https://api.mainnet-beta.solana.com' -ContentType 'application/json' -Body $receiptBody
+$receiptReply.result.transaction.message.accountKeys | Select-Object pubkey, signer, writable
+$receiptReply.result.transaction.message.instructions | Where-Object programId -eq 'BR336QJpcFE9a5DEnMSmjG3kNPzto4fyp32xdjZFAVTx'
+
+```
+
+For a payout use the following signature from the case table and compare pre/post native lamports and SPL balances by account owner and mint. For the public state snapshot, decode `data_base64` in [ONCHAIN_EVIDENCE.json](ONCHAIN_EVIDENCE.json) and compare its SHA-256. Each account has its own context slot. ProgramData snapshots retain the 45-byte loader header rather than the complete executable binary.

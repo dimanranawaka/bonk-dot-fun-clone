@@ -1,85 +1,784 @@
 {
   "access_date_timezone": "Asia/Colombo",
+  "as_of": "2026-12-12",
+  "scope": "Public HTTP GETs and read-only mainnet RPC. A response digest identifies captured bytes; it does not authenticate every claim made by a source. Transient errors and non-token-specific pages are retained. Chain receipts are indexed in the companion evidence files.",
+  "versions": {
+    "raydium_sdk_npm": "0.2.88-alpha",
+    "demo_dependency": "0.2.87-alpha",
+    "unofficial_sdk_npm": "1.1.1",
+    "launchlab_december_idl": {
+      "date": "2026-12-07",
+      "metadata_version": "0.2.0",
+      "instruction_count": 29,
+      "sha256": "ea68c063a88afb4c2c0685dd801c99473d35d8727dc8faa75bdd83a037d76f7a"
+    },
+    "launchlab_september_idl": {
+      "date": "2026-09-09",
+      "metadata_version": "0.2.0",
+      "instruction_count": 28,
+      "sha256": "94f2405a89d172ef6cf632682076455dba927f9c103ed32178d0b237c643b3bb"
+    }
+  },
   "sources": [
     {
-      "id": "front.html",
-      "url": "https://www.letsbonk.fun/",
+      "id": "earlyfx.json",
+      "url": "https://api.fxtwitter.com/status/1930287391584965098",
       "accessed_date": "2026-12-12",
-      "response_sha256": "ab091d9ac73593a10f77cbf9cb331922eff08f2be882313f0b616695bffaf7c0"
+      "response_sha256": "150c38636f1b1324efe170c9fc33671096b4209d8e8c602fbe3ba8f95ae36eaf",
+      "kind": "Archive or mirror of attributed public statement",
+      "retrieval": "HTTP success",
+      "bytes": 4809,
+      "access_note": "June operator announcement"
     },
     {
-      "id": "platforms.json",
-      "url": "https://launch-mint-v1.raydium.io/main/platforms",
+      "id": "ref-8e3a10733b",
+      "url": "https://api.fxtwitter.com/status/1948997779340050444",
       "accessed_date": "2026-12-12",
-      "response_sha256": "77c7c2bd0d4908c1030375bf5dfcbd94e91fb85fd430925e095f23f63f4f152e"
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "BUNKS team’s contact with BONKfun",
+      "kind": "Archive or mirror of attributed public statement"
     },
     {
-      "id": "configs.json",
-      "url": "https://launch-mint-v1.raydium.io/main/configs",
+      "id": "ref-2d936bee0a",
+      "url": "https://api.fxtwitter.com/status/1950478338297880984",
       "accessed_date": "2026-12-12",
-      "response_sha256": "b11b06004f5205e1dc5bcc8a1d0c36f57914def91e710dd6874340173763461d"
-    },
-    {
-      "id": "cpconfigs.json",
-      "url": "https://api-v3.raydium.io/main/cpmm-config",
-      "accessed_date": "2026-12-12",
-      "response_sha256": "07859a8114396f679161599f5abcbd7090287af1a0157d84aacb2ab4f76f5826"
-    },
-    {
-      "id": "npm.json",
-      "url": "https://registry.npmjs.org/@raydium-io%2fraydium-sdk-v2",
-      "accessed_date": "2026-12-12",
-      "response_sha256": "19536722dd285bbe639b9018cba69b386b077f63cf5ab523f40304c652005daf"
-    },
-    {
-      "id": "mint_root.json",
-      "url": "https://launch-mint-v1.raydium.io/",
-      "accessed_date": "2026-12-12",
-      "response_sha256": "7f83b1657ff1fc53b92dc18148a1d65dfc2d4b1fa3d677284addd200126d9069"
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "archived approval statement",
+      "kind": "Archive or mirror of attributed public statement"
     },
     {
       "id": "ctofx.json",
       "url": "https://api.fxtwitter.com/status/1958255422974124232",
       "accessed_date": "2026-12-12",
-      "response_sha256": "1b3757158c0b0e933851bec4b67830ce24600146d8afa25119c49ba21517b0e8"
+      "response_sha256": "1b3757158c0b0e933851bec4b67830ce24600146d8afa25119c49ba21517b0e8",
+      "kind": "Archive or mirror of attributed public statement",
+      "retrieval": "HTTP success",
+      "bytes": 3080,
+      "access_note": "August BONKfun announcement"
     },
     {
-      "id": "earlyfx.json",
-      "url": "https://api.fxtwitter.com/status/1930287391584965098",
+      "id": "fx-2001872551447007396",
+      "url": "https://api.fxtwitter.com/status/2001872551447007396",
       "accessed_date": "2026-12-12",
-      "response_sha256": "150c38636f1b1324efe170c9fc33671096b4209d8e8c602fbe3ba8f95ae36eaf"
+      "kind": "Archive or mirror of attributed public statement",
+      "retrieval": "HTTP success",
+      "bytes": 1515,
+      "response_sha256": "a120bf4744ff5972e4a1c64e78f66aca69171745acccba155aa218a3d7a7ce7d"
     },
     {
-      "id": "raydium-sdk-V2.head",
-      "url": "https://api.github.com/repos/raydium-io/raydium-sdk-V2/commits/master",
+      "id": "fx-2002140168569151750",
+      "url": "https://api.fxtwitter.com/status/2002140168569151750",
       "accessed_date": "2026-12-12",
-      "response_sha256": "9f687eb7ce0be11c4072f3533e8d60a905d35839b016792a60750bd30dd5a536",
-      "commit": "e7e5cabe9e3befbb80f96bb36f0a54f445dba029",
-      "commit_date": "2026-12-03T15:54:41Z"
+      "kind": "Archive or mirror of attributed public statement",
+      "retrieval": "HTTP success",
+      "bytes": 3323,
+      "response_sha256": "81fdd7203931b003585162358dd0c76652fbd59524644d547f3e96ed8636a827"
     },
     {
-      "id": "raydium-sdk-V2-demo.head",
-      "url": "https://api.github.com/repos/raydium-io/raydium-sdk-V2-demo/commits/master",
+      "id": "feb9.json",
+      "url": "https://api.fxtwitter.com/status/2020951315925565924",
       "accessed_date": "2026-12-12",
-      "response_sha256": "634bb48502731c8957054af37cb154e2d705c69e518039ba96b5d6b74f747937",
-      "commit": "e033dd14f597d3946b133135f634127f9127597c",
-      "commit_date": "2026-11-25T06:59:32Z"
+      "kind": "Archive or mirror of attributed public statement",
+      "retrieval": "HTTP success",
+      "bytes": 2450,
+      "response_sha256": "26c420b716e6d094b60ec682401c38d636e3d6287a3257178f53c12b8e5f6b78",
+      "access_note": "February BONKfun announcement"
     },
     {
-      "id": "raydium-idl.head",
-      "url": "https://api.github.com/repos/raydium-io/raydium-idl/commits/master",
+      "id": "buybackfx.json",
+      "url": "https://api.fxtwitter.com/status/2022003421625331995",
       "accessed_date": "2026-12-12",
-      "response_sha256": "33cd88caf6bc77d0f568c89e490b64061d8c9e1ddc4bd8f701e460f1da7e97fd",
-      "commit": "e7e0c96fe77bcf6a020b84a44c47a722aac8e359",
-      "commit_date": "2026-05-18T09:58:39Z"
+      "response_sha256": "99b1d62b6680b38035ebd032429ead38e60b2daa7d107f55e0a2c386858c64f1",
+      "kind": "Archive or mirror of attributed public statement",
+      "retrieval": "HTTP success",
+      "bytes": 2920,
+      "access_note": "reserve follow-up"
     },
     {
-      "id": "raydium-docs-v1.head",
-      "url": "https://api.github.com/repos/raydium-io/raydium-docs-v1/commits/main",
+      "id": "ref-863ebaa7a9",
+      "url": "https://instalker.org/bonk_fun/status/1958255422974124232",
       "accessed_date": "2026-12-12",
-      "response_sha256": "1fb34ab5675e2eb20cded04a26f3a4dcad21012b4f9db6d78c28f2116e812e7c",
-      "commit": "2d040c47b2a5c8117c030102798c9ed9660b7f22",
-      "commit_date": "2026-12-04T05:48:07Z"
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "Expanded August 2025 announcement mirror; read together with the official account announcement.",
+      "kind": "Archive or mirror of attributed public statement"
+    },
+    {
+      "id": "ref-92c02cb22c",
+      "url": "https://ngntipkolamrenang.twstalker.com/Lbonkonsol",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "Archived public self-identification by the LetsBONK community.",
+      "kind": "Archive or mirror of attributed public statement"
+    },
+    {
+      "id": "bunks-social.html",
+      "url": "https://twstalker.com/SolBunks",
+      "accessed_date": "2026-12-12",
+      "kind": "Archive or mirror of attributed public statement",
+      "retrieval": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "ref-3e4b2cadd4",
+      "url": "https://w.twstalker.com/_shifti_",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "Archived operator statements about Classic, Bonkers and older pairs; lower confidence than chain receipts.",
+      "kind": "Archive or mirror of attributed public statement"
+    },
+    {
+      "id": "orders-memecoin.json",
+      "url": "https://api.dexscreener.com/orders/v1/solana/4daoTLufDmV3ods48Zh8rymaZKBLtgEvuH9qALYLbonk",
+      "accessed_date": "2026-12-12",
+      "kind": "External market-data or explorer provider",
+      "retrieval": "HTTP success",
+      "bytes": 1744,
+      "response_sha256": "5c4b4ab04f3f2fbe69f65cfcdcfe27d5ffcfe1ae9a77ef8df3311e36a819efb3"
+    },
+    {
+      "id": "bel-order.json",
+      "url": "https://api.dexscreener.com/orders/v1/solana/5XZBbACeyyhTH2NdkwbARQJiKRCT97LCmQGGmFx9bonk",
+      "accessed_date": "2026-12-12",
+      "kind": "External market-data or explorer provider",
+      "retrieval": "HTTP success",
+      "bytes": 1429,
+      "response_sha256": "5c02e37f0238a7742da6e9a2ecbe68ff4338c840afda74b157510dabe16d233c"
+    },
+    {
+      "id": "orders-bunks.json",
+      "url": "https://api.dexscreener.com/orders/v1/solana/67Gcb2zHQZKAv7kLXhNkDQRvP6MYW6MZRAcahKjybonk",
+      "accessed_date": "2026-12-12",
+      "kind": "External market-data or explorer provider",
+      "retrieval": "HTTP success",
+      "bytes": 812,
+      "response_sha256": "836b93511a95e1bd446efa046564e1ab7a27b292cab7c23be92b5bc68fa391aa",
+      "access_note": "DEX Screener BUNKS orders"
+    },
+    {
+      "id": "orders-valentine.json",
+      "url": "https://api.dexscreener.com/orders/v1/solana/9GtvcnDUvGsuibktxiMjLQ2yyBq5akUahuBs8yANbonk",
+      "accessed_date": "2026-12-12",
+      "kind": "External market-data or explorer provider",
+      "retrieval": "HTTP success",
+      "bytes": 1750,
+      "response_sha256": "a17ff49cfa09a603826f297198da779bb2079fd04fd9bfb4662a4c0b1061b12a"
+    },
+    {
+      "id": "orders-ani.json",
+      "url": "https://api.dexscreener.com/orders/v1/solana/9tqjeRS1swj36Ee5C1iGiwAxjQJNGAVCzaTLwFY8bonk",
+      "accessed_date": "2026-12-12",
+      "kind": "External market-data or explorer provider",
+      "retrieval": "HTTP success",
+      "bytes": 2212,
+      "response_sha256": "ed27b0a2c2709b6653817c34c92048c9ce5219e760c1cf3d823a512d2a01e74d"
+    },
+    {
+      "id": "orders-company_usd.json",
+      "url": "https://api.dexscreener.com/orders/v1/solana/AWpiFo35mSrSXMbTrXbFsdqZb5LJR3Lb1ET5mMNvbonk",
+      "accessed_date": "2026-12-12",
+      "kind": "External market-data or explorer provider",
+      "retrieval": "HTTP success",
+      "bytes": 345,
+      "response_sha256": "ac02eb48bfcdc1da1de835601f73dc9d92b16047d29c37317a809b064d5501b2"
+    },
+    {
+      "id": "orders-control_punchforev.json",
+      "url": "https://api.dexscreener.com/orders/v1/solana/CrkGQekDiNzjfhfr6n8di8yTfFgKeEKKz26r6b6L4EvG",
+      "accessed_date": "2026-12-12",
+      "kind": "External market-data or explorer provider",
+      "retrieval": "HTTP success",
+      "bytes": 25,
+      "response_sha256": "58790b59a3a7a173f0cce166e413323b55ae42798f253671b919585681093ded"
+    },
+    {
+      "id": "orders-crybb.json",
+      "url": "https://api.dexscreener.com/orders/v1/solana/FP2XnGpqP5opNZujB6KPpXYWSAwq7BbTUVUnRij1bonk",
+      "accessed_date": "2026-12-12",
+      "kind": "External market-data or explorer provider",
+      "retrieval": "HTTP success",
+      "bytes": 345,
+      "response_sha256": "4cc4c6b4bf978b48a0bf468cf5a7e27cc186f5d154d6cb259816e7bfd1370ba1"
+    },
+    {
+      "id": "momo-order.json",
+      "url": "https://api.dexscreener.com/orders/v1/solana/G4zwEA9NSd3nMBbEj31MMPq2853Brx2oGsKzex3ebonk",
+      "accessed_date": "2026-12-12",
+      "kind": "External market-data or explorer provider",
+      "retrieval": "HTTP success",
+      "bytes": 6260,
+      "response_sha256": "1be66e8d4ffccb0a534240d9848c673895e13919d14e0aab6c1956d0fc58e75b"
+    },
+    {
+      "id": "orders-company_sol.json",
+      "url": "https://api.dexscreener.com/orders/v1/solana/Hv69wUkD225TYq111eAar9CtjhNpzBTRFpHkpY3pbonk",
+      "accessed_date": "2026-12-12",
+      "kind": "External market-data or explorer provider",
+      "retrieval": "HTTP success",
+      "bytes": 2074,
+      "response_sha256": "de51a270e1d422424ac703585f63b1b65032921c4ffa6718885d5b3dade1890f"
+    },
+    {
+      "id": "bunksdex.json",
+      "url": "https://api.dexscreener.com/token-pairs/v1/solana/67Gcb2zHQZKAv7kLXhNkDQRvP6MYW6MZRAcahKjybonk",
+      "accessed_date": "2026-12-12",
+      "kind": "External market-data or explorer provider",
+      "retrieval": "HTTP success",
+      "bytes": 2,
+      "response_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "id": "ctrldex.json",
+      "url": "https://api.dexscreener.com/token-pairs/v1/solana/CrkGQekDiNzjfhfr6n8di8yTfFgKeEKKz26r6b6L4EvG",
+      "accessed_date": "2026-12-12",
+      "kind": "External market-data or explorer provider",
+      "retrieval": "HTTP success",
+      "bytes": 2,
+      "response_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "id": "ref-4b909fbf63",
+      "url": "https://axiom.trade/blog/new-solana-tokens",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "Official Pulse stages and developer filters. The exact BUNKS display was unavailable.",
+      "kind": "External market-data or explorer provider"
+    },
+    {
+      "id": "ref-e8bd617aa3",
+      "url": "https://axiom.trade/meme/JB3LuuMbnV5t3LK8kWaJJEyfiWNhpjyTrHXbzh8hGxCT?chain=sol",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "Public market route did not return independently readable token-level developer data.",
+      "kind": "External market-data or explorer provider"
+    },
+    {
+      "id": "ax-bunks.html",
+      "url": "https://axiom.trade/t/67Gcb2zHQZKAv7kLXhNkDQRvP6MYW6MZRAcahKjybonk?chain=sol",
+      "accessed_date": "2026-12-12",
+      "kind": "External market-data or explorer provider",
+      "retrieval": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "bird-bunks.html",
+      "url": "https://birdeye.so/token/67Gcb2zHQZKAv7kLXhNkDQRvP6MYW6MZRAcahKjybonk?chain=solana",
+      "accessed_date": "2026-12-12",
+      "kind": "External market-data or explorer provider",
+      "retrieval": "HTTP Error 404: Not Found",
+      "access_note": "Direct capture returned 404; indexed page title identifies BUNKS. No observed per-token delegate."
+    },
+    {
+      "id": "ref-0874266fbe",
+      "url": "https://docs.birdeye.so/reference/get-defi-token_creation_info",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "Birdeye creation schema",
+      "kind": "External market-data or explorer provider"
+    },
+    {
+      "id": "ref-c4950a0f5b",
+      "url": "https://docs.dexscreener.com/api/reference",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "DEX Screener API",
+      "kind": "External market-data or explorer provider"
+    },
+    {
+      "id": "ref-ed66c42333",
+      "url": "https://gmgn.ai/ai/skills/dev-info-analysis",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "GMGN developer-address and CTO data documentation.",
+      "kind": "External market-data or explorer provider"
+    },
+    {
+      "id": "gmgn-bunks.html",
+      "url": "https://gmgn.ai/sol/token/67Gcb2zHQZKAv7kLXhNkDQRvP6MYW6MZRAcahKjybonk",
+      "accessed_date": "2026-12-12",
+      "kind": "External market-data or explorer provider",
+      "retrieval": "HTTP success",
+      "bytes": 64041,
+      "response_sha256": "2a86b19e7b3ccc7e4bfb488a29bf88fc98738f6acb0a9038be26ff67c7e4f3e7"
+    },
+    {
+      "id": "ref-853f60c9eb",
+      "url": "https://gmgn.ai/sol/token/CDBdbNqmrLu1PcgjrFG52yxg71QnFhBZcUE6PSFdbonk",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "Indexed public token page shows historical DEV abbreviation and a separate paid CTO label.",
+      "kind": "External market-data or explorer provider"
+    },
+    {
+      "id": "ref-815a291bbe",
+      "url": "https://solscan.io/",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "Solscan explorer. Direct mint, account and signature evidence is recorded in companion ledgers.",
+      "kind": "External market-data or explorer provider"
+    },
+    {
+      "id": "ssplat3.html",
+      "url": "https://solscan.io/account/82NMHVCKwehXgbXMyzL41mvv3sdkypaMCtTxvJ4CtTzm",
+      "accessed_date": "2026-12-12",
+      "kind": "External market-data or explorer provider",
+      "retrieval": "HTTP success",
+      "bytes": 73524,
+      "response_sha256": "2c999f7ff03f3ef6969eada5cab441360b5bf11b43dd67b463259fe52c34433a"
+    },
+    {
+      "id": "ssplat0.html",
+      "url": "https://solscan.io/account/8pCtbn9iatQ8493mDQax4xfEUjhoVBpUWYVQoRU18333",
+      "accessed_date": "2026-12-12",
+      "kind": "External market-data or explorer provider",
+      "retrieval": "HTTP success",
+      "bytes": 74831,
+      "response_sha256": "b85487446f2b5c50249092d260c489e69af4a16e9b74e5356ecc0e08d526cc84"
+    },
+    {
+      "id": "ref-3d9a8ed541",
+      "url": "https://solscan.io/account/BR336QJpcFE9a5DEnMSmjG3kNPzto4fyp32xdjZFAVTx",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "rewards program",
+      "kind": "External market-data or explorer provider"
+    },
+    {
+      "id": "ssplat2.html",
+      "url": "https://solscan.io/account/BuM6KDpWiTcxvrpXywWFiw45R2RNH8WURdvqoTDV1BW4",
+      "accessed_date": "2026-12-12",
+      "kind": "External market-data or explorer provider",
+      "retrieval": "HTTP success",
+      "bytes": 74864,
+      "response_sha256": "ff5ee99aa2af51461ef483bbea154cebb11ebe9c9890eaa6df8218c27085f1f3"
+    },
+    {
+      "id": "ssplat1.html",
+      "url": "https://solscan.io/account/FfYek5vEz23cMkWsdJwG2oa6EphsvXSHrGpdALN4g6W1",
+      "accessed_date": "2026-12-12",
+      "kind": "External market-data or explorer provider",
+      "retrieval": "HTTP success",
+      "bytes": 74866,
+      "response_sha256": "0b7e06fe632f116180b3b72046313eedc0ade63f29b58b2b7409378ed239947a"
+    },
+    {
+      "id": "solscan-bunks.html",
+      "url": "https://solscan.io/token/67Gcb2zHQZKAv7kLXhNkDQRvP6MYW6MZRAcahKjybonk",
+      "accessed_date": "2026-12-12",
+      "kind": "External market-data or explorer provider",
+      "retrieval": "HTTP success",
+      "bytes": 134971,
+      "response_sha256": "485fb2d315ba0d7e622a6f70c0421b425b20eced024f12bbb0cb96296a053c63",
+      "access_note": "Solscan BUNKS"
+    },
+    {
+      "id": "sollist-ctrl.html",
+      "url": "https://solscan.io/token/CrkGQekDiNzjfhfr6n8di8yTfFgKeEKKz26r6b6L4EvG",
+      "accessed_date": "2026-12-12",
+      "kind": "External market-data or explorer provider",
+      "retrieval": "HTTP success",
+      "bytes": 135511,
+      "response_sha256": "0d6e434065afa6880a14d0ee10539aafa8791c34f21dde63a4e80ecda02df7c5"
+    },
+    {
+      "id": "ref-c773e9417c",
+      "url": "https://alphagrowth.io/ko/spaces/looks-good-send-it-bonk-szn-ep-39-w-momo",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "MOMO participant appearance and community context; no dated BONKfun approval record.",
+      "kind": "Public project, package or third-party reference"
+    },
+    {
+      "id": "unofficial.json",
+      "url": "https://api.github.com/repos/artgas1/LetsbonkSDK/commits/main",
+      "accessed_date": "2026-12-12",
+      "kind": "Public project, package or third-party reference",
+      "retrieval": "HTTP success",
+      "bytes": 2183,
+      "response_sha256": "31fe81edef116f40605f64af93a73afeb673eb5a4cd3619616a72eed433c7fc5"
+    },
+    {
+      "id": "gh-rpc.json",
+      "url": "https://api.github.com/search/repositories?q=letsbonk+sdk&per_page=5",
+      "accessed_date": "2026-12-12",
+      "kind": "Public project, package or third-party reference",
+      "retrieval": "HTTP success",
+      "bytes": 12264,
+      "response_sha256": "8492577cdf4c5195ea2d3b2a764efe6b330c9b618960bf4a2090f17d24ef4029"
+    },
+    {
+      "id": "rewards-ui",
+      "url": "https://bonk.fun/",
+      "accessed_date": "2026-12-12",
+      "kind": "Public project, package or third-party reference",
+      "retrieval": "HTTP success",
+      "bytes": 579,
+      "response_sha256": "ab091d9ac73593a10f77cbf9cb331922eff08f2be882313f0b616695bffaf7c0"
+    },
+    {
+      "id": "ref-44ae8ae6fa",
+      "url": "https://bonkcompany.fun/",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "USD1 Company participant statement identifying mint, community label and reserve policy.",
+      "kind": "Public project, package or third-party reference"
+    },
+    {
+      "id": "ref-95e74641f1",
+      "url": "https://github.com/GMGNAI/gmgn-skills",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "GMGN public developer resources.",
+      "kind": "Public project, package or third-party reference"
+    },
+    {
+      "id": "ref-4f4974da9d",
+      "url": "https://github.com/artgas1/LetsbonkSDK",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "Unofficial wrapper, head e9e1e0bf685f016d0905ff2304e539729a8c5302.",
+      "kind": "Public project, package or third-party reference"
+    },
+    {
+      "id": "ref-3754829edd",
+      "url": "https://link.me/valentinesol",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "Community page and mint context.",
+      "kind": "Public project, package or third-party reference"
+    },
+    {
+      "id": "ref-f46e81331b",
+      "url": "https://opensea.io/token/solana/G4zwEA9NSd3nMBbEj31MMPq2853Brx2oGsKzex3ebonk",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "Public project description referring to community takeover.",
+      "kind": "Public project, package or third-party reference"
+    },
+    {
+      "id": "npm-other.json",
+      "url": "https://registry.npmjs.org/-/v1/search?text=letsbonk&size=8",
+      "accessed_date": "2026-12-12",
+      "kind": "Public project, package or third-party reference",
+      "retrieval": "HTTP success",
+      "bytes": 4891,
+      "response_sha256": "bb87f359f9bf8ea1cd40b732a5f6922da522771da50f2201203aa284fe30b78f"
+    },
+    {
+      "id": "othernpm.json",
+      "url": "https://registry.npmjs.org/letsbonkdotfun-sdk/latest",
+      "accessed_date": "2026-12-12",
+      "kind": "Public project, package or third-party reference",
+      "retrieval": "HTTP success",
+      "bytes": 3217,
+      "response_sha256": "986639e5a24e5aeadc5cad677396bc9dfe8ca1ee2d0812c185da604c1297dc1a"
+    },
+    {
+      "id": "ref-854e2e830d",
+      "url": "https://thebelieflesscoin.com/Whitepaper.pdf#page=2",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "Project whitepaper page 2 identifies community treasury and activity. Exact wallet matches the on-chain delegate.",
+      "kind": "Public project, package or third-party reference"
+    },
+    {
+      "id": "ref-38c907b79f",
+      "url": "https://www.codeflex.si/cto/9tqjeRS1swj36Ee5C1iGiwAxjQJNGAVCzaTLwFY8bonk/",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "Third-party community profile context for Ani.",
+      "kind": "Public project, package or third-party reference"
+    },
+    {
+      "id": "ref-db83debf47",
+      "url": "https://www.npmjs.com/package/letsbonkdotfun-sdk",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "Unofficial published package 1.1.1.",
+      "kind": "Public project, package or third-party reference"
+    },
+    {
+      "id": "ref-888c02038e",
+      "url": "https://blockchains.github.io/memecoin-markets/token/solana/4SngaZ3N9ELjCqh6P3MeA3r4Hi2Dx1MDn2H4ijcDbonk/",
+      "accessed_date": "2026-12-12",
+      "kind": "Public project, participant or secondary archive",
+      "access_note": "Full mint cross-check for Sleepless."
+    },
+    {
+      "id": "ref-aeaf36f43d",
+      "url": "https://launch-mint-v1.raydium.io/get/by/mints?ids=4SngaZ3N9ELjCqh6P3MeA3r4Hi2Dx1MDn2H4ijcDbonk",
+      "accessed_date": "2026-12-12",
+      "kind": "Public project, participant or secondary archive",
+      "access_note": "Mint, launch creator, metadata and migrated market checked against signed deployment for SLEEPLESS COIN."
+    },
+    {
+      "id": "ref-8408e632e7",
+      "url": "https://launch-mint-v1.raydium.io/get/by/mints?ids=7VENy6wCjBChAMGpjPQCPYJDeYJGFr5NZUxk7uQ7bonk",
+      "accessed_date": "2026-12-12",
+      "kind": "Public project, participant or secondary archive",
+      "access_note": "Mint, launch creator, metadata and migrated market checked against signed deployment for Capybara."
+    },
+    {
+      "id": "ref-c45a165de3",
+      "url": "https://ngntipkolamrenang.twstalker.com/GerladC_",
+      "accessed_date": "2026-12-12",
+      "kind": "Public project, participant or secondary archive",
+      "access_note": "Archived @thecapytoken announcement with exact community multisig and public signers. Evidence available in indexed page; direct fetch returned 403."
+    },
+    {
+      "id": "ref-4a43619221",
+      "url": "https://ngntipkolamrenang.twstalker.com/cryptor_jj",
+      "accessed_date": "2026-12-12",
+      "kind": "Public project, participant or secondary archive",
+      "access_note": "Archive of @996gang stating Sleepless and BONKfun completed a fee redirection. Available in indexed page; direct fetch returned 403."
+    },
+    {
+      "id": "ref-fe4f0b2e8f",
+      "url": "https://site.twstalker.com/GraphiteProto",
+      "accessed_date": "2026-12-12",
+      "kind": "Public project, participant or secondary archive",
+      "access_note": "Developer account attributes its BONKfun integration work and shift toward quote-only CPMM reward realization."
+    },
+    {
+      "id": "ref-64fb1a756c",
+      "url": "https://www.coingecko.com/en/coins/sleepless-coin",
+      "accessed_date": "2026-12-12",
+      "kind": "Public project, participant or secondary archive",
+      "access_note": "Sleepless Coin identity and BONK ecosystem reference."
+    },
+    {
+      "id": "ref-d0ee0b1178",
+      "url": "https://www.sotwe.com/graphiteproto",
+      "accessed_date": "2026-12-12",
+      "kind": "Public project, participant or secondary archive",
+      "access_note": "Secondary archive of the same Graphite developer statement."
+    },
+    {
+      "id": "ref-560a6e4f3c",
+      "url": "https://www.teapaw.org/smokedonsol/reposts",
+      "accessed_date": "2026-12-12",
+      "kind": "Public project, participant or secondary archive",
+      "access_note": "Archive of the recognition poll and December 19 post. The surrounding posts concern different coins."
+    },
+    {
+      "id": "ref-1cf4f36564",
+      "url": "https://x.com/wassplol/status/2001872551447007396",
+      "accessed_date": "2026-12-12",
+      "kind": "Public project, participant or secondary archive",
+      "access_note": "Participant describes a recognition poll. Specificity to one case."
+    },
+    {
+      "id": "ref-23ba7a7f59",
+      "url": "https://x.com/wassplol/status/2002140168569151750",
+      "accessed_date": "2026-12-12",
+      "kind": "Public project, participant or secondary archive",
+      "access_note": "Participant reports approval. The text omits the mint and the associated image could not be verified."
+    },
+    {
+      "id": "revenue.html",
+      "url": "https://revenue.letsbonk.fun/",
+      "accessed_date": "2026-12-12",
+      "kind": "Publisher or named public account",
+      "retrieval": "HTTP success",
+      "bytes": 170421,
+      "response_sha256": "6a71ba9841a8b4fefcdc5f555966904617efe0f8cd1515d3ba99b9168fd2e010",
+      "access_note": "revenue dashboard"
+    },
+    {
+      "id": "rewards.html",
+      "url": "https://rewards.bonk.fun/",
+      "accessed_date": "2026-12-12",
+      "kind": "Publisher or named public account",
+      "retrieval": "<urlopen error [Errno 11001] getaddrinfo failed>",
+      "access_note": "bond reward pool"
+    },
+    {
+      "id": "front.html",
+      "url": "https://www.letsbonk.fun/",
+      "accessed_date": "2026-12-12",
+      "response_sha256": "ab091d9ac73593a10f77cbf9cb331922eff08f2be882313f0b616695bffaf7c0",
+      "kind": "Publisher or named public account",
+      "retrieval": "HTTP success",
+      "bytes": 579,
+      "access_note": "BONKfun production Vue application entry."
+    },
+    {
+      "id": "AdvancedView-DfMI9Wuw.js",
+      "url": "https://www.letsbonk.fun/assets/AdvancedView-DfMI9Wuw.js",
+      "accessed_date": "2026-12-12",
+      "kind": "Publisher or named public account",
+      "retrieval": "HTTP success",
+      "bytes": 50943,
+      "response_sha256": "595996fe812a07e5a5e518dff5367b7436fdf5d6e98f5fc92300f3706c568fe0",
+      "access_note": "advanced view"
+    },
+    {
+      "id": "CoinView-WcfbBssU.js",
+      "url": "https://www.letsbonk.fun/assets/CoinView-WcfbBssU.js",
+      "accessed_date": "2026-12-12",
+      "kind": "Publisher or named public account",
+      "retrieval": "HTTP success",
+      "bytes": 128562,
+      "response_sha256": "3104f8cde6ae701a73d86302f0c20f4473a05c13e3290e86c85950e53845de2f",
+      "access_note": "coin view"
+    },
+    {
+      "id": "CreateTokenView-Cr8UwPpM.js",
+      "url": "https://www.letsbonk.fun/assets/CreateTokenView-Cr8UwPpM.js",
+      "accessed_date": "2026-12-12",
+      "kind": "Publisher or named public account",
+      "retrieval": "HTTP success",
+      "bytes": 3710219,
+      "response_sha256": "f73b0481f2a0ca95601d5b5501461900c44b23c904b506f591b848ba8ec3c4e7",
+      "access_note": "create view"
+    },
+    {
+      "id": "CreatorRewardsView-D86QYzpH.js",
+      "url": "https://www.letsbonk.fun/assets/CreatorRewardsView-D86QYzpH.js",
+      "accessed_date": "2026-12-12",
+      "kind": "Publisher or named public account",
+      "retrieval": "HTTP success",
+      "bytes": 1933154,
+      "response_sha256": "0e7d882a9a00ae6738cc89ad2104b14e6e50ec4140efa4e019d085a124d489ff",
+      "access_note": "creator rewards view"
+    },
+    {
+      "id": "HomeView-DNtUOka6.js",
+      "url": "https://www.letsbonk.fun/assets/HomeView-DNtUOka6.js",
+      "accessed_date": "2026-12-12",
+      "kind": "Publisher or named public account",
+      "retrieval": "HTTP success",
+      "bytes": 53997,
+      "response_sha256": "8bb26ae4f3df5cf49b8c681b8e86a384ede0b2719948864f407058e09c91a209",
+      "access_note": "home view"
+    },
+    {
+      "id": "ProfileView-Cfni8JUi.js",
+      "url": "https://www.letsbonk.fun/assets/ProfileView-Cfni8JUi.js",
+      "accessed_date": "2026-12-12",
+      "kind": "Publisher or named public account",
+      "retrieval": "HTTP success",
+      "bytes": 45321,
+      "response_sha256": "22ad94fe463c781170f676dc6c608e4b6f4e427318ecff690444acb05192fa52",
+      "access_note": "profile view"
+    },
+    {
+      "id": "QuickCoinLaunch-C_B3Sm0m.js",
+      "url": "https://www.letsbonk.fun/assets/QuickCoinLaunch-C_B3Sm0m.js",
+      "accessed_date": "2026-12-12",
+      "kind": "Publisher or named public account",
+      "retrieval": "HTTP success",
+      "bytes": 21746,
+      "response_sha256": "12cd3c9943c9feeace6f7e2892d881ab622ceb44087a9487e10555f364c8b8d1"
+    },
+    {
+      "id": "TermsOfServiceView-Bkk26gil.js",
+      "url": "https://www.letsbonk.fun/assets/TermsOfServiceView-Bkk26gil.js",
+      "accessed_date": "2026-12-12",
+      "kind": "Publisher or named public account",
+      "retrieval": "HTTP success",
+      "bytes": 25255,
+      "response_sha256": "af8138f6442d903693ce8ab844af1db0a4104e21a46a3c87d41edb6efa37d000",
+      "access_note": "BONKfun terms"
+    },
+    {
+      "id": "TradingCompetitionView-BMddmr6o.js",
+      "url": "https://www.letsbonk.fun/assets/TradingCompetitionView-BMddmr6o.js",
+      "accessed_date": "2026-12-12",
+      "kind": "Publisher or named public account",
+      "retrieval": "HTTP success",
+      "bytes": 29417,
+      "response_sha256": "ee71254d49de28d1097db93c2cba9243cb457ab182d3c41d9a23498a123020b5"
+    },
+    {
+      "id": "advanced-B0OgI494.js",
+      "url": "https://www.letsbonk.fun/assets/advanced-B0OgI494.js",
+      "accessed_date": "2026-12-12",
+      "kind": "Publisher or named public account",
+      "retrieval": "HTTP success",
+      "bytes": 8651,
+      "response_sha256": "9b4478845e94bafab163f1ebf3a02a5a30826c3011477ff04733b3d6fda2f8c3"
+    },
+    {
+      "id": "front.js",
+      "url": "https://www.letsbonk.fun/assets/index-CgMZk6UN.js",
+      "accessed_date": "2026-12-12",
+      "response_sha256": "05578ca602d8854147c5dd3502dbb77389e8a45430327a364169ec8f57bec6b0",
+      "kind": "Publisher or named public account",
+      "retrieval": "HTTP success",
+      "bytes": 1819994,
+      "access_note": "BONKfun app entry"
+    },
+    {
+      "id": "ref-59201e6654",
+      "url": "https://x.com/SolBunks/status/1948985673567928728",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "Original status URL. Content checked through named public post, archive or both.",
+      "kind": "Publisher or named public account"
+    },
+    {
+      "id": "ref-4e1fb24d80",
+      "url": "https://x.com/SolBunks/status/1948997779340050444",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "Original status URL. Content checked through named public post, archive or both.",
+      "kind": "Publisher or named public account"
+    },
+    {
+      "id": "ref-c416a3eec2",
+      "url": "https://x.com/SolBunks/status/1950478338297880984",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "Original status URL. Content checked through named public post, archive or both.",
+      "kind": "Publisher or named public account"
+    },
+    {
+      "id": "ref-7369a79248",
+      "url": "https://x.com/SolportTom/status/1930287391584965098",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "Original status URL. Content checked through named public post, archive or both.",
+      "kind": "Publisher or named public account"
+    },
+    {
+      "id": "ref-e9801fd85f",
+      "url": "https://x.com/bonk_fun/status/1958255422974124232",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "Original status URL. Content checked through named public post, archive or both.",
+      "kind": "Publisher or named public account"
+    },
+    {
+      "id": "ref-080faefbb4",
+      "url": "https://x.com/bonk_fun/status/2020951315925565924",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "Original status URL. Content checked through named public post, archive or both.",
+      "kind": "Publisher or named public account"
+    },
+    {
+      "id": "ref-9bbbb0a99c",
+      "url": "https://x.com/bonk_fun/status/2022003421625331995",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "Original status URL. Content checked through named public post, archive or both.",
+      "kind": "Publisher or named public account"
+    },
+    {
+      "id": "ref-7776a2cfe5",
+      "url": "https://x.com/bonkfun",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "Requested BONKfun social profile. Public post archives and dated publisher statements were used where X did not expose a full page.",
+      "kind": "Publisher or named public account"
+    },
+    {
+      "id": "cpconfigs.json",
+      "url": "https://api-v3.raydium.io/main/cpmm-config",
+      "accessed_date": "2026-12-12",
+      "response_sha256": "07859a8114396f679161599f5abcbd7090287af1a0157d84aacb2ab4f76f5826",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 5226,
+      "access_note": "CPMM config API"
     },
     {
       "id": "raydium-cp-swap.head",
@@ -87,61 +786,1373 @@
       "accessed_date": "2026-12-12",
       "response_sha256": "dd91ae552a93c91eb82b57bf1f3b48b28955b4255f33d8a96a51c3b21718f6f3",
       "commit": "3d69122790e97cd6aff24e8ba95940793773f58c",
-      "commit_date": "2026-11-01T14:25:55Z"
+      "commit_date": "2026-11-01T14:25:55Z",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 72074
     },
     {
-      "id": "front.js",
-      "url": "https://www.letsbonk.fun/assets/index-CgMZk6UN.js",
+      "id": "raydium-docs-v1.head",
+      "url": "https://api.github.com/repos/raydium-io/raydium-docs-v1/commits/main",
       "accessed_date": "2026-12-12",
-      "response_sha256": "05578ca602d8854147c5dd3502dbb77389e8a45430327a364169ec8f57bec6b0"
+      "response_sha256": "1fb34ab5675e2eb20cded04a26f3a4dcad21012b4f9db6d78c28f2116e812e7c",
+      "commit": "2d040c47b2a5c8117c030102798c9ed9660b7f22",
+      "commit_date": "2026-12-04T05:48:07Z",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 1239719
     },
     {
-      "id": "raydium-idl__raydium_launchpad~raydium_launchpad.json",
-      "url": "https://raw.githubusercontent.com/raydium-io/raydium-idl/e7e0c96fe77bcf6a020b84a44c47a722aac8e359/raydium_launchpad/raydium_launchpad.json",
+      "id": "raydium-idl.head",
+      "url": "https://api.github.com/repos/raydium-io/raydium-idl/commits/master",
       "accessed_date": "2026-12-12",
-      "response_sha256": "963189409945069409f32e345d4adf2892e0b3ca1be504372577fe34a23c6cdb"
-    },
-    {
-      "id": "raydium-sdk-V2-demo__src~launchpad~createBonkMintApi.ts",
-      "url": "https://raw.githubusercontent.com/raydium-io/raydium-sdk-V2-demo/e033dd14f597d3946b133135f634127f9127597c/src/launchpad/createBonkMintApi.ts",
-      "accessed_date": "2026-12-12",
-      "response_sha256": "222ab15fe7c7417290a1205453b18e1b066aff5e3b67597ebdbfb00c1ed1c9b0"
-    },
-    {
-      "id": "raydium-docs-v1__products~launchlab~platform-config.mdx",
-      "url": "https://raw.githubusercontent.com/raydium-io/raydium-docs-v1/2d040c47b2a5c8117c030102798c9ed9660b7f22/products/launchlab/platform-config.mdx",
-      "accessed_date": "2026-12-12",
-      "response_sha256": "0efa0d8bf5e97b4bb7681b8c270303cb2ff06729993fc88dea82d630b7c44b6c"
-    },
-    {
-      "id": "raydium-docs-v1__user-flows~how-creator-fees-work.mdx",
-      "url": "https://raw.githubusercontent.com/raydium-io/raydium-docs-v1/2d040c47b2a5c8117c030102798c9ed9660b7f22/user-flows/how-creator-fees-work.mdx",
-      "accessed_date": "2026-12-12",
-      "response_sha256": "acc9ede010ed3790492e98a4c389ab4d431b42a3075b362c0bb2572f8d880a83"
+      "response_sha256": "33cd88caf6bc77d0f568c89e490b64061d8c9e1ddc4bd8f701e460f1da7e97fd",
+      "commit": "e7e0c96fe77bcf6a020b84a44c47a722aac8e359",
+      "commit_date": "2026-05-18T09:58:39Z",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 145041
     },
     {
       "id": "idl-history.json",
       "url": "https://api.github.com/repos/raydium-io/raydium-idl/commits?path=raydium_launchpad/raydium_launchpad.json&per_page=100",
       "accessed_date": "2026-12-12",
-      "response_sha256": "953bdf318dca7fb32079f96fe6c5af61d993433b4bdc386f397176c48da3de52"
+      "response_sha256": "953bdf318dca7fb32079f96fe6c5af61d993433b4bdc386f397176c48da3de52",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 3199
+    },
+    {
+      "id": "raydium-sdk-V2-demo.head",
+      "url": "https://api.github.com/repos/raydium-io/raydium-sdk-V2-demo/commits/master",
+      "accessed_date": "2026-12-12",
+      "response_sha256": "634bb48502731c8957054af37cb154e2d705c69e518039ba96b5d6b74f747937",
+      "commit": "e033dd14f597d3946b133135f634127f9127597c",
+      "commit_date": "2026-11-25T06:59:32Z",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 5778
     },
     {
       "id": "demo-history.json",
       "url": "https://api.github.com/repos/raydium-io/raydium-sdk-V2-demo/commits?path=src/launchpad/createBonkMintApi.ts&per_page=100",
       "accessed_date": "2026-12-12",
-      "response_sha256": "d44689b9a16fe203a1e72445ea3550575c538fe783695920a48bf7d5bf1e99a7"
+      "response_sha256": "d44689b9a16fe203a1e72445ea3550575c538fe783695920a48bf7d5bf1e99a7",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 10022
+    },
+    {
+      "id": "raydium-sdk-V2.head",
+      "url": "https://api.github.com/repos/raydium-io/raydium-sdk-V2/commits/master",
+      "accessed_date": "2026-12-12",
+      "response_sha256": "9f687eb7ce0be11c4072f3533e8d60a905d35839b016792a60750bd30dd5a536",
+      "commit": "e7e5cabe9e3befbb80f96bb36f0a54f445dba029",
+      "commit_date": "2026-12-03T15:54:41Z",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 45158
     },
     {
       "id": "sdk-history.json",
       "url": "https://api.github.com/repos/raydium-io/raydium-sdk-V2/commits?path=src/raydium/launchpad/instrument.ts&per_page=100",
       "accessed_date": "2026-12-12",
-      "response_sha256": "cdc08c872879f08c34151e0ce17f56c5b238a0d7b7e6ab63900099b7a44c7e98"
+      "response_sha256": "cdc08c872879f08c34151e0ce17f56c5b238a0d7b7e6ab63900099b7a44c7e98",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 86017
     },
     {
-      "id": "buybackfx.json",
-      "url": "https://api.fxtwitter.com/status/2022003421625331995",
+      "id": "gh-discussion.json",
+      "url": "https://api.github.com/repos/raydium-io/raydium-sdk-V2/issues/170",
       "accessed_date": "2026-12-12",
-      "response_sha256": "99b1d62b6680b38035ebd032429ead38e60b2daa7d107f55e0a2c386858c64f1"
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 3492,
+      "response_sha256": "cb72576173819daf892f237b976e436f0d7dd1ca79f24063f1fce6c4f97367dd"
+    },
+    {
+      "id": "register-probe.json",
+      "url": "https://api.github.com/repos/raydium-io/raydium-sdk-V2/pulls/170",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 17543,
+      "response_sha256": "d6641347b6202ae1bcff96622f120ec3a82bfc1d6ede70ed75afa5bfef84adcb"
+    },
+    {
+      "id": "ref-5de043d52d",
+      "url": "https://docs.raydium.io/",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "Raydium documentation entry; current dated IDLs and product-specific sources are catalogued below.",
+      "kind": "Raydium documentation, code or public service"
+    },
+    {
+      "id": "ref-cb8eb2d49f",
+      "url": "https://docs.raydium.io/api-reference/launch-auth-v1/overview",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "Auth API",
+      "kind": "Raydium documentation, code or public service"
+    },
+    {
+      "id": "authapi.md",
+      "url": "https://docs.raydium.io/api-reference/launch-auth-v1/overview.md",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 2981,
+      "response_sha256": "e1995dea83f7c78547b6152c9ab8d5a879d8ebfdfd6e5793df3a4236c2a5c28f"
+    },
+    {
+      "id": "ref-8c213a12e7",
+      "url": "https://docs.raydium.io/api-reference/launch-history-v1/overview",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "History API",
+      "kind": "Raydium documentation, code or public service"
+    },
+    {
+      "id": "historyapi.md",
+      "url": "https://docs.raydium.io/api-reference/launch-history-v1/overview.md",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 2247,
+      "response_sha256": "0e56c24dec9e47f06ef37229bc2711a67a722f44861eb5ce69600bec247edcef"
+    },
+    {
+      "id": "detailsapi.md",
+      "url": "https://docs.raydium.io/api-reference/launch-mint-v1-endpoints/details/get-mint-details.md",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 2032,
+      "response_sha256": "8e46422634419dd89dbabdc49b50096f21bd41e6c44aa24704b12aa49df707cf"
+    },
+    {
+      "id": "bonklist.md",
+      "url": "https://docs.raydium.io/api-reference/launch-mint-v1-endpoints/discovery/list-bonk-mints.md",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 1927,
+      "response_sha256": "0b6b8a70fda0c46b5e2f4e58d9f42b24b5e20e4cbd3831a407906d733fc2145f"
+    },
+    {
+      "id": "api-list-doc.md",
+      "url": "https://docs.raydium.io/api-reference/launch-mint-v1-endpoints/discovery/list-mints-with-sorting.md",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 2151,
+      "response_sha256": "52043b436543802079b384a8bc23d03a6a06f67c756ac0515ba96a5136e133ec"
+    },
+    {
+      "id": "ref-5a1291b176",
+      "url": "https://docs.raydium.io/api-reference/launch-mint-v1/overview",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "Mint API",
+      "kind": "Raydium documentation, code or public service"
+    },
+    {
+      "id": "listapi.md",
+      "url": "https://docs.raydium.io/api-reference/launch-mint-v1/overview.md",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 2124,
+      "response_sha256": "2d9158aa63a97745349994100d7ac6f2f94d52db52090d19e51552e7068de5d6"
+    },
+    {
+      "id": "docs_index.txt",
+      "url": "https://docs.raydium.io/llms.txt",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 70010,
+      "response_sha256": "fca0b7eb1d54d4463f4698e5ccfdbcbd6777c5e1f8d727428edfcc48a558b426"
+    },
+    {
+      "id": "changes.md",
+      "url": "https://docs.raydium.io/reference/changelog/2026-08-17-launchlab-cpmm-only-platform-config.md",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 7045,
+      "response_sha256": "3b8c44e4bcb60e1333e217c435075e3be986e38e3331f8dc4a15aa13c63f9d72"
+    },
+    {
+      "id": "rayaddrs.md",
+      "url": "https://docs.raydium.io/reference/program-addresses.md",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 22344,
+      "response_sha256": "674508b18eb797f3b8c167e7a82a88dc686de96816c61b22514b60d604404bbb"
+    },
+    {
+      "id": "ref-9fefdb14a6",
+      "url": "https://github.com/raydium-io/raydium-cp-swap",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "Public repository, pinned head 3d69122790e97cd6aff24e8ba95940793773f58c.",
+      "kind": "Raydium documentation, code or public service",
+      "commit": "3d69122790e97cd6aff24e8ba95940793773f58c",
+      "commit_date": "2026-11-01T14:25:55Z"
+    },
+    {
+      "id": "ref-1df7bc6334",
+      "url": "https://github.com/raydium-io/raydium-docs-v1",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "Public repository, pinned head 2d040c47b2a5c8117c030102798c9ed9660b7f22.",
+      "kind": "Raydium documentation, code or public service",
+      "commit": "2d040c47b2a5c8117c030102798c9ed9660b7f22",
+      "commit_date": "2026-12-04T05:48:07Z"
+    },
+    {
+      "id": "ref-73012115b5",
+      "url": "https://github.com/raydium-io/raydium-docs-v1/blob/2d040c47b2a5c8117c030102798c9ed9660b7f22/products/launchlab/platform-config.mdx",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "platform config reference",
+      "kind": "Raydium documentation, code or public service",
+      "commit": "2d040c47b2a5c8117c030102798c9ed9660b7f22"
+    },
+    {
+      "id": "ref-d436da89fc",
+      "url": "https://github.com/raydium-io/raydium-docs-v1/blob/2d040c47b2a5c8117c030102798c9ed9660b7f22/products/launchlab/platforms.mdx",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "platform registration",
+      "kind": "Raydium documentation, code or public service",
+      "commit": "2d040c47b2a5c8117c030102798c9ed9660b7f22"
+    },
+    {
+      "id": "ref-c8c204052a",
+      "url": "https://github.com/raydium-io/raydium-docs-v1/blob/2d040c47b2a5c8117c030102798c9ed9660b7f22/products/launchlab/tips-and-gotchas/redistribute-creator-fees.mdx",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "Raydium fee redistribution",
+      "kind": "Raydium documentation, code or public service",
+      "commit": "2d040c47b2a5c8117c030102798c9ed9660b7f22"
+    },
+    {
+      "id": "ref-3b08a344f3",
+      "url": "https://github.com/raydium-io/raydium-docs-v1/blob/2d040c47b2a5c8117c030102798c9ed9660b7f22/public/idl/cpmm/2026-10-30/raydium_cp_swap.json",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "October CPMM IDL",
+      "kind": "Raydium documentation, code or public service",
+      "commit": "2d040c47b2a5c8117c030102798c9ed9660b7f22"
+    },
+    {
+      "id": "ref-f598f91f9e",
+      "url": "https://github.com/raydium-io/raydium-docs-v1/blob/2d040c47b2a5c8117c030102798c9ed9660b7f22/public/idl/launchlab/2026-12-07/raydium_launchpad.json",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "December LaunchLab IDL",
+      "kind": "Raydium documentation, code or public service",
+      "commit": "2d040c47b2a5c8117c030102798c9ed9660b7f22"
+    },
+    {
+      "id": "ref-b72dd477c3",
+      "url": "https://github.com/raydium-io/raydium-docs-v1/blob/2d040c47b2a5c8117c030102798c9ed9660b7f22/reference/changelog/2026-08-17-launchlab-cpmm-only-platform-config.mdx",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "August migration change",
+      "kind": "Raydium documentation, code or public service",
+      "commit": "2d040c47b2a5c8117c030102798c9ed9660b7f22"
+    },
+    {
+      "id": "ref-ecb7e19bcb",
+      "url": "https://github.com/raydium-io/raydium-docs-v1/blob/2d040c47b2a5c8117c030102798c9ed9660b7f22/reference/changelog/2026-09-09-launchlab-anchor-1-and-excess-lamports.mdx",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "September interface change",
+      "kind": "Raydium documentation, code or public service",
+      "commit": "2d040c47b2a5c8117c030102798c9ed9660b7f22"
+    },
+    {
+      "id": "ref-c092d0e0a3",
+      "url": "https://github.com/raydium-io/raydium-docs-v1/blob/2d040c47b2a5c8117c030102798c9ed9660b7f22/reference/changelog/2026-12-07-launchlab-fee-vault-migration.mdx",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "December rollout",
+      "kind": "Raydium documentation, code or public service",
+      "commit": "2d040c47b2a5c8117c030102798c9ed9660b7f22"
+    },
+    {
+      "id": "ref-7586f776b1",
+      "url": "https://github.com/raydium-io/raydium-docs-v1/blob/2d040c47b2a5c8117c030102798c9ed9660b7f22/reference/idl/launchlab.mdx",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "dated IDL archive",
+      "kind": "Raydium documentation, code or public service",
+      "commit": "2d040c47b2a5c8117c030102798c9ed9660b7f22"
+    },
+    {
+      "id": "ref-0c43311a34",
+      "url": "https://github.com/raydium-io/raydium-docs-v1/blob/2d040c47b2a5c8117c030102798c9ed9660b7f22/user-flows/how-creator-fees-work.mdx",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "Raydium creator fees",
+      "kind": "Raydium documentation, code or public service",
+      "commit": "2d040c47b2a5c8117c030102798c9ed9660b7f22"
+    },
+    {
+      "id": "ref-15b5c8a89a",
+      "url": "https://github.com/raydium-io/raydium-docs-v1/blob/main/products/launchlab/platform-config.mdx",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "Mandatory platform guide; accessible; reconcile mutable config with finalized data.",
+      "kind": "Raydium documentation, code or public service"
+    },
+    {
+      "id": "ref-53aecc0592",
+      "url": "https://github.com/raydium-io/raydium-docs-v1/blob/main/user-flows/how-creator-fees-work.mdx",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "Mandatory fee guide; accessible; compare historical and contemporary migration periods.",
+      "kind": "Raydium documentation, code or public service"
+    },
+    {
+      "id": "ref-79820038bf",
+      "url": "https://github.com/raydium-io/raydium-idl",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "Public repository, pinned head e7e0c96fe77bcf6a020b84a44c47a722aac8e359.",
+      "kind": "Raydium documentation, code or public service",
+      "commit": "e7e0c96fe77bcf6a020b84a44c47a722aac8e359",
+      "commit_date": "2026-05-18T09:58:39Z"
+    },
+    {
+      "id": "ref-5632bb7f65",
+      "url": "https://github.com/raydium-io/raydium-idl/blob/e7e0c96fe77bcf6a020b84a44c47a722aac8e359/raydium_launchpad/raydium_launchpad.json",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "May LaunchLab IDL",
+      "kind": "Raydium documentation, code or public service",
+      "commit": "e7e0c96fe77bcf6a020b84a44c47a722aac8e359"
+    },
+    {
+      "id": "ref-7923958fd0",
+      "url": "https://github.com/raydium-io/raydium-sdk-V2",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "Public repository, pinned head e7e5cabe9e3befbb80f96bb36f0a54f445dba029.",
+      "kind": "Raydium documentation, code or public service",
+      "commit": "e7e5cabe9e3befbb80f96bb36f0a54f445dba029",
+      "commit_date": "2026-12-03T15:54:41Z"
+    },
+    {
+      "id": "ref-1d565d9c83",
+      "url": "https://github.com/raydium-io/raydium-sdk-V2-demo",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "Public repository, pinned head e033dd14f597d3946b133135f634127f9127597c.",
+      "kind": "Raydium documentation, code or public service",
+      "commit": "e033dd14f597d3946b133135f634127f9127597c",
+      "commit_date": "2026-11-25T06:59:32Z"
+    },
+    {
+      "id": "ref-468d19f9a0",
+      "url": "https://github.com/raydium-io/raydium-sdk-V2-demo/blob/e033dd14f597d3946b133135f634127f9127597c/src/launchpad/createBonkMintApi.ts",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "BONK mint demo",
+      "kind": "Raydium documentation, code or public service",
+      "commit": "e033dd14f597d3946b133135f634127f9127597c"
+    },
+    {
+      "id": "ref-f666fc35f8",
+      "url": "https://github.com/raydium-io/raydium-sdk-V2-demo/blob/e033dd14f597d3946b133135f634127f9127597c/src/launchpad/createPlatform.ts",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "registration demo",
+      "kind": "Raydium documentation, code or public service",
+      "commit": "e033dd14f597d3946b133135f634127f9127597c"
+    },
+    {
+      "id": "ref-3d32aa8a06",
+      "url": "https://github.com/raydium-io/raydium-sdk-V2-demo/blob/master/src/launchpad/createBonkMintApi.ts",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "Mandatory example; accessible, historical service assumptions. See pinned snapshot.",
+      "kind": "Raydium documentation, code or public service"
+    },
+    {
+      "id": "ref-04867abec4",
+      "url": "https://github.com/raydium-io/raydium-sdk-V2/blob/e7e5cabe9e3befbb80f96bb36f0a54f445dba029/src/raydium/launchpad/curve/constantProductCurve.ts",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "SDK curve math",
+      "kind": "Raydium documentation, code or public service",
+      "commit": "e7e5cabe9e3befbb80f96bb36f0a54f445dba029"
+    },
+    {
+      "id": "ref-892681f02f",
+      "url": "https://github.com/raydium-io/raydium-sdk-V2/blob/e7e5cabe9e3befbb80f96bb36f0a54f445dba029/src/raydium/launchpad/instrument.ts",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "SDK instruction source",
+      "kind": "Raydium documentation, code or public service",
+      "commit": "e7e5cabe9e3befbb80f96bb36f0a54f445dba029"
+    },
+    {
+      "id": "ref-752bac541d",
+      "url": "https://github.com/raydium-io/raydium-sdk-V2/blob/e7e5cabe9e3befbb80f96bb36f0a54f445dba029/src/raydium/launchpad/launchpad.ts",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "SDK launch builder",
+      "kind": "Raydium documentation, code or public service",
+      "commit": "e7e5cabe9e3befbb80f96bb36f0a54f445dba029"
+    },
+    {
+      "id": "ref-42e252b1bc",
+      "url": "https://github.com/raydium-io/raydium-sdk-V2/blob/e7e5cabe9e3befbb80f96bb36f0a54f445dba029/src/raydium/launchpad/layout.ts",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "SDK layouts",
+      "kind": "Raydium documentation, code or public service",
+      "commit": "e7e5cabe9e3befbb80f96bb36f0a54f445dba029"
+    },
+    {
+      "id": "ref-680321e2d1",
+      "url": "https://github.com/raydium-io/raydium-sdk-V2/blob/e7e5cabe9e3befbb80f96bb36f0a54f445dba029/src/raydium/launchpad/pda.ts",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "SDK PDA derivations",
+      "kind": "Raydium documentation, code or public service",
+      "commit": "e7e5cabe9e3befbb80f96bb36f0a54f445dba029"
+    },
+    {
+      "id": "mint_root.json",
+      "url": "https://launch-mint-v1.raydium.io/",
+      "accessed_date": "2026-12-12",
+      "response_sha256": "7f83b1657ff1fc53b92dc18148a1d65dfc2d4b1fa3d677284addd200126d9069",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 12,
+      "access_note": "HTTP success with a short greeting. Resource endpoints are required for protocol data."
+    },
+    {
+      "id": "belief.json",
+      "url": "https://launch-mint-v1.raydium.io/get/by/mints?ids=5XZBbACeyyhTH2NdkwbARQJiKRCT97LCmQGGmFx9bonk",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 3136,
+      "response_sha256": "2e02eb1ec5661a1305938b8b8a43669c2b8e78676eac97fe55c1fe2349f6702c"
+    },
+    {
+      "id": "details12.json",
+      "url": "https://launch-mint-v1.raydium.io/get/by/mints?ids=61qNX1UoKDMypgDJzNGFra3Mb6DQPyUmf6zDayZ7bonk,G4zwEA9NSd3nMBbEj31MMPq2853Brx2oGsKzex3ebonk,83kGGSggYGP2ZEEyvX54SkZR1kFn84RgGCDyptbDbonk,2rVgh6tcU1Hhk58XwD631E2D6iqLV28prSdpBXaLbonk,AtPNZ3Rwcezea16xkjkxULzCMKpSbS2rVEirVfzrnEa6,DHJVYXsikcimtcVo49FAZqYd1XPYPaXezYhbKArJbonk",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 18393,
+      "response_sha256": "23f4d4ead4c7bf6fe3c19107d55f51ba66e96ca427c7cb072c90e34c4f48224d"
+    },
+    {
+      "id": "details0.json",
+      "url": "https://launch-mint-v1.raydium.io/get/by/mints?ids=67Gcb2zHQZKAv7kLXhNkDQRvP6MYW6MZRAcahKjybonk,AWpiFo35mSrSXMbTrXbFsdqZb5LJR3Lb1ET5mMNvbonk,5XZBbACeyyhTH2Ndwqwf62z3jKT97LCmQGGmFx9bonk,CDBdbNqmrLu1PcgjrFG52yxg71QnFhBZcUE6PSFdbonk,Hv69wUkD225TYq111eAar9CtjhNpzBTRFpHkpY3pbonk,9tqjeRS1swj36Ee5C1iGiwAxjQJNGAVCzaTLwFY8bonk",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 15649,
+      "response_sha256": "5a2c79eedda98de47a1883b9add0eb7ceb016d0b3eb4a9ded81a664624b39777"
+    },
+    {
+      "id": "disputed.json",
+      "url": "https://launch-mint-v1.raydium.io/get/by/mints?ids=CDBdbNqmrLu1PcgjrFG52yxg71QnFhBZcUE6PSFdbonk",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 3105,
+      "response_sha256": "2466f9b52f985005cb1190f22d96b081f9906f22d0c47bb33649a8033bf7ca76"
+    },
+    {
+      "id": "ref-1b2059c0c6",
+      "url": "https://launch-mint-v1.raydium.io/get/by/mints?ids=CgryN6PvwKpzXH2NULHYDeLdWvnfcULsa9zRnAzsbonk",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "Friendly Takeover USD1 pool, confirmed by initializer and destination pool.",
+      "kind": "Raydium documentation, code or public service"
+    },
+    {
+      "id": "details18.json",
+      "url": "https://launch-mint-v1.raydium.io/get/by/mints?ids=DShht9B8wCRe5t3oqdPB77PnjJbKxbYaZyuWpZQjbonk",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 3212,
+      "response_sha256": "c76404e20e73111a2336054903ab7439c8e100df7ef534e7557054d97cd9d6e9"
+    },
+    {
+      "id": "details6.json",
+      "url": "https://launch-mint-v1.raydium.io/get/by/mints?ids=USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB,9GtvcnDUvGsuibktxiMjLQ2yyBq5akUahuBs8yANbonk,4daoTLufDmV3ods48Zh8rymaZKBLtgEvuH9qALYLbonk,14HxFS6yxquojf7q2fg8fuSzDeLtLi9wD9bXRuDAbonk,6PMuLSPRz9ae2xPDn5Dc3zH3kDtmE7tTyL8XQKmEbonk,FP2XnGpqP5opNZujB6KPpXYWSAwq7BbTUVUnRij1bonk",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 15603,
+      "response_sha256": "bd34094119eb0a5952dd3ff4019e45730e1c39cfc356bc7322bd776cca519e12"
+    },
+    {
+      "id": "bonkcustom.json",
+      "url": "https://launch-mint-v1.raydium.io/get/list-bonk-custom",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 43177,
+      "response_sha256": "4c026f0307850abc4449386cdc665b712afddedce36d095b615d696b04601a62"
+    },
+    {
+      "id": "controls.json",
+      "url": "https://launch-mint-v1.raydium.io/get/list?size=5&sort=lastTradeTime&platformId=BuM6KDpWiTcxvrpXywWFiw45R2RNH8WURdvqoTDV1BW4",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "id": "bankr-probes.json",
+      "url": "https://launch-mint-v1.raydium.io/get/list?sort=new&size=10&platformId=kNDdb5HKMBFTH9yqRuHMJdhgFvum3A3C7LW5FgAyrFe",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 27971,
+      "response_sha256": "63cbfe71eeb4730da8dc58b97731b3190193633de6edf8ae4940f030bfcb1d93"
+    },
+    {
+      "id": "ab-ROBO LAUNCH.json",
+      "url": "https://launch-mint-v1.raydium.io/get/list?sort=new&size=5&platformId=5KfaUbyvnnWrc3REFsvV3FXFiecrZP4gENtykLg1swN6",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 12439,
+      "response_sha256": "9f6a759ccb3dddd386aee93f9e047e4cfe8cb90514b88f1c2c387a3607a7c7e3"
+    },
+    {
+      "id": "ab-MakeNow.Meme.json",
+      "url": "https://launch-mint-v1.raydium.io/get/list?sort=new&size=5&platformId=79v7Ji2QGtSeZCL2sXRT6V7CW4mpWco8FmMQrU49cayY",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 13642,
+      "response_sha256": "d3eb265d52603b8bab431dccd613386fad09d6d1209cfb90f42066a9293692a0"
+    },
+    {
+      "id": "ab-say.fun.json",
+      "url": "https://launch-mint-v1.raydium.io/get/list?sort=new&size=5&platformId=7C2pWaVqHSeYZVfSoJUmNHab6UcWvfwtnoSLRrvLaanU",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 14521,
+      "response_sha256": "79b7ff985cc429ba0e11721481a8de3e7e935d10d220d95e37c58366fb467e8a"
+    },
+    {
+      "id": "ab-1UP.json",
+      "url": "https://launch-mint-v1.raydium.io/get/list?sort=new&size=5&platformId=Fik3rwATFhbW8sXY2bampmguK9c1SDxjkkgRKFSLDNZo",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 13651,
+      "response_sha256": "672a4c1e93a6cc3a60b435b7bc3691ac033ea76dba38814bad1b0fe072de6658"
+    },
+    {
+      "id": "ab-DegenSafe.json",
+      "url": "https://launch-mint-v1.raydium.io/get/list?sort=new&size=5&platformId=GKLyKXb8XbvEZqif3C4ksRyYf7BP1ASQTLbRScM8oGnB",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 13675,
+      "response_sha256": "64693b9abde60daa164d62b236f9f2e045331781723e2ca6e3f17ad3c4407f63"
+    },
+    {
+      "id": "ab-daoszn.fun.json",
+      "url": "https://launch-mint-v1.raydium.io/get/list?sort=new&size=5&platformId=HyxFDYwhkCLW6iaa1xpxVtxcENPFwargnT5NXtjAy9Jb",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 13643,
+      "response_sha256": "1f5fe4f40b9bb9a68ccb2f791273fea702ade8cfe91231934bb365c9d44cf3ea"
+    },
+    {
+      "id": "listrecent.json",
+      "url": "https://launch-mint-v1.raydium.io/get/list?sort=new&size=8&platformId=FfYek5vEz23cMkWsdJwG2oa6EphsvXSHrGpdALN4g6W1",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 23069,
+      "response_sha256": "d8bb72a8fc46ef610870cd23564ef4ae42f90bbc17168d8cd6794e99fdd03a49"
+    },
+    {
+      "id": "configs.json",
+      "url": "https://launch-mint-v1.raydium.io/main/configs",
+      "accessed_date": "2026-12-12",
+      "response_sha256": "b11b06004f5205e1dc5bcc8a1d0c36f57914def91e710dd6874340173763461d",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 5107,
+      "access_note": "global config API"
+    },
+    {
+      "id": "platforms.json",
+      "url": "https://launch-mint-v1.raydium.io/main/platforms",
+      "accessed_date": "2026-12-12",
+      "response_sha256": "77c7c2bd0d4908c1030375bf5dfcbd94e91fb85fd430925e095f23f63f4f152e",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 17184,
+      "access_note": "platform API"
+    },
+    {
+      "id": "raydium-cp-swap__programs~cp-swap~src~curve~fees.rs",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-cp-swap/3d69122790e97cd6aff24e8ba95940793773f58c/programs/cp-swap/src/curve/fees.rs",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 3037,
+      "response_sha256": "0d0b005123cd9e9e8f4ce92d41a5fedfac390471d17db4d63b700ac5b5ad7ffb",
+      "commit": "3d69122790e97cd6aff24e8ba95940793773f58c"
+    },
+    {
+      "id": "raydium-cp-swap__programs~cp-swap~src~instructions~admin~close_creator_fee_share.rs",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-cp-swap/3d69122790e97cd6aff24e8ba95940793773f58c/programs/cp-swap/src/instructions/admin/close_creator_fee_share.rs",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 1120,
+      "response_sha256": "7cda44bb97facc581a63373a6479f4ecf2bc98442e28ca8764d3867e460c8617",
+      "commit": "3d69122790e97cd6aff24e8ba95940793773f58c"
+    },
+    {
+      "id": "raydium-cp-swap__programs~cp-swap~src~instructions~admin~create_creator_fee_share.rs",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-cp-swap/3d69122790e97cd6aff24e8ba95940793773f58c/programs/cp-swap/src/instructions/admin/create_creator_fee_share.rs",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 2021,
+      "response_sha256": "7679dfdba710077a466409a2e923208020a7b456bb087d70e53434a0bfdd7531",
+      "commit": "3d69122790e97cd6aff24e8ba95940793773f58c"
+    },
+    {
+      "id": "raydium-cp-swap__programs~cp-swap~src~instructions~collect_creator_fee.rs",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-cp-swap/3d69122790e97cd6aff24e8ba95940793773f58c/programs/cp-swap/src/instructions/collect_creator_fee.rs",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 4813,
+      "response_sha256": "c31b0e9b49bf76ae9208dbaa5b9e49b6573e1d68af3ea186ee4433039ce38bbe",
+      "commit": "3d69122790e97cd6aff24e8ba95940793773f58c"
+    },
+    {
+      "id": "raydium-cp-swap__programs~cp-swap~src~instructions~collect_creator_fee_permissionless.rs",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-cp-swap/3d69122790e97cd6aff24e8ba95940793773f58c/programs/cp-swap/src/instructions/collect_creator_fee_permissionless.rs",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 5279,
+      "response_sha256": "5f5b53bad3f0eef11c510cae97447dddb52789276f5eda113dc3bca0532669dc",
+      "commit": "3d69122790e97cd6aff24e8ba95940793773f58c"
+    },
+    {
+      "id": "raydium-cp-swap__programs~cp-swap~src~instructions~initialize_with_permission.rs",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-cp-swap/3d69122790e97cd6aff24e8ba95940793773f58c/programs/cp-swap/src/instructions/initialize_with_permission.rs",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 7153,
+      "response_sha256": "8b913873ebd1cc9dca3537500d5c19c685401fc5b1b4c093c5037694e463f754",
+      "commit": "3d69122790e97cd6aff24e8ba95940793773f58c"
+    },
+    {
+      "id": "raydium-cp-swap__programs~cp-swap~src~states~config.rs",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-cp-swap/3d69122790e97cd6aff24e8ba95940793773f58c/programs/cp-swap/src/states/config.rs",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 1668,
+      "response_sha256": "02384ef4d41b1dfc985ebf6a581c3227ef60892560300e7233e31dcfc0358890",
+      "commit": "3d69122790e97cd6aff24e8ba95940793773f58c"
+    },
+    {
+      "id": "raydium-cp-swap__programs~cp-swap~src~states~creator_fee_share.rs",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-cp-swap/3d69122790e97cd6aff24e8ba95940793773f58c/programs/cp-swap/src/states/creator_fee_share.rs",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 5084,
+      "response_sha256": "463d2ea17dd305e61614b7d7a7ed0369015e043a23d0af46a0dd5d6ba87bfb29",
+      "commit": "3d69122790e97cd6aff24e8ba95940793773f58c"
+    },
+    {
+      "id": "raydium-cp-swap__programs~cp-swap~src~states~pool.rs",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-cp-swap/3d69122790e97cd6aff24e8ba95940793773f58c/programs/cp-swap/src/states/pool.rs",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 18660,
+      "response_sha256": "e2a836869400bf3cbe3aa52e664235620f82a5c701edd4ced75789f6d7d124ad",
+      "commit": "3d69122790e97cd6aff24e8ba95940793773f58c"
+    },
+    {
+      "id": "raydium-docs-v1__api-reference~launch-auth-v1~overview.mdx",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-docs-v1/2d040c47b2a5c8117c030102798c9ed9660b7f22/api-reference/launch-auth-v1/overview.mdx",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 2185,
+      "response_sha256": "2915d1e1d0ec01c2b7be6fcad596ba2a6bcb29e283aebb8d12db8d6d47e190f7",
+      "commit": "2d040c47b2a5c8117c030102798c9ed9660b7f22"
+    },
+    {
+      "id": "raydium-docs-v1__api-reference~launch-forum-v1~overview.mdx",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-docs-v1/2d040c47b2a5c8117c030102798c9ed9660b7f22/api-reference/launch-forum-v1/overview.mdx",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 1753,
+      "response_sha256": "d17f5d5a54466dcb7efa313d8cf94b9b9eab90b1fb2888c6851b6a7d37a21974",
+      "commit": "2d040c47b2a5c8117c030102798c9ed9660b7f22"
+    },
+    {
+      "id": "raydium-docs-v1__api-reference~launch-history-v1~overview.mdx",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-docs-v1/2d040c47b2a5c8117c030102798c9ed9660b7f22/api-reference/launch-history-v1/overview.mdx",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 1446,
+      "response_sha256": "5a835d19eff60ce070185166aa49177adf106c0ffa3c9ed7c4e65c9c60491114",
+      "commit": "2d040c47b2a5c8117c030102798c9ed9660b7f22"
+    },
+    {
+      "id": "raydium-docs-v1__api-reference~launch-mint-v1~overview.mdx",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-docs-v1/2d040c47b2a5c8117c030102798c9ed9660b7f22/api-reference/launch-mint-v1/overview.mdx",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 1303,
+      "response_sha256": "a37384385182e916aa2199fc75bb6e8499327ce8e2b2319f4351fb9e7686d67d",
+      "commit": "2d040c47b2a5c8117c030102798c9ed9660b7f22"
+    },
+    {
+      "id": "raydium-docs-v1__products~launchlab~accounts.mdx",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-docs-v1/2d040c47b2a5c8117c030102798c9ed9660b7f22/products/launchlab/accounts.mdx",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 19403,
+      "response_sha256": "d6d628ef639a024af726eccce4d906900a3d78bb662772407c41cf6a7c5aab88",
+      "commit": "2d040c47b2a5c8117c030102798c9ed9660b7f22"
+    },
+    {
+      "id": "raydium-docs-v1__products~launchlab~bonding-curve.mdx",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-docs-v1/2d040c47b2a5c8117c030102798c9ed9660b7f22/products/launchlab/bonding-curve.mdx",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 12400,
+      "response_sha256": "0787e6a42ea29d0bbb0c004a89f6997f5f46184ffa8058b12145c65fcdae256c",
+      "commit": "2d040c47b2a5c8117c030102798c9ed9660b7f22"
+    },
+    {
+      "id": "raydium-docs-v1__products~launchlab~code-demos.mdx",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-docs-v1/2d040c47b2a5c8117c030102798c9ed9660b7f22/products/launchlab/code-demos.mdx",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 20879,
+      "response_sha256": "03a75c42847466330c269e4370d4acf4e3b8202455156572c1eb1768c123c198",
+      "commit": "2d040c47b2a5c8117c030102798c9ed9660b7f22"
+    },
+    {
+      "id": "raydium-docs-v1__products~launchlab~creator-fees.mdx",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-docs-v1/2d040c47b2a5c8117c030102798c9ed9660b7f22/products/launchlab/creator-fees.mdx",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 4661,
+      "response_sha256": "c7670207c1e9fa34f64c5a3e3c5ab343c401713286c73cde3298b1e5a158ff22",
+      "commit": "2d040c47b2a5c8117c030102798c9ed9660b7f22"
+    },
+    {
+      "id": "raydium-docs-v1__products~launchlab~curve-rules.mdx",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-docs-v1/2d040c47b2a5c8117c030102798c9ed9660b7f22/products/launchlab/curve-rules.mdx",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 21939,
+      "response_sha256": "0b6336ba95be5664a0d48d98c8821ce503ee910bca8e2718e60ff19147ef4ec4",
+      "commit": "2d040c47b2a5c8117c030102798c9ed9660b7f22"
+    },
+    {
+      "id": "raydium-docs-v1__products~launchlab~global-config.mdx",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-docs-v1/2d040c47b2a5c8117c030102798c9ed9660b7f22/products/launchlab/global-config.mdx",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 14135,
+      "response_sha256": "87140be11a7e27890d2e958464a85c4d74af26ee297ef75b708f4b683d6bcadf",
+      "commit": "2d040c47b2a5c8117c030102798c9ed9660b7f22"
+    },
+    {
+      "id": "raydium-docs-v1__products~launchlab~index.mdx",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-docs-v1/2d040c47b2a5c8117c030102798c9ed9660b7f22/products/launchlab/index.mdx",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 2206,
+      "response_sha256": "10d39ebf75a7f3d47532e57e0b3594848a49e055bf488d632fcefe6ec6e6fff2",
+      "commit": "2d040c47b2a5c8117c030102798c9ed9660b7f22"
+    },
+    {
+      "id": "raydium-docs-v1__products~launchlab~instructions.mdx",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-docs-v1/2d040c47b2a5c8117c030102798c9ed9660b7f22/products/launchlab/instructions.mdx",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 50639,
+      "response_sha256": "b966c05511d85df847405ae496b2f05dab6e1dda52205eeca440770c60fbba61",
+      "commit": "2d040c47b2a5c8117c030102798c9ed9660b7f22"
+    },
+    {
+      "id": "raydium-docs-v1__products~launchlab~overview.mdx",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-docs-v1/2d040c47b2a5c8117c030102798c9ed9660b7f22/products/launchlab/overview.mdx",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 10538,
+      "response_sha256": "ebe612387d4f1c1826f1c7e91aa3eeaf4c5005cefd27d5c7f6dc33974e949dd3",
+      "commit": "2d040c47b2a5c8117c030102798c9ed9660b7f22"
+    },
+    {
+      "id": "raydium-docs-v1__products~launchlab~platform-config.mdx",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-docs-v1/2d040c47b2a5c8117c030102798c9ed9660b7f22/products/launchlab/platform-config.mdx",
+      "accessed_date": "2026-12-12",
+      "response_sha256": "0efa0d8bf5e97b4bb7681b8c270303cb2ff06729993fc88dea82d630b7c44b6c",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 22353,
+      "commit": "2d040c47b2a5c8117c030102798c9ed9660b7f22"
+    },
+    {
+      "id": "raydium-docs-v1__products~launchlab~platforms.mdx",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-docs-v1/2d040c47b2a5c8117c030102798c9ed9660b7f22/products/launchlab/platforms.mdx",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 7133,
+      "response_sha256": "80f9920fd80590052d8e60e21b4ae5e5708563b3238ad6ca6f453f755724f9c0",
+      "commit": "2d040c47b2a5c8117c030102798c9ed9660b7f22"
+    },
+    {
+      "id": "raydium-docs-v1__products~launchlab~tips-and-gotchas~index.mdx",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-docs-v1/2d040c47b2a5c8117c030102798c9ed9660b7f22/products/launchlab/tips-and-gotchas/index.mdx",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 1975,
+      "response_sha256": "3e5b78e4b7a22c5c2078b9f77ad784cf4750a259c2c8b39db52bf89ca5bd7c2a",
+      "commit": "2d040c47b2a5c8117c030102798c9ed9660b7f22"
+    },
+    {
+      "id": "raydium-docs-v1__products~launchlab~tips-and-gotchas~launchlab-cpmm-fee-reference.mdx",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-docs-v1/2d040c47b2a5c8117c030102798c9ed9660b7f22/products/launchlab/tips-and-gotchas/launchlab-cpmm-fee-reference.mdx",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 3371,
+      "response_sha256": "3c163972988acfe0f6cafaf242138c2fa4a2d482e1ec2c22bb61446cd3be7ebf",
+      "commit": "2d040c47b2a5c8117c030102798c9ed9660b7f22"
+    },
+    {
+      "id": "raydium-docs-v1__products~launchlab~tips-and-gotchas~lp-fee-distribution.mdx",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-docs-v1/2d040c47b2a5c8117c030102798c9ed9660b7f22/products/launchlab/tips-and-gotchas/lp-fee-distribution.mdx",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 3083,
+      "response_sha256": "1692f533a156215ce97f5a872d2a8b82b95d14581ceaa4709ba12e7629b316ff",
+      "commit": "2d040c47b2a5c8117c030102798c9ed9660b7f22"
+    },
+    {
+      "id": "raydium-docs-v1__products~launchlab~tips-and-gotchas~redistribute-creator-fees.mdx",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-docs-v1/2d040c47b2a5c8117c030102798c9ed9660b7f22/products/launchlab/tips-and-gotchas/redistribute-creator-fees.mdx",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 2707,
+      "response_sha256": "d1321010022350d0297a12ef0ef3b65d0c388207c389b8a09586ba284b552cc4",
+      "commit": "2d040c47b2a5c8117c030102798c9ed9660b7f22"
+    },
+    {
+      "id": "raydium-docs-v1__products~launchlab~vesting.mdx",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-docs-v1/2d040c47b2a5c8117c030102798c9ed9660b7f22/products/launchlab/vesting.mdx",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 12481,
+      "response_sha256": "8c77ae92d14d86bd1495492b1605670ae654f5466539966896017c12d46f06e5",
+      "commit": "2d040c47b2a5c8117c030102798c9ed9660b7f22"
+    },
+    {
+      "id": "public~idl~cpmm~2026-05-07~raydium_cp_swap.json",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-docs-v1/2d040c47b2a5c8117c030102798c9ed9660b7f22/public/idl/cpmm/2026-05-07/raydium_cp_swap.json",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 70908,
+      "response_sha256": "1202f6dc8e1c3216598f2ad5c620b9aa8c64ac584563fafed68125c27fb6df81",
+      "commit": "2d040c47b2a5c8117c030102798c9ed9660b7f22"
+    },
+    {
+      "id": "public~idl~cpmm~2026-06-12~raydium_cp_swap.json",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-docs-v1/2d040c47b2a5c8117c030102798c9ed9660b7f22/public/idl/cpmm/2026-06-12/raydium_cp_swap.json",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 74954,
+      "response_sha256": "f4a187529f771be8db55b844829297feeb07b3f319ec825ed50409d365809eca",
+      "commit": "2d040c47b2a5c8117c030102798c9ed9660b7f22"
+    },
+    {
+      "id": "public~idl~cpmm~2026-08-17~raydium_cp_swap.json",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-docs-v1/2d040c47b2a5c8117c030102798c9ed9660b7f22/public/idl/cpmm/2026-08-17/raydium_cp_swap.json",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 80972,
+      "response_sha256": "3f4f8c06ff06e013c7f909e841ef4a49cbcf93d26fb7ac324e72c766fc6bb80a",
+      "commit": "2d040c47b2a5c8117c030102798c9ed9660b7f22"
+    },
+    {
+      "id": "public~idl~cpmm~2026-09-09~raydium_cp_swap.json",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-docs-v1/2d040c47b2a5c8117c030102798c9ed9660b7f22/public/idl/cpmm/2026-09-09/raydium_cp_swap.json",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 82883,
+      "response_sha256": "5d0bf4ddf92a6c2ede6e10fc56e01fde22527131e5e5779d7fb1183325009728",
+      "commit": "2d040c47b2a5c8117c030102798c9ed9660b7f22"
+    },
+    {
+      "id": "public~idl~cpmm~2026-09-19~raydium_cp_swap.json",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-docs-v1/2d040c47b2a5c8117c030102798c9ed9660b7f22/public/idl/cpmm/2026-09-19/raydium_cp_swap.json",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 91569,
+      "response_sha256": "d86fe11ffc719fee9832f78a1c7374452ee9ebe2c63d51c0b5e5cb383a8fcfdb",
+      "commit": "2d040c47b2a5c8117c030102798c9ed9660b7f22"
+    },
+    {
+      "id": "public~idl~cpmm~2026-10-30~raydium_cp_swap.json",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-docs-v1/2d040c47b2a5c8117c030102798c9ed9660b7f22/public/idl/cpmm/2026-10-30/raydium_cp_swap.json",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 101358,
+      "response_sha256": "e970d765469559c62089c0cf0bdceb6524c36eb9fd1ae7244d1ef85dd3afcaac",
+      "commit": "2d040c47b2a5c8117c030102798c9ed9660b7f22"
+    },
+    {
+      "id": "idl-2026-09-09.json",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-docs-v1/2d040c47b2a5c8117c030102798c9ed9660b7f22/public/idl/launchlab/2026-09-09/raydium_launchpad.json",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 154817,
+      "response_sha256": "94f2405a89d172ef6cf632682076455dba927f9c103ed32178d0b237c643b3bb",
+      "commit": "2d040c47b2a5c8117c030102798c9ed9660b7f22"
+    },
+    {
+      "id": "idl-2026-12-07.json",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-docs-v1/2d040c47b2a5c8117c030102798c9ed9660b7f22/public/idl/launchlab/2026-12-07/raydium_launchpad.json",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 157749,
+      "response_sha256": "ea68c063a88afb4c2c0685dd801c99473d35d8727dc8faa75bdd83a037d76f7a",
+      "commit": "2d040c47b2a5c8117c030102798c9ed9660b7f22"
+    },
+    {
+      "id": "changelog-2026-08-17-launchlab-cpmm-only-platform-config.mdx",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-docs-v1/2d040c47b2a5c8117c030102798c9ed9660b7f22/reference/changelog/2026-08-17-launchlab-cpmm-only-platform-config.mdx",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 6389,
+      "response_sha256": "ba73b327e4a290fe9622d3efcd9e5e13413fb6a4ab4c65ded51e111519dcca11",
+      "commit": "2d040c47b2a5c8117c030102798c9ed9660b7f22"
+    },
+    {
+      "id": "changelog-2026-08-24-launchlab-token2022-quote-mint.mdx",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-docs-v1/2d040c47b2a5c8117c030102798c9ed9660b7f22/reference/changelog/2026-08-24-launchlab-token2022-quote-mint.mdx",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 12664,
+      "response_sha256": "d7d6aa9085d4a4d11602077db598b2bace362d024e260c62f91bb394d74341c0",
+      "commit": "2d040c47b2a5c8117c030102798c9ed9660b7f22"
+    },
+    {
+      "id": "changelog-2026-08-26-launchlab-platform-fee-rate-cap.mdx",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-docs-v1/2d040c47b2a5c8117c030102798c9ed9660b7f22/reference/changelog/2026-08-26-launchlab-platform-fee-rate-cap.mdx",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 6167,
+      "response_sha256": "ba221835a46965bef6e4b0c2e1439a6fa19ec701d93ad1155ee927b3bff09db4",
+      "commit": "2d040c47b2a5c8117c030102798c9ed9660b7f22"
+    },
+    {
+      "id": "changelog-2026-08-27-launchlab-token2022-withheld-authority.mdx",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-docs-v1/2d040c47b2a5c8117c030102798c9ed9660b7f22/reference/changelog/2026-08-27-launchlab-token2022-withheld-authority.mdx",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 7297,
+      "response_sha256": "0af9c87ad93612fc1594f16b091abd95861ed8e4091a3b90e45862ae42beb04e",
+      "commit": "2d040c47b2a5c8117c030102798c9ed9660b7f22"
+    },
+    {
+      "id": "changelog-2026-08-31-launchlab-platform-curve-rules.mdx",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-docs-v1/2d040c47b2a5c8117c030102798c9ed9660b7f22/reference/changelog/2026-08-31-launchlab-platform-curve-rules.mdx",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 10467,
+      "response_sha256": "b71148aa1d46103f363eacffc963d4ecbf5151cd3a16a1c42f604c749514d0d9",
+      "commit": "2d040c47b2a5c8117c030102798c9ed9660b7f22"
+    },
+    {
+      "id": "reference~changelog~2026-09-09-launchlab-anchor-1-and-excess-lamports.mdx",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-docs-v1/2d040c47b2a5c8117c030102798c9ed9660b7f22/reference/changelog/2026-09-09-launchlab-anchor-1-and-excess-lamports.mdx",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 13899,
+      "response_sha256": "9e372b1e138f4e7d9cf27c955154c369b6ee18b690d513a7c9bdf1f25e053978",
+      "commit": "2d040c47b2a5c8117c030102798c9ed9660b7f22"
+    },
+    {
+      "id": "reference~changelog~2026-12-07-launchlab-fee-vault-migration.mdx",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-docs-v1/2d040c47b2a5c8117c030102798c9ed9660b7f22/reference/changelog/2026-12-07-launchlab-fee-vault-migration.mdx",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 13798,
+      "response_sha256": "5f63d8e39e97f98c189b33235aff8a8152f7bbc14e89079cfa048b3858391de4",
+      "commit": "2d040c47b2a5c8117c030102798c9ed9660b7f22"
+    },
+    {
+      "id": "reference~idl~launchlab.mdx",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-docs-v1/2d040c47b2a5c8117c030102798c9ed9660b7f22/reference/idl/launchlab.mdx",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 4767,
+      "response_sha256": "3685aee40e5d2e5cce73ffe176ca99406130340d841b9b9670a3fb0d3a0c0457",
+      "commit": "2d040c47b2a5c8117c030102798c9ed9660b7f22"
+    },
+    {
+      "id": "raydium-docs-v1__user-flows~how-creator-fees-work.mdx",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-docs-v1/2d040c47b2a5c8117c030102798c9ed9660b7f22/user-flows/how-creator-fees-work.mdx",
+      "accessed_date": "2026-12-12",
+      "response_sha256": "acc9ede010ed3790492e98a4c389ab4d431b42a3075b362c0bb2572f8d880a83",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 3348,
+      "commit": "2d040c47b2a5c8117c030102798c9ed9660b7f22"
+    },
+    {
+      "id": "raydium-idl__raydium_cpmm~raydium_cp_swap.json",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-idl/e7e0c96fe77bcf6a020b84a44c47a722aac8e359/raydium_cpmm/raydium_cp_swap.json",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 70908,
+      "response_sha256": "1202f6dc8e1c3216598f2ad5c620b9aa8c64ac584563fafed68125c27fb6df81",
+      "commit": "e7e0c96fe77bcf6a020b84a44c47a722aac8e359"
+    },
+    {
+      "id": "raydium-idl__raydium_launchpad~raydium_launchpad.json",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-idl/e7e0c96fe77bcf6a020b84a44c47a722aac8e359/raydium_launchpad/raydium_launchpad.json",
+      "accessed_date": "2026-12-12",
+      "response_sha256": "963189409945069409f32e345d4adf2892e0b3ca1be504372577fe34a23c6cdb",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 147065,
+      "commit": "e7e0c96fe77bcf6a020b84a44c47a722aac8e359"
+    },
+    {
+      "id": "raydium-sdk-V2-demo__package.json",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-sdk-V2-demo/e033dd14f597d3946b133135f634127f9127597c/package.json",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 861,
+      "response_sha256": "05a5ba5f77933dfb2933262781fcc298fd1cd7a44863e706ca9e0b417d6708db",
+      "commit": "e033dd14f597d3946b133135f634127f9127597c"
+    },
+    {
+      "id": "raydium-sdk-V2-demo__src~launchpad~claimPlatformFee.ts",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-sdk-V2-demo/e033dd14f597d3946b133135f634127f9127597c/src/launchpad/claimPlatformFee.ts",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 1369,
+      "response_sha256": "89c3155af52ee632a14aad78079ea17b723fa8db2447e6faf4865f9c2f14e008",
+      "commit": "e033dd14f597d3946b133135f634127f9127597c"
+    },
+    {
+      "id": "raydium-sdk-V2-demo__src~launchpad~claimPlatformFeeAll.ts",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-sdk-V2-demo/e033dd14f597d3946b133135f634127f9127597c/src/launchpad/claimPlatformFeeAll.ts",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 3615,
+      "response_sha256": "67071d5af55438dbca6e43c717295a2d3b749dcffae4380ba43a01546fcd1043",
+      "commit": "e033dd14f597d3946b133135f634127f9127597c"
+    },
+    {
+      "id": "raydium-sdk-V2-demo__src~launchpad~claimPlatformFeeFromVault.ts",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-sdk-V2-demo/e033dd14f597d3946b133135f634127f9127597c/src/launchpad/claimPlatformFeeFromVault.ts",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 1257,
+      "response_sha256": "0775a3d8e17609130888e0ea06a2a77544461736711c7379850ce9c223e91413",
+      "commit": "e033dd14f597d3946b133135f634127f9127597c"
+    },
+    {
+      "id": "raydium-sdk-V2-demo__src~launchpad~createBonkMintApi.ts",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-sdk-V2-demo/e033dd14f597d3946b133135f634127f9127597c/src/launchpad/createBonkMintApi.ts",
+      "accessed_date": "2026-12-12",
+      "response_sha256": "222ab15fe7c7417290a1205453b18e1b066aff5e3b67597ebdbfb00c1ed1c9b0",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 5932,
+      "commit": "e033dd14f597d3946b133135f634127f9127597c"
+    },
+    {
+      "id": "raydium-sdk-V2-demo__src~launchpad~createPlatform.ts",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-sdk-V2-demo/e033dd14f597d3946b133135f634127f9127597c/src/launchpad/createPlatform.ts",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 2429,
+      "response_sha256": "16d4214e7025ee2966d164b2e21071cd81c4e375e7444b1c3db57d7361fa1a21",
+      "commit": "e033dd14f597d3946b133135f634127f9127597c"
+    },
+    {
+      "id": "raydium-sdk-V2-demo__src~launchpad~createPlatformVestingAccount.ts",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-sdk-V2-demo/e033dd14f597d3946b133135f634127f9127597c/src/launchpad/createPlatformVestingAccount.ts",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 1702,
+      "response_sha256": "b379dc3598b476c1df9f4ccc81e0d7d1fcc1071e0244bc707df425128d4e98e9",
+      "commit": "e033dd14f597d3946b133135f634127f9127597c"
+    },
+    {
+      "id": "raydium-sdk-V2-demo__src~launchpad~updatePlatform.ts",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-sdk-V2-demo/e033dd14f597d3946b133135f634127f9127597c/src/launchpad/updatePlatform.ts",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 1954,
+      "response_sha256": "3b25b9fecd02aad55dd89dc34977d4a0be0a9318493d015c03f53c0afa2c6b82",
+      "commit": "e033dd14f597d3946b133135f634127f9127597c"
+    },
+    {
+      "id": "raydium-sdk-V2__package.json",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-sdk-V2/e7e5cabe9e3befbb80f96bb36f0a54f445dba029/package.json",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 2573,
+      "response_sha256": "3f64d46d2ec80f36f1b939b1669509f843cd3529efa9161c8b9b4fd282dcaab7",
+      "commit": "e7e5cabe9e3befbb80f96bb36f0a54f445dba029"
+    },
+    {
+      "id": "raydium-sdk-V2__src~common~programId.ts",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-sdk-V2/e7e5cabe9e3befbb80f96bb36f0a54f445dba029/src/common/programId.ts",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 5316,
+      "response_sha256": "ded5ae021aa50ee17cc36441d5fcb4d1a242676fe77fd4308b066f688f9b23b4",
+      "commit": "e7e5cabe9e3befbb80f96bb36f0a54f445dba029"
+    },
+    {
+      "id": "raydium-sdk-V2__src~raydium~launchpad~curve~constantProductCurve.ts",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-sdk-V2/e7e5cabe9e3befbb80f96bb36f0a54f445dba029/src/raydium/launchpad/curve/constantProductCurve.ts",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 5666,
+      "response_sha256": "d8004455490cf3742472889a1c981e9f3faeda03c74f27bdc789b88e2831dc66",
+      "commit": "e7e5cabe9e3befbb80f96bb36f0a54f445dba029"
+    },
+    {
+      "id": "raydium-sdk-V2__src~raydium~launchpad~curve~curve.ts",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-sdk-V2/e7e5cabe9e3befbb80f96bb36f0a54f445dba029/src/raydium/launchpad/curve/curve.ts",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 17580,
+      "response_sha256": "f128b256875e66ff80ebcdeec2c1e9a6e855e700e9e3cd2817a36a88fabcb7ce",
+      "commit": "e7e5cabe9e3befbb80f96bb36f0a54f445dba029"
+    },
+    {
+      "id": "raydium-sdk-V2__src~raydium~launchpad~curve~curveBase.ts",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-sdk-V2/e7e5cabe9e3befbb80f96bb36f0a54f445dba029/src/raydium/launchpad/curve/curveBase.ts",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 2474,
+      "response_sha256": "d1ecac91c6e2d3f046cc7b6af43abd1496e4194f4656259a0f54d07e12a145d7",
+      "commit": "e7e5cabe9e3befbb80f96bb36f0a54f445dba029"
+    },
+    {
+      "id": "raydium-sdk-V2__src~raydium~launchpad~curve~fixedPriceCurve.ts",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-sdk-V2/e7e5cabe9e3befbb80f96bb36f0a54f445dba029/src/raydium/launchpad/curve/fixedPriceCurve.ts",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 4698,
+      "response_sha256": "c9d9d87f9a215cc7a97e2930046529ab74a8fce7c8bbcea5f0c653869ad718e5",
+      "commit": "e7e5cabe9e3befbb80f96bb36f0a54f445dba029"
+    },
+    {
+      "id": "raydium-sdk-V2__src~raydium~launchpad~curve~func.ts",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-sdk-V2/e7e5cabe9e3befbb80f96bb36f0a54f445dba029/src/raydium/launchpad/curve/func.ts",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 2055,
+      "response_sha256": "9bcc3e69588f282e366ce33a2d1d9b3f75eb51c4d5fba7dbb81918a0a4254fa7",
+      "commit": "e7e5cabe9e3befbb80f96bb36f0a54f445dba029"
+    },
+    {
+      "id": "raydium-sdk-V2__src~raydium~launchpad~curve~linearPriceCurve.ts",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-sdk-V2/e7e5cabe9e3befbb80f96bb36f0a54f445dba029/src/raydium/launchpad/curve/linearPriceCurve.ts",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 6157,
+      "response_sha256": "fffee2c11a85f0b07472a7887b1073a8976904f971ff6ec8221725cada219a8d",
+      "commit": "e7e5cabe9e3befbb80f96bb36f0a54f445dba029"
+    },
+    {
+      "id": "raydium-sdk-V2__src~raydium~launchpad~curveRule.ts",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-sdk-V2/e7e5cabe9e3befbb80f96bb36f0a54f445dba029/src/raydium/launchpad/curveRule.ts",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 7318,
+      "response_sha256": "3b633a40ff75306da8a9e85032544f6155ac8a52b4ed96f148782520a69474a7",
+      "commit": "e7e5cabe9e3befbb80f96bb36f0a54f445dba029"
+    },
+    {
+      "id": "raydium-sdk-V2__src~raydium~launchpad~index.ts",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-sdk-V2/e7e5cabe9e3befbb80f96bb36f0a54f445dba029/src/raydium/launchpad/index.ts",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 410,
+      "response_sha256": "ea7197030f0de9d832238d299a586e79abb86dca672fc840133081ac0daec468",
+      "commit": "e7e5cabe9e3befbb80f96bb36f0a54f445dba029"
+    },
+    {
+      "id": "raydium-sdk-V2__src~raydium~launchpad~instrument.ts",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-sdk-V2/e7e5cabe9e3befbb80f96bb36f0a54f445dba029/src/raydium/launchpad/instrument.ts",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 43173,
+      "response_sha256": "055480e2e09b28ba400a68a0227fd45c13daf9fb3f6c8b9c9b58bc32b36b806b",
+      "commit": "e7e5cabe9e3befbb80f96bb36f0a54f445dba029"
+    },
+    {
+      "id": "raydium-sdk-V2__src~raydium~launchpad~launchpad.ts",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-sdk-V2/e7e5cabe9e3befbb80f96bb36f0a54f445dba029/src/raydium/launchpad/launchpad.ts",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 79443,
+      "response_sha256": "a61e936e8160519c8906850618ace1d3f7b378a01dae53b4eda486d020134db0",
+      "commit": "e7e5cabe9e3befbb80f96bb36f0a54f445dba029"
+    },
+    {
+      "id": "raydium-sdk-V2__src~raydium~launchpad~layout.ts",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-sdk-V2/e7e5cabe9e3befbb80f96bb36f0a54f445dba029/src/raydium/launchpad/layout.ts",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 3637,
+      "response_sha256": "a422af7572b3b0f567ff7ad39f4b099eaf8a551257a77f89a61a3fe603ec2256",
+      "commit": "e7e5cabe9e3befbb80f96bb36f0a54f445dba029"
+    },
+    {
+      "id": "raydium-sdk-V2__src~raydium~launchpad~pda.ts",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-sdk-V2/e7e5cabe9e3befbb80f96bb36f0a54f445dba029/src/raydium/launchpad/pda.ts",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 4536,
+      "response_sha256": "6742d748c4448bd9288541f1551f0ef6f2f7b062534519e6d81c1d62705decf5",
+      "commit": "e7e5cabe9e3befbb80f96bb36f0a54f445dba029"
+    },
+    {
+      "id": "raydium-sdk-V2__src~raydium~launchpad~type.ts",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-sdk-V2/e7e5cabe9e3befbb80f96bb36f0a54f445dba029/src/raydium/launchpad/type.ts",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 14536,
+      "response_sha256": "b37efd99d100c3f4d62a865c3de6bd0fa934278cf96ed5da9b6e713851ddbf30",
+      "commit": "e7e5cabe9e3befbb80f96bb36f0a54f445dba029"
+    },
+    {
+      "id": "raydium-sdk-V2__src~raydium~launchpad~util.ts",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-sdk-V2/e7e5cabe9e3befbb80f96bb36f0a54f445dba029/src/raydium/launchpad/util.ts",
+      "accessed_date": "2026-12-12",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 1506,
+      "response_sha256": "3b7d59e914ef371ecc463ef85e7195312e4b8ba43bb3fc84207b0c81a92b31e1",
+      "commit": "e7e5cabe9e3befbb80f96bb36f0a54f445dba029"
+    },
+    {
+      "id": "npm.json",
+      "url": "https://registry.npmjs.org/@raydium-io%2fraydium-sdk-v2",
+      "accessed_date": "2026-12-12",
+      "response_sha256": "19536722dd285bbe639b9018cba69b386b077f63cf5ab523f40304c652005daf",
+      "kind": "Raydium documentation, code or public service",
+      "retrieval": "HTTP success",
+      "bytes": 10951231
+    },
+    {
+      "id": "ref-d6092b5f25",
+      "url": "https://api.mainnet-beta.solana.com",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "Read-only Solana Mainnet Beta JSON-RPC. Network genesis, slots and public account/transaction observations are in ONCHAIN_EVIDENCE and CTO_EVIDENCE.",
+      "kind": "Solana public chain or RPC documentation"
+    },
+    {
+      "id": "ref-b5efff42bd",
+      "url": "https://solana.com/docs/rpc/http/gettransaction",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public reference; see access note or linked pinned capture",
+      "access_note": "Solana RPC reference",
+      "kind": "Solana public chain or RPC documentation"
     }
   ]
 }
