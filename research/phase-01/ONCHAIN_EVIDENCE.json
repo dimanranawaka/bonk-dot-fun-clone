@@ -13,7 +13,10 @@
       "space": 36,
       "lamports": 37580031,
       "executable": true,
-      "context_slot": 480360342
+      "context_slot": 480360342,
+      "decoded": {
+        "programdata_address": "D2QX47Tv2uhNNwFcnLCyJtLMZ4WGmc7eXxvyEmD6zNUh"
+      }
     },
     {
       "pubkey": "CPMMoo8L3F4NbTegBCKVNunggL7H1ZpdTHKxQB5qKP1C",
@@ -23,7 +26,10 @@
       "space": 36,
       "lamports": 50334585,
       "executable": true,
-      "context_slot": 480360342
+      "context_slot": 480360342,
+      "decoded": {
+        "programdata_address": "DMawCQzbgNTmbzaESc7o6pvL1KAeetY8zA7jNpzntHhU"
+      }
     },
     {
       "pubkey": "BR336QJpcFE9a5DEnMSmjG3kNPzto4fyp32xdjZFAVTx",
@@ -33,7 +39,10 @@
       "space": 36,
       "lamports": 1141440,
       "executable": true,
-      "context_slot": 480360342
+      "context_slot": 480360342,
+      "decoded": {
+        "programdata_address": "A65HLVaYadXgMfajw4KBerfAS99wJJYFHsjriaDy27xw"
+      }
     },
     {
       "pubkey": "8pCtbn9iatQ8493mDQax4xfEUjhoVBpUWYVQoRU18333",
@@ -43,7 +52,29 @@
       "space": 944,
       "lamports": 7461120,
       "executable": false,
-      "context_slot": 480360342
+      "context_slot": 480360342,
+      "decoded": {
+        "type": "PlatformConfig",
+        "epoch": 795,
+        "platform_fee_wallet": "3ZesBXR33cL6pYiuRxE7mH3khLN3kQVxtbMrQxsnLi28",
+        "platform_nft_wallet": "3ZesBXR33cL6pYiuRxE7mH3khLN3kQVxtbMrQxsnLi28",
+        "platform_scale": 1000000,
+        "creator_scale": 0,
+        "burn_scale": 0,
+        "fee_rate": 10000,
+        "name": "letsbonk.fun",
+        "web": "https://letsbonk.fun/",
+        "img": "https://sapphire-working-koi-276.mypinata.cloud/ipfs/bafkreicgnuyebtmnyhmjbwd32t5w2hcwbtwqlrxsc5eedpgtjy7q4remfa",
+        "cpswap_config": "2fGXL8uhqxJ4tpgtosHZXT4zcQap6j62z3bMDxdkMvy5",
+        "creator_fee_rate": 0,
+        "transfer_fee_extension_auth": "11111111111111111111111111111111",
+        "platform_vesting_wallet": "11111111111111111111111111111111",
+        "platform_vesting_scale": 0,
+        "platform_cp_creator": "11111111111111111111111111111111",
+        "restrict_global_config": 0,
+        "restrict_curve_param": 0,
+        "curve_rule_manager": "11111111111111111111111111111111"
+      }
     },
     {
       "pubkey": "FfYek5vEz23cMkWsdJwG2oa6EphsvXSHrGpdALN4g6W1",
@@ -53,7 +84,29 @@
       "space": 944,
       "lamports": 8928332,
       "executable": false,
-      "context_slot": 480360342
+      "context_slot": 480360342,
+      "decoded": {
+        "type": "PlatformConfig",
+        "epoch": 949,
+        "platform_fee_wallet": "YvWXoyyRpD5fPVZHZV6SY8NS1nuTFmyewxudD3mwuE3",
+        "platform_nft_wallet": "5jFLVBsJ6uVdFd89pqfG9eytCLjtqjwcGwTuwYu5ZKQu",
+        "platform_scale": 1,
+        "creator_scale": 0,
+        "burn_scale": 999999,
+        "fee_rate": 12500,
+        "name": "letsbonk.fun",
+        "web": "https://letsbonk.fun/",
+        "img": "https://sapphire-working-koi-276.mypinata.cloud/ipfs/bafkreicgnuyebtmnyhmjbwd32t5w2hcwbtwqlrxsc5eedpgtjy7q4remfa",
+        "cpswap_config": "GtdipqAcw8eAYxGcANs3vpN7UaN7UH7u89Kd8wPqLThd",
+        "creator_fee_rate": 0,
+        "transfer_fee_extension_auth": "11111111111111111111111111111111",
+        "platform_vesting_wallet": "5jFLVBsJ6uVdFd89pqfG9eytCLjtqjwcGwTuwYu5ZKQu",
+        "platform_vesting_scale": 0,
+        "platform_cp_creator": "5jFLVBsJ6uVdFd89pqfG9eytCLjtqjwcGwTuwYu5ZKQu",
+        "restrict_global_config": 0,
+        "restrict_curve_param": 0,
+        "curve_rule_manager": "11111111111111111111111111111111"
+      }
     },
     {
       "pubkey": "BuM6KDpWiTcxvrpXywWFiw45R2RNH8WURdvqoTDV1BW4",
@@ -63,7 +116,29 @@
       "space": 944,
       "lamports": 7461123,
       "executable": false,
-      "context_slot": 480360342
+      "context_slot": 480360342,
+      "decoded": {
+        "type": "PlatformConfig",
+        "epoch": 949,
+        "platform_fee_wallet": "YvWXoyyRpD5fPVZHZV6SY8NS1nuTFmyewxudD3mwuE3",
+        "platform_nft_wallet": "5jFLVBsJ6uVdFd89pqfG9eytCLjtqjwcGwTuwYu5ZKQu",
+        "platform_scale": 1,
+        "creator_scale": 0,
+        "burn_scale": 999999,
+        "fee_rate": 12500,
+        "name": "letsbonk.fun",
+        "web": "https://letsbonk.fun/",
+        "img": "https://sapphire-working-koi-276.mypinata.cloud/ipfs/bafkreicgnuyebtmnyhmjbwd32t5w2hcwbtwqlrxsc5eedpgtjy7q4remfa",
+        "cpswap_config": "GtdipqAcw8eAYxGcANs3vpN7UaN7UH7u89Kd8wPqLThd",
+        "creator_fee_rate": 0,
+        "transfer_fee_extension_auth": "11111111111111111111111111111111",
+        "platform_vesting_wallet": "5jFLVBsJ6uVdFd89pqfG9eytCLjtqjwcGwTuwYu5ZKQu",
+        "platform_vesting_scale": 0,
+        "platform_cp_creator": "5jFLVBsJ6uVdFd89pqfG9eytCLjtqjwcGwTuwYu5ZKQu",
+        "restrict_global_config": 0,
+        "restrict_curve_param": 0,
+        "curve_rule_manager": "11111111111111111111111111111111"
+      }
     },
     {
       "pubkey": "82NMHVCKwehXgbXMyzL41mvv3sdkypaMCtTxvJ4CtTzm",
@@ -73,7 +148,29 @@
       "space": 944,
       "lamports": 7461120,
       "executable": false,
-      "context_slot": 480360342
+      "context_slot": 480360342,
+      "decoded": {
+        "type": "PlatformConfig",
+        "epoch": 1059,
+        "platform_fee_wallet": "YvWXoyyRpD5fPVZHZV6SY8NS1nuTFmyewxudD3mwuE3",
+        "platform_nft_wallet": "F8b4Rd7dNzCKW7vJL1GjVNCnTNKUv3un5mmUYUUDcKuP",
+        "platform_scale": 1,
+        "creator_scale": 0,
+        "burn_scale": 999999,
+        "fee_rate": 10000,
+        "name": "letsbonk.fun",
+        "web": "https://letsbonk.fun/",
+        "img": "https://sapphire-working-koi-276.mypinata.cloud/ipfs/bafkreicgnuyebtmnyhmjbwd32t5w2hcwbtwqlrxsc5eedpgtjy7q4remfa",
+        "cpswap_config": "CRRS5ieQmBrZjWhcj99JuGrT5tyuWDaGAXLXLFjbAtjQ",
+        "creator_fee_rate": 500,
+        "transfer_fee_extension_auth": "11111111111111111111111111111111",
+        "platform_vesting_wallet": "F8b4Rd7dNzCKW7vJL1GjVNCnTNKUv3un5mmUYUUDcKuP",
+        "platform_vesting_scale": 0,
+        "platform_cp_creator": "F8b4Rd7dNzCKW7vJL1GjVNCnTNKUv3un5mmUYUUDcKuP",
+        "restrict_global_config": 1,
+        "restrict_curve_param": 0,
+        "curve_rule_manager": "11111111111111111111111111111111"
+      }
     },
     {
       "pubkey": "6s1xP3hpbAfFoNtUNF8mfHsjr2Bd97JxFJRWLbL6aHuX",
@@ -83,7 +180,26 @@
       "space": 371,
       "lamports": 3473651,
       "executable": false,
-      "context_slot": 480360342
+      "context_slot": 480360342,
+      "decoded": {
+        "type": "GlobalConfig",
+        "epoch": 961,
+        "curve_type": 0,
+        "index": 0,
+        "migrate_fee": 0,
+        "trade_fee_rate": 2500,
+        "max_share_fee_rate": 10000,
+        "min_base_supply": 10000000,
+        "max_lock_rate": 800000,
+        "min_base_sell_rate": 200000,
+        "min_base_migrate_rate": 150000,
+        "min_quote_fund_raising": 24000000000,
+        "quote_mint": "So11111111111111111111111111111111111111112",
+        "protocol_fee_owner": "rayvTLcCMDs7P5tgpuoNA6ZYeLERegeCphdqLSgdKms",
+        "migrate_fee_owner": "rayHQtJKrtvqUs3HnhDW9RKubHRbu87eESKEYD5xosa",
+        "migrate_to_amm_wallet": "RAYzrepoBdjSFg7MZj2vy4XBSv2azKRXC72ztUMZMJB",
+        "migrate_to_cpswap_wallet": "RAYpQbFNq9i3mu6cKpTKKRwwHFDeK5AuZz8xvxUrCgw"
+      }
     },
     {
       "pubkey": "EPiZbnrThjyLnoQ6QQzkxeFqyL5uyg9RzNHHAudUPxBz",
@@ -93,7 +209,26 @@
       "space": 371,
       "lamports": 3473040,
       "executable": false,
-      "context_slot": 480360342
+      "context_slot": 480360342,
+      "decoded": {
+        "type": "GlobalConfig",
+        "epoch": 960,
+        "curve_type": 0,
+        "index": 0,
+        "migrate_fee": 0,
+        "trade_fee_rate": 2500,
+        "max_share_fee_rate": 10000,
+        "min_base_supply": 10000000,
+        "max_lock_rate": 800000,
+        "min_base_sell_rate": 200000,
+        "min_base_migrate_rate": 150000,
+        "min_quote_fund_raising": 5000000000,
+        "quote_mint": "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB",
+        "protocol_fee_owner": "rayvTLcCMDs7P5tgpuoNA6ZYeLERegeCphdqLSgdKms",
+        "migrate_fee_owner": "rayHQtJKrtvqUs3HnhDW9RKubHRbu87eESKEYD5xosa",
+        "migrate_to_amm_wallet": "RAYzrepoBdjSFg7MZj2vy4XBSv2azKRXC72ztUMZMJB",
+        "migrate_to_cpswap_wallet": "RAYpQbFNq9i3mu6cKpTKKRwwHFDeK5AuZz8xvxUrCgw"
+      }
     },
     {
       "pubkey": "6xtK26kfQLo6wfhuZvyFZtP45ausAQmSY1Z2WJPbZNAM",
@@ -103,7 +238,26 @@
       "space": 371,
       "lamports": 3473040,
       "executable": false,
-      "context_slot": 480360342
+      "context_slot": 480360342,
+      "decoded": {
+        "type": "GlobalConfig",
+        "epoch": 1027,
+        "curve_type": 0,
+        "index": 0,
+        "migrate_fee": 0,
+        "trade_fee_rate": 2500,
+        "max_share_fee_rate": 10000,
+        "min_base_supply": 1000000000,
+        "max_lock_rate": 0,
+        "min_base_sell_rate": 750000,
+        "min_base_migrate_rate": 150000,
+        "min_quote_fund_raising": 1000000000000,
+        "quote_mint": "9McvH6w97oewLmPxqQEoHUAv3u5iYMyQ9AeZZhguYf1T",
+        "protocol_fee_owner": "rayvTLcCMDs7P5tgpuoNA6ZYeLERegeCphdqLSgdKms",
+        "migrate_fee_owner": "rayHQtJKrtvqUs3HnhDW9RKubHRbu87eESKEYD5xosa",
+        "migrate_to_amm_wallet": "RAYzrepoBdjSFg7MZj2vy4XBSv2azKRXC72ztUMZMJB",
+        "migrate_to_cpswap_wallet": "RAYpQbFNq9i3mu6cKpTKKRwwHFDeK5AuZz8xvxUrCgw"
+      }
     },
     {
       "pubkey": "2fGXL8uhqxJ4tpgtosHZXT4zcQap6j62z3bMDxdkMvy5",
@@ -113,7 +267,21 @@
       "space": 236,
       "lamports": 2533440,
       "executable": false,
-      "context_slot": 480360342
+      "context_slot": 480360342,
+      "decoded": {
+        "type": "AmmConfig",
+        "bump": 255,
+        "disable_create_pool": false,
+        "index": 2,
+        "trade_fee_rate": 20000,
+        "protocol_fee_rate": 120000,
+        "fund_fee_rate": 40000,
+        "create_pool_fee": 150000000,
+        "protocol_owner": "ProCXqRcXJjoUd1RNoo28bSizAA6EEqt9wURZYPDc5u",
+        "fund_owner": "FUNDduJTA7XcckKHKfAoEnnhuSud2JUCUZv6opWEjrBU",
+        "creator_fee_rate": 500,
+        "creator_fee_share_rate": 50000
+      }
     },
     {
       "pubkey": "GtdipqAcw8eAYxGcANs3vpN7UaN7UH7u89Kd8wPqLThd",
@@ -123,7 +291,21 @@
       "space": 236,
       "lamports": 2533440,
       "executable": false,
-      "context_slot": 480360342
+      "context_slot": 480360342,
+      "decoded": {
+        "type": "AmmConfig",
+        "bump": 253,
+        "disable_create_pool": false,
+        "index": 15,
+        "trade_fee_rate": 5000,
+        "protocol_fee_rate": 120000,
+        "fund_fee_rate": 40000,
+        "create_pool_fee": 150000000,
+        "protocol_owner": "ProCXqRcXJjoUd1RNoo28bSizAA6EEqt9wURZYPDc5u",
+        "fund_owner": "FUNDduJTA7XcckKHKfAoEnnhuSud2JUCUZv6opWEjrBU",
+        "creator_fee_rate": 7500,
+        "creator_fee_share_rate": 50000
+      }
     },
     {
       "pubkey": "D2QX47Tv2uhNNwFcnLCyJtLMZ4WGmc7eXxvyEmD6zNUh",
@@ -133,7 +315,15 @@
       "space": 2560045,
       "lamports": 13005678840,
       "executable": false,
-      "context_slot": 480360342
+      "context_slot": 480360342,
+      "decoded": {
+        "byte_range": [
+          0,
+          45
+        ],
+        "last_deploy_slot": 478594274,
+        "upgrade_authority": "FytDrVzDybM1TwFQPGb8qaxZR7dBCzNeqT3vtQsceZQK"
+      }
     },
     {
       "pubkey": "DMawCQzbgNTmbzaESc7o6pvL1KAeetY8zA7jNpzntHhU",
@@ -143,7 +333,15 @@
       "space": 793869,
       "lamports": 4033504760,
       "executable": false,
-      "context_slot": 480360342
+      "context_slot": 480360342,
+      "decoded": {
+        "byte_range": [
+          0,
+          45
+        ],
+        "last_deploy_slot": 463522946,
+        "upgrade_authority": "FytDrVzDybM1TwFQPGb8qaxZR7dBCzNeqT3vtQsceZQK"
+      }
     },
     {
       "pubkey": "A65HLVaYadXgMfajw4KBerfAS99wJJYFHsjriaDy27xw",
@@ -153,7 +351,15 @@
       "space": 312301,
       "lamports": 1587139320,
       "executable": false,
-      "context_slot": 480360342
+      "context_slot": 480360342,
+      "decoded": {
+        "byte_range": [
+          0,
+          45
+        ],
+        "last_deploy_slot": 464811076,
+        "upgrade_authority": "3peVWiJedDuGuQiqsTraPcaUrJwGnPNCVbqvAe5DeVeu"
+      }
     },
     {
       "pubkey": "vkuVHowYMjoptHXkCBUfWgLXiVUGWwz2X7FRonhQ9Qz",
@@ -163,7 +369,43 @@
       "space": 429,
       "lamports": 3876720,
       "executable": false,
-      "context_slot": 480360719
+      "context_slot": 480360719,
+      "decoded": {
+        "type": "PoolState",
+        "epoch": 920,
+        "auth_bump": 250,
+        "status": 2,
+        "base_decimals": 6,
+        "quote_decimals": 9,
+        "migrate_type": 1,
+        "supply": 1000000000000000,
+        "total_base_sell": 793100000000000,
+        "virtual_base": 1073025605596382,
+        "virtual_quote": 30000852951,
+        "real_base": 793100000000000,
+        "real_quote": 85000000154,
+        "total_quote_fund_raising": 85000000000,
+        "quote_protocol_fee": 0,
+        "platform_fee": 0,
+        "migrate_fee": 0,
+        "vesting_schedule": {
+          "total_locked_amount": 0,
+          "cliff_period": 0,
+          "unlock_period": 0,
+          "start_time": 0,
+          "allocated_share_amount": 0
+        },
+        "global_config": "6s1xP3hpbAfFoNtUNF8mfHsjr2Bd97JxFJRWLbL6aHuX",
+        "platform_config": "FfYek5vEz23cMkWsdJwG2oa6EphsvXSHrGpdALN4g6W1",
+        "base_mint": "67Gcb2zHQZKAv7kLXhNkDQRvP6MYW6MZRAcahKjybonk",
+        "quote_mint": "So11111111111111111111111111111111111111112",
+        "base_vault": "BHKLf8MeDn1VyvictuJN6R6rXJjM8jLZqcnscCu2wHq6",
+        "quote_vault": "A25zm9zZpd2d5iJE87mwkXXhBou9PwWT77YSa3sYRLQ7",
+        "creator": "9MRo1TPWvYVPKGjPNDgcoKnoHVi1zxo4DLkGTM2fM3we",
+        "token_program_flag": 0,
+        "amm_creator_fee_on": "QuoteToken",
+        "platform_vesting_share": 0
+      }
     },
     {
       "pubkey": "67Gcb2zHQZKAv7kLXhNkDQRvP6MYW6MZRAcahKjybonk",
@@ -173,7 +415,13 @@
       "space": 82,
       "lamports": 3926350,
       "executable": false,
-      "context_slot": 480360719
+      "context_slot": 480360719,
+      "decoded": {
+        "mint_authority": null,
+        "supply_raw": 998055253389750,
+        "decimals": 6,
+        "freeze_authority": null
+      }
     },
     {
       "pubkey": "D1T9pTy9v7URjRTHY3btMnA8V7u3yr3gvpX2ukFbZUqk",
@@ -183,7 +431,15 @@
       "space": 607,
       "lamports": 1892625,
       "executable": false,
-      "context_slot": 480360719
+      "context_slot": 480360719,
+      "decoded": {
+        "update_authority": "WLHv2UAZm6z4KyaaELi5pjdbJh6RESMva1Rnn8pJVVh",
+        "mint": "67Gcb2zHQZKAv7kLXhNkDQRvP6MYW6MZRAcahKjybonk",
+        "name": "Bunks",
+        "symbol": "BUNKS",
+        "uri": "https://ipfs.io/ipfs/bafkreiftzezaqn54qacdersqynyunbkjmyjq3j4uk74hdd3e66kjihwqea",
+        "is_mutable": false
+      }
     },
     {
       "pubkey": "JB3LuuMbnV5t3LK8kWaJJEyfiWNhpjyTrHXbzh8hGxCT",
@@ -193,7 +449,36 @@
       "space": 637,
       "lamports": 5324400,
       "executable": false,
-      "context_slot": 480360719
+      "context_slot": 480360719,
+      "decoded": {
+        "type": "PoolState",
+        "amm_config": "D4FPEruKEHrG5TenZ2mpDGEfu1iUvTiqBxvpU8HLBvC2",
+        "pool_creator": "WLHv2UAZm6z4KyaaELi5pjdbJh6RESMva1Rnn8pJVVh",
+        "token_0_vault": "6Fe2QMi1Dz8S7d9KwxF5vCoexniRTXnXTcpj7sbKVx39",
+        "token_1_vault": "Hevq9yTfXmjKGXazYeFLasZjhRvrooe4YLEjtxzu5EHf",
+        "lp_mint": "At9hYgYTXqaaQPRV2nqMUweDSLTRzGwJBvWBvaPNvdGN",
+        "token_0_mint": "So11111111111111111111111111111111111111112",
+        "token_1_mint": "67Gcb2zHQZKAv7kLXhNkDQRvP6MYW6MZRAcahKjybonk",
+        "token_0_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "token_1_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "observation_key": "eKRxiK3evC3o17BQmA2n2VTVAPkwCcTTFjLBh47g6tD",
+        "auth_bump": 253,
+        "status": 0,
+        "lp_mint_decimals": 9,
+        "mint_0_decimals": 9,
+        "mint_1_decimals": 6,
+        "lp_supply": 3868253985788,
+        "protocol_fees_token_0": 11582138,
+        "protocol_fees_token_1": 306326140661,
+        "fund_fees_token_0": 18183239,
+        "fund_fees_token_1": 297290777570,
+        "open_time": 1753424604,
+        "recent_epoch": 1108,
+        "creator_fee_on": 0,
+        "enable_creator_fee": false,
+        "creator_fees_token_0": 0,
+        "creator_fees_token_1": 0
+      }
     },
     {
       "pubkey": "9WwTWjimpoo3tioNVkcHowNnqxmJrqpJPKgKdbUVDYpQ",
@@ -203,7 +488,20 @@
       "space": 266,
       "lamports": 2742240,
       "executable": false,
-      "context_slot": 480360719
+      "context_slot": 480360719,
+      "decoded": {
+        "address": "9WwTWjimpoo3tioNVkcHowNnqxmJrqpJPKgKdbUVDYpQ",
+        "platform": "FfYek5vEz23cMkWsdJwG2oa6EphsvXSHrGpdALN4g6W1",
+        "cp_pool": "JB3LuuMbnV5t3LK8kWaJJEyfiWNhpjyTrHXbzh8hGxCT",
+        "mint_a": "So11111111111111111111111111111111111111112",
+        "mint_b": "67Gcb2zHQZKAv7kLXhNkDQRvP6MYW6MZRAcahKjybonk",
+        "delegate": "8yL85StAwGgYExYo2jbBk9sUwEhhUNGyC21yxrs9g6Zv",
+        "created": 1753426939,
+        "updated": 1767459840,
+        "claimed_a": 9419546919,
+        "claimed_b": 8554557109272,
+        "total_sol_claimed_raw": 18849257387
+      }
     },
     {
       "pubkey": "EDmik4gQKdr1cQ9G24K8G6JH5WRLSrytaeC3G3Z38Pfr",
@@ -213,7 +511,43 @@
       "space": 429,
       "lamports": 3876720,
       "executable": false,
-      "context_slot": 480360719
+      "context_slot": 480360719,
+      "decoded": {
+        "type": "PoolState",
+        "epoch": 920,
+        "auth_bump": 250,
+        "status": 2,
+        "base_decimals": 6,
+        "quote_decimals": 9,
+        "migrate_type": 1,
+        "supply": 1000000000000000,
+        "total_base_sell": 793100000000000,
+        "virtual_base": 1073025605596382,
+        "virtual_quote": 30000852951,
+        "real_base": 793100000000000,
+        "real_quote": 85000000072,
+        "total_quote_fund_raising": 85000000000,
+        "quote_protocol_fee": 0,
+        "platform_fee": 0,
+        "migrate_fee": 0,
+        "vesting_schedule": {
+          "total_locked_amount": 0,
+          "cliff_period": 0,
+          "unlock_period": 0,
+          "start_time": 0,
+          "allocated_share_amount": 0
+        },
+        "global_config": "6s1xP3hpbAfFoNtUNF8mfHsjr2Bd97JxFJRWLbL6aHuX",
+        "platform_config": "FfYek5vEz23cMkWsdJwG2oa6EphsvXSHrGpdALN4g6W1",
+        "base_mint": "9tqjeRS1swj36Ee5C1iGiwAxjQJNGAVCzaTLwFY8bonk",
+        "quote_mint": "So11111111111111111111111111111111111111112",
+        "base_vault": "4mQXyAfQZogBrfUcQVss5emU4kqyk7gL1XeAnfCqL4x5",
+        "quote_vault": "6XMqu6rrQtqdXjQG6vzF98KEcdgh5x9tL2zhHjiS3H57",
+        "creator": "Gj4s6v2LRLnhkDgZ7MAEU8VTgqygBFVJJh2odKNdGqWZ",
+        "token_program_flag": 0,
+        "amm_creator_fee_on": "QuoteToken",
+        "platform_vesting_share": 0
+      }
     },
     {
       "pubkey": "9tqjeRS1swj36Ee5C1iGiwAxjQJNGAVCzaTLwFY8bonk",
@@ -223,7 +557,13 @@
       "space": 82,
       "lamports": 138692299198,
       "executable": false,
-      "context_slot": 480360719
+      "context_slot": 480360719,
+      "decoded": {
+        "mint_authority": null,
+        "supply_raw": 999861750191135,
+        "decimals": 6,
+        "freeze_authority": null
+      }
     },
     {
       "pubkey": "6SJwwKcAnS2bmCH6ynt5Tp5EqXATyMp9U6ebNr6rTJg4",
@@ -233,7 +573,15 @@
       "space": 607,
       "lamports": 1892625,
       "executable": false,
-      "context_slot": 480360719
+      "context_slot": 480360719,
+      "decoded": {
+        "update_authority": "WLHv2UAZm6z4KyaaELi5pjdbJh6RESMva1Rnn8pJVVh",
+        "mint": "9tqjeRS1swj36Ee5C1iGiwAxjQJNGAVCzaTLwFY8bonk",
+        "name": "Ani Grok Companion",
+        "symbol": "Ani",
+        "uri": "https://ipfs.io/ipfs/bafkreig7ynuiasmqg4khuq5rqkfzdcoahfskvpspz6rmdavali2atddqoa",
+        "is_mutable": false
+      }
     },
     {
       "pubkey": "8ujpQXxnnWvRohU2oCe3eaSzoL7paU2uj3fEn4Zp72US",
@@ -243,7 +591,36 @@
       "space": 637,
       "lamports": 5324400,
       "executable": false,
-      "context_slot": 480360719
+      "context_slot": 480360719,
+      "decoded": {
+        "type": "PoolState",
+        "amm_config": "D4FPEruKEHrG5TenZ2mpDGEfu1iUvTiqBxvpU8HLBvC2",
+        "pool_creator": "WLHv2UAZm6z4KyaaELi5pjdbJh6RESMva1Rnn8pJVVh",
+        "token_0_vault": "FakxWCeVRQLfer6vVBhdUihvVMFLxahtRdM1KgMg1hSL",
+        "token_1_vault": "Am8GDfgnAvJTcQWMUyqfJRJk1CnWwnucZzh2kD69CqCV",
+        "lp_mint": "4oiZV1vrtTXJLBttAQZ79irqh5PFRq338mAczej79v74",
+        "token_0_mint": "So11111111111111111111111111111111111111112",
+        "token_1_mint": "9tqjeRS1swj36Ee5C1iGiwAxjQJNGAVCzaTLwFY8bonk",
+        "token_0_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "token_1_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "observation_key": "mqgAXSx16McmKNwkUxVGyJJSgnXHCN2Gb3Yw3QUG2gK",
+        "auth_bump": 253,
+        "status": 0,
+        "lp_mint_decimals": 9,
+        "mint_0_decimals": 9,
+        "mint_1_decimals": 6,
+        "lp_supply": 3137669142388,
+        "protocol_fees_token_0": 47531163,
+        "protocol_fees_token_1": 14123857306,
+        "fund_fees_token_0": 15847776,
+        "fund_fees_token_1": 4710862150,
+        "open_time": 1752489279,
+        "recent_epoch": 1111,
+        "creator_fee_on": 0,
+        "enable_creator_fee": false,
+        "creator_fees_token_0": 0,
+        "creator_fees_token_1": 0
+      }
     },
     {
       "pubkey": "GL2Wtmgs73bPQ7yJz9udmxx8MkSW1fUH1mnJ4YFYdVff",
@@ -253,7 +630,20 @@
       "space": 266,
       "lamports": 2742240,
       "executable": false,
-      "context_slot": 480360719
+      "context_slot": 480360719,
+      "decoded": {
+        "address": "GL2Wtmgs73bPQ7yJz9udmxx8MkSW1fUH1mnJ4YFYdVff",
+        "platform": "FfYek5vEz23cMkWsdJwG2oa6EphsvXSHrGpdALN4g6W1",
+        "cp_pool": "8ujpQXxnnWvRohU2oCe3eaSzoL7paU2uj3fEn4Zp72US",
+        "mint_a": "So11111111111111111111111111111111111111112",
+        "mint_b": "9tqjeRS1swj36Ee5C1iGiwAxjQJNGAVCzaTLwFY8bonk",
+        "delegate": "EunuT42mpekuFtCBp88h7ra4hZpTEYWArLkR3SE4WDDc",
+        "created": 1752510590,
+        "updated": 1797010308,
+        "claimed_a": 420879930461,
+        "claimed_b": 4473965790041,
+        "total_sol_claimed_raw": 803849192677
+      }
     },
     {
       "pubkey": "3aAX8GtLoVzcn4woqCexwYhGaZJ9fPPFSdGwtG1n9zNr",
@@ -263,7 +653,43 @@
       "space": 429,
       "lamports": 3876720,
       "executable": false,
-      "context_slot": 480360719
+      "context_slot": 480360719,
+      "decoded": {
+        "type": "PoolState",
+        "epoch": 920,
+        "auth_bump": 250,
+        "status": 2,
+        "base_decimals": 6,
+        "quote_decimals": 9,
+        "migrate_type": 1,
+        "supply": 1000000000000000,
+        "total_base_sell": 793100000000000,
+        "virtual_base": 1073025605596382,
+        "virtual_quote": 30000852951,
+        "real_base": 793100000000000,
+        "real_quote": 85000000271,
+        "total_quote_fund_raising": 85000000000,
+        "quote_protocol_fee": 0,
+        "platform_fee": 0,
+        "migrate_fee": 0,
+        "vesting_schedule": {
+          "total_locked_amount": 0,
+          "cliff_period": 0,
+          "unlock_period": 0,
+          "start_time": 0,
+          "allocated_share_amount": 0
+        },
+        "global_config": "6s1xP3hpbAfFoNtUNF8mfHsjr2Bd97JxFJRWLbL6aHuX",
+        "platform_config": "FfYek5vEz23cMkWsdJwG2oa6EphsvXSHrGpdALN4g6W1",
+        "base_mint": "9GtvcnDUvGsuibktxiMjLQ2yyBq5akUahuBs8yANbonk",
+        "quote_mint": "So11111111111111111111111111111111111111112",
+        "base_vault": "6hoZd9yc4vTxETvzEnMMSMVk3R4Rs6TBAhA18fX6dKs",
+        "quote_vault": "3DytDBJzNdg52U4Ku6EdJkRCDUxe662mcFWtSC6iETdK",
+        "creator": "B8WicPqBgrGmAa8QMQgdJCFFFAAaPbSxzLUG9dW6WstF",
+        "token_program_flag": 0,
+        "amm_creator_fee_on": "QuoteToken",
+        "platform_vesting_share": 0
+      }
     },
     {
       "pubkey": "9GtvcnDUvGsuibktxiMjLQ2yyBq5akUahuBs8yANbonk",
@@ -273,7 +699,13 @@
       "space": 82,
       "lamports": 73486873093,
       "executable": false,
-      "context_slot": 480360719
+      "context_slot": 480360719,
+      "decoded": {
+        "mint_authority": null,
+        "supply_raw": 999435385420729,
+        "decimals": 6,
+        "freeze_authority": null
+      }
     },
     {
       "pubkey": "EmKGATWsyPyVcfQPbaZGqU72rtNh7jYWXyjjWVAJcbxE",
@@ -283,7 +715,15 @@
       "space": 607,
       "lamports": 1892625,
       "executable": false,
-      "context_slot": 480360719
+      "context_slot": 480360719,
+      "decoded": {
+        "update_authority": "WLHv2UAZm6z4KyaaELi5pjdbJh6RESMva1Rnn8pJVVh",
+        "mint": "9GtvcnDUvGsuibktxiMjLQ2yyBq5akUahuBs8yANbonk",
+        "name": "Valentine Grok Companion",
+        "symbol": "Valentine",
+        "uri": "https://ipfs.io/ipfs/bafkreid3prgl3an3dxel46htzmrhzx5to3kzkaykaoa6ot4wt7xfirn2vy",
+        "is_mutable": false
+      }
     },
     {
       "pubkey": "44goD5iUuiUK5xuGHDnW4jPHehADwtYnxr8qxGi2XYsR",
@@ -293,7 +733,36 @@
       "space": 637,
       "lamports": 56886663,
       "executable": false,
-      "context_slot": 480360719
+      "context_slot": 480360719,
+      "decoded": {
+        "type": "PoolState",
+        "amm_config": "D4FPEruKEHrG5TenZ2mpDGEfu1iUvTiqBxvpU8HLBvC2",
+        "pool_creator": "WLHv2UAZm6z4KyaaELi5pjdbJh6RESMva1Rnn8pJVVh",
+        "token_0_vault": "5esq63eXMdoDPgfTcM8DfD1RiXSjSuvCgxYaAqkU9ojR",
+        "token_1_vault": "3DnhXJNoN7ZS1BERN4HXr2osTf46HyNtU37weLWMwmVc",
+        "lp_mint": "4FXcWaQVtKco5EzF7MUnY5mGgQCmyLWFkgLStpPB7vJ4",
+        "token_0_mint": "So11111111111111111111111111111111111111112",
+        "token_1_mint": "9GtvcnDUvGsuibktxiMjLQ2yyBq5akUahuBs8yANbonk",
+        "token_0_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "token_1_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "observation_key": "HUFtZXkNy4FhG2HH7xjWqDZk962ZDdN65s5FFGsbRofP",
+        "auth_bump": 253,
+        "status": 0,
+        "lp_mint_decimals": 9,
+        "mint_0_decimals": 9,
+        "mint_1_decimals": 6,
+        "lp_supply": 3296650895024,
+        "protocol_fees_token_0": 11197511,
+        "protocol_fees_token_1": 20335134277,
+        "fund_fees_token_0": 42744130,
+        "fund_fees_token_1": 97986362798,
+        "open_time": 1752659055,
+        "recent_epoch": 1111,
+        "creator_fee_on": 0,
+        "enable_creator_fee": false,
+        "creator_fees_token_0": 0,
+        "creator_fees_token_1": 0
+      }
     },
     {
       "pubkey": "6bEHcukMWF2HFNjj9JiLf6xSJMwK4HDXQkqmZ5tfHcVp",
@@ -303,7 +772,20 @@
       "space": 266,
       "lamports": 2742240,
       "executable": false,
-      "context_slot": 480360719
+      "context_slot": 480360719,
+      "decoded": {
+        "address": "6bEHcukMWF2HFNjj9JiLf6xSJMwK4HDXQkqmZ5tfHcVp",
+        "platform": "FfYek5vEz23cMkWsdJwG2oa6EphsvXSHrGpdALN4g6W1",
+        "cp_pool": "44goD5iUuiUK5xuGHDnW4jPHehADwtYnxr8qxGi2XYsR",
+        "mint_a": "So11111111111111111111111111111111111111112",
+        "mint_b": "9GtvcnDUvGsuibktxiMjLQ2yyBq5akUahuBs8yANbonk",
+        "delegate": "B7vEr7Geo9opCsffYX8ytP7YzphVEdCvPzMfCf9u14ps",
+        "created": 1752660942,
+        "updated": 1796632325,
+        "claimed_a": 215598958674,
+        "claimed_b": 6616088463052,
+        "total_sol_claimed_raw": 425340165516
+      }
     },
     {
       "pubkey": "CKdU1tN7HTmPEcDWtGv9iMqttpDpTwVyXot3xjWUeh8p",
@@ -313,7 +795,43 @@
       "space": 429,
       "lamports": 3876720,
       "executable": false,
-      "context_slot": 480360719
+      "context_slot": 480360719,
+      "decoded": {
+        "type": "PoolState",
+        "epoch": 814,
+        "auth_bump": 250,
+        "status": 2,
+        "base_decimals": 6,
+        "quote_decimals": 9,
+        "migrate_type": 1,
+        "supply": 1000000000000000,
+        "total_base_sell": 793100000000000,
+        "virtual_base": 1073025605596382,
+        "virtual_quote": 30000852951,
+        "real_base": 793100000000000,
+        "real_quote": 85000000081,
+        "total_quote_fund_raising": 85000000000,
+        "quote_protocol_fee": 0,
+        "platform_fee": 0,
+        "migrate_fee": 0,
+        "vesting_schedule": {
+          "total_locked_amount": 0,
+          "cliff_period": 0,
+          "unlock_period": 0,
+          "start_time": 0,
+          "allocated_share_amount": 0
+        },
+        "global_config": "6s1xP3hpbAfFoNtUNF8mfHsjr2Bd97JxFJRWLbL6aHuX",
+        "platform_config": "FfYek5vEz23cMkWsdJwG2oa6EphsvXSHrGpdALN4g6W1",
+        "base_mint": "4daoTLufDmV3ods48Zh8rymaZKBLtgEvuH9qALYLbonk",
+        "quote_mint": "So11111111111111111111111111111111111111112",
+        "base_vault": "AX3vmBk2m8jVsAjwavxQFSjhkeqbY7q2HGoMTKhamHfj",
+        "quote_vault": "GTftQvcqrJeGWSGVGogFdwjELQD1Yd6ZHgMTqJshsi8c",
+        "creator": "9k7FuqBkVVwfKQ3EpEHGRVnGchpeXKtWYhzPajUPXg98",
+        "token_program_flag": 0,
+        "amm_creator_fee_on": "QuoteToken",
+        "platform_vesting_share": 0
+      }
     },
     {
       "pubkey": "4daoTLufDmV3ods48Zh8rymaZKBLtgEvuH9qALYLbonk",
@@ -323,7 +841,13 @@
       "space": 82,
       "lamports": 13965662137,
       "executable": false,
-      "context_slot": 480360719
+      "context_slot": 480360719,
+      "decoded": {
+        "mint_authority": null,
+        "supply_raw": 992738351241811,
+        "decimals": 6,
+        "freeze_authority": null
+      }
     },
     {
       "pubkey": "D8ATtKtpP4rweffwMnwWuUn6nmGfkm3FFrustdqbAbU4",
@@ -333,7 +857,15 @@
       "space": 607,
       "lamports": 1892625,
       "executable": false,
-      "context_slot": 480360719
+      "context_slot": 480360719,
+      "decoded": {
+        "update_authority": "WLHv2UAZm6z4KyaaELi5pjdbJh6RESMva1Rnn8pJVVh",
+        "mint": "4daoTLufDmV3ods48Zh8rymaZKBLtgEvuH9qALYLbonk",
+        "name": "just memecoin",
+        "symbol": "memecoin",
+        "uri": "https://ipfs.io/ipfs/bafkreicbfdjdesrd3wrqwu6gfxrpyw7i4ftyvj2texor2imtllzyy7a2qi",
+        "is_mutable": false
+      }
     },
     {
       "pubkey": "2kv6hkaAiJ9vC7XHL8PfZxELcFeKJW9o8zx3XL155gM3",
@@ -343,7 +875,36 @@
       "space": 637,
       "lamports": 5324400,
       "executable": false,
-      "context_slot": 480360719
+      "context_slot": 480360719,
+      "decoded": {
+        "type": "PoolState",
+        "amm_config": "D4FPEruKEHrG5TenZ2mpDGEfu1iUvTiqBxvpU8HLBvC2",
+        "pool_creator": "WLHv2UAZm6z4KyaaELi5pjdbJh6RESMva1Rnn8pJVVh",
+        "token_0_vault": "9PQRMyrGAqe4E1vftwxgT323YVK91Lc4ybBynrgtiyqp",
+        "token_1_vault": "A2Fa7Jf7EebKovHPpXtdiTtk6Lk8SWw1UM5zzPpMrng3",
+        "lp_mint": "Frr8kLMcwofdBSCYvGgVYkcB1uT7dDvJBPdVzuxaVMUJ",
+        "token_0_mint": "So11111111111111111111111111111111111111112",
+        "token_1_mint": "4daoTLufDmV3ods48Zh8rymaZKBLtgEvuH9qALYLbonk",
+        "token_0_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "token_1_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "observation_key": "6YVqgwFSxZrpcbzYwsGWBMuNuUTDop5b5bFjWXhBhEXP",
+        "auth_bump": 253,
+        "status": 0,
+        "lp_mint_decimals": 9,
+        "mint_0_decimals": 9,
+        "mint_1_decimals": 6,
+        "lp_supply": 3141747408797,
+        "protocol_fees_token_0": 39475892,
+        "protocol_fees_token_1": 128824221492,
+        "fund_fees_token_0": 12869534,
+        "fund_fees_token_1": 42932151898,
+        "open_time": 1751664253,
+        "recent_epoch": 1111,
+        "creator_fee_on": 0,
+        "enable_creator_fee": false,
+        "creator_fees_token_0": 0,
+        "creator_fees_token_1": 0
+      }
     },
     {
       "pubkey": "DBuu6QdNjieFDQYKaFQD1JsjSN9maXqj39jo15452uii",
@@ -353,7 +914,20 @@
       "space": 266,
       "lamports": 2742240,
       "executable": false,
-      "context_slot": 480360719
+      "context_slot": 480360719,
+      "decoded": {
+        "address": "DBuu6QdNjieFDQYKaFQD1JsjSN9maXqj39jo15452uii",
+        "platform": "FfYek5vEz23cMkWsdJwG2oa6EphsvXSHrGpdALN4g6W1",
+        "cp_pool": "2kv6hkaAiJ9vC7XHL8PfZxELcFeKJW9o8zx3XL155gM3",
+        "mint_a": "So11111111111111111111111111111111111111112",
+        "mint_b": "4daoTLufDmV3ods48Zh8rymaZKBLtgEvuH9qALYLbonk",
+        "delegate": "93Zj8tbqZ5qwVJxQKJNcKnqwNuyGEka9dyEYPJwqPVip",
+        "created": 1751666427,
+        "updated": 1796182340,
+        "claimed_a": 216626632083,
+        "claimed_b": 7464176528443,
+        "total_sol_claimed_raw": 398836499507
+      }
     },
     {
       "pubkey": "FNjPzqf5jWQypGCJzv4HVyZyTnxyFpTmgXRqn2yq9FuV",
@@ -363,7 +937,43 @@
       "space": 429,
       "lamports": 3876720,
       "executable": false,
-      "context_slot": 480360719
+      "context_slot": 480360719,
+      "decoded": {
+        "type": "PoolState",
+        "epoch": 814,
+        "auth_bump": 250,
+        "status": 2,
+        "base_decimals": 6,
+        "quote_decimals": 9,
+        "migrate_type": 1,
+        "supply": 1000000000000000,
+        "total_base_sell": 793100000000000,
+        "virtual_base": 1073025605596382,
+        "virtual_quote": 30000852951,
+        "real_base": 793100000000000,
+        "real_quote": 85000000000,
+        "total_quote_fund_raising": 85000000000,
+        "quote_protocol_fee": 0,
+        "platform_fee": 0,
+        "migrate_fee": 0,
+        "vesting_schedule": {
+          "total_locked_amount": 0,
+          "cliff_period": 0,
+          "unlock_period": 0,
+          "start_time": 0,
+          "allocated_share_amount": 0
+        },
+        "global_config": "6s1xP3hpbAfFoNtUNF8mfHsjr2Bd97JxFJRWLbL6aHuX",
+        "platform_config": "FfYek5vEz23cMkWsdJwG2oa6EphsvXSHrGpdALN4g6W1",
+        "base_mint": "FP2XnGpqP5opNZujB6KPpXYWSAwq7BbTUVUnRij1bonk",
+        "quote_mint": "So11111111111111111111111111111111111111112",
+        "base_vault": "6KAGb52snnPFRRkJE4yodvzdiqqainbXzber6tGchSsK",
+        "quote_vault": "2yj2gWyPMVRK4VDCNwWYZnHbB25RQaMyfa2UYBBcAVqA",
+        "creator": "Crytp7oEtbA4gkh6B6Mgvx5Yz28AKEdTLvKFj2apMALQ",
+        "token_program_flag": 0,
+        "amm_creator_fee_on": "QuoteToken",
+        "platform_vesting_share": 0
+      }
     },
     {
       "pubkey": "FP2XnGpqP5opNZujB6KPpXYWSAwq7BbTUVUnRij1bonk",
@@ -373,7 +983,13 @@
       "space": 82,
       "lamports": 8076767729,
       "executable": false,
-      "context_slot": 480360719
+      "context_slot": 480360719,
+      "decoded": {
+        "mint_authority": null,
+        "supply_raw": 999904721500692,
+        "decimals": 6,
+        "freeze_authority": null
+      }
     },
     {
       "pubkey": "EJTuGofMjxPvpfAGY5w2jZC81MyWTy618369kYm398u1",
@@ -383,7 +999,15 @@
       "space": 607,
       "lamports": 1892625,
       "executable": false,
-      "context_slot": 480360719
+      "context_slot": 480360719,
+      "decoded": {
+        "update_authority": "WLHv2UAZm6z4KyaaELi5pjdbJh6RESMva1Rnn8pJVVh",
+        "mint": "FP2XnGpqP5opNZujB6KPpXYWSAwq7BbTUVUnRij1bonk",
+        "name": "CryBaby",
+        "symbol": "CryBB",
+        "uri": "https://ipfs.io/ipfs/bafkreifdztfgbjh27eb4s7qqqo7fsoz4olnt3tbue4v2blyndmmtxt6wya",
+        "is_mutable": false
+      }
     },
     {
       "pubkey": "2tsj3yf94wPE83weh13V7WW7wJshgz6zP4ZSDkhzd82N",
@@ -393,7 +1017,36 @@
       "space": 637,
       "lamports": 5324400,
       "executable": false,
-      "context_slot": 480360719
+      "context_slot": 480360719,
+      "decoded": {
+        "type": "PoolState",
+        "amm_config": "D4FPEruKEHrG5TenZ2mpDGEfu1iUvTiqBxvpU8HLBvC2",
+        "pool_creator": "WLHv2UAZm6z4KyaaELi5pjdbJh6RESMva1Rnn8pJVVh",
+        "token_0_vault": "BWyb3J5RzuM72B43E3qWjdYJNi3528FKMC5QRqmzrQDr",
+        "token_1_vault": "F244J2Gg8rfRhdB8hgWpYYEt4ifCN5783pZEMq3VyF8Q",
+        "lp_mint": "8EX1YEe27onjQbNJVwt8kDBLHTAe7acrEAgfXLjnPKb8",
+        "token_0_mint": "So11111111111111111111111111111111111111112",
+        "token_1_mint": "FP2XnGpqP5opNZujB6KPpXYWSAwq7BbTUVUnRij1bonk",
+        "token_0_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "token_1_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "observation_key": "CppNrAYXpYvsd5oGhtTCw95f9Jkt9gRAVSFv2gvEfF8V",
+        "auth_bump": 253,
+        "status": 0,
+        "lp_mint_decimals": 9,
+        "mint_0_decimals": 9,
+        "mint_1_decimals": 6,
+        "lp_supply": 3354631482915,
+        "protocol_fees_token_0": 44080459,
+        "protocol_fees_token_1": 120042315357,
+        "fund_fees_token_0": 34961659,
+        "fund_fees_token_1": 81857417044,
+        "open_time": 1749490917,
+        "recent_epoch": 1111,
+        "creator_fee_on": 0,
+        "enable_creator_fee": false,
+        "creator_fees_token_0": 0,
+        "creator_fees_token_1": 0
+      }
     },
     {
       "pubkey": "2miiCAtqeYNVvd8tYw3N9PVfCXZkg9LuQ5FpsTJESm3y",
@@ -403,7 +1056,20 @@
       "space": 266,
       "lamports": 2742240,
       "executable": false,
-      "context_slot": 480360719
+      "context_slot": 480360719,
+      "decoded": {
+        "address": "2miiCAtqeYNVvd8tYw3N9PVfCXZkg9LuQ5FpsTJESm3y",
+        "platform": "FfYek5vEz23cMkWsdJwG2oa6EphsvXSHrGpdALN4g6W1",
+        "cp_pool": "2tsj3yf94wPE83weh13V7WW7wJshgz6zP4ZSDkhzd82N",
+        "mint_a": "So11111111111111111111111111111111111111112",
+        "mint_b": "FP2XnGpqP5opNZujB6KPpXYWSAwq7BbTUVUnRij1bonk",
+        "delegate": "CxE8x6ZRvZhHtBuRL6VkA3dkZkcJUFz2MhwZeSg1sXvL",
+        "created": 1749575439,
+        "updated": 1789277552,
+        "claimed_a": 180960168755,
+        "claimed_b": 3719082007187,
+        "total_sol_claimed_raw": 352302466237
+      }
     },
     {
       "pubkey": "GNiprbE3Ta3RR6Byo5Nyh55sYNzGw8aFW2HQbVDoA5vv",
@@ -413,7 +1079,43 @@
       "space": 429,
       "lamports": 3876720,
       "executable": false,
-      "context_slot": 480360719
+      "context_slot": 480360719,
+      "decoded": {
+        "type": "PoolState",
+        "epoch": 1102,
+        "auth_bump": 250,
+        "status": 2,
+        "base_decimals": 6,
+        "quote_decimals": 6,
+        "migrate_type": 1,
+        "supply": 60000000000000,
+        "total_base_sell": 43951267000000,
+        "virtual_base": 69230768464447,
+        "virtual_quote": 4615386245,
+        "real_base": 43951267000000,
+        "real_quote": 8024370449,
+        "total_quote_fund_raising": 8024370000,
+        "quote_protocol_fee": 0,
+        "platform_fee": 0,
+        "migrate_fee": 0,
+        "vesting_schedule": {
+          "total_locked_amount": 0,
+          "cliff_period": 0,
+          "unlock_period": 0,
+          "start_time": 0,
+          "allocated_share_amount": 0
+        },
+        "global_config": "EPiZbnrThjyLnoQ6QQzkxeFqyL5uyg9RzNHHAudUPxBz",
+        "platform_config": "82NMHVCKwehXgbXMyzL41mvv3sdkypaMCtTxvJ4CtTzm",
+        "base_mint": "AWpiFo35mSrSXMbTrXbFsdqZb5LJR3Lb1ET5mMNvbonk",
+        "quote_mint": "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB",
+        "base_vault": "8CdWKp6nqDi9YvXBBvnJPsmfinsLnU9QtuYP7C2NVbap",
+        "quote_vault": "HqAtSSHoKYnPTqErePXCMeDDxKFRzZ8DzaXD38kthY2b",
+        "creator": "F5Ue6NKAZwRqhHjRN3u6feLdEuuXqV2q6bhMuaB9w1Jk",
+        "token_program_flag": 0,
+        "amm_creator_fee_on": "QuoteToken",
+        "platform_vesting_share": 0
+      }
     },
     {
       "pubkey": "AWpiFo35mSrSXMbTrXbFsdqZb5LJR3Lb1ET5mMNvbonk",
@@ -423,7 +1125,13 @@
       "space": 82,
       "lamports": 540750,
       "executable": false,
-      "context_slot": 480360719
+      "context_slot": 480360719,
+      "decoded": {
+        "mint_authority": null,
+        "supply_raw": 59970752150474,
+        "decimals": 6,
+        "freeze_authority": null
+      }
     },
     {
       "pubkey": "9ZWSRRDSDqw99QAFt5uHApXqqeaqUyUux2kZ1Je6xbnb",
@@ -433,7 +1141,15 @@
       "space": 607,
       "lamports": 1892625,
       "executable": false,
-      "context_slot": 480360719
+      "context_slot": 480360719,
+      "decoded": {
+        "update_authority": "WLHv2UAZm6z4KyaaELi5pjdbJh6RESMva1Rnn8pJVVh",
+        "mint": "AWpiFo35mSrSXMbTrXbFsdqZb5LJR3Lb1ET5mMNvbonk",
+        "name": "Company",
+        "symbol": "Company",
+        "uri": "https://metadata.rapidlaunch.io/metadata/dda74bdf-04e6-4242-b00e-60b0b29ae1a3.json",
+        "is_mutable": false
+      }
     },
     {
       "pubkey": "4JfhE93Lg7JdBqs2834Dd7FcQ5kqCjrhWwVBv7Zeo5dT",
@@ -443,7 +1159,36 @@
       "space": 637,
       "lamports": 5324400,
       "executable": false,
-      "context_slot": 480360719
+      "context_slot": 480360719,
+      "decoded": {
+        "type": "PoolState",
+        "amm_config": "CRRS5ieQmBrZjWhcj99JuGrT5tyuWDaGAXLXLFjbAtjQ",
+        "pool_creator": "F8b4Rd7dNzCKW7vJL1GjVNCnTNKUv3un5mmUYUUDcKuP",
+        "token_0_vault": "3jhUJYfk1RLmrRmLB5W6GVwZoJECQwg6uVfkha94c35k",
+        "token_1_vault": "CSs18ZEz8dmJXJFvrEm42f6Bf3ykYjAzcXEu7egDqSH1",
+        "lp_mint": "BWoj8hwgaohAATgcuRossP7BjWE1mL2aZiFGGdpUmx5s",
+        "token_0_mint": "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB",
+        "token_1_mint": "AWpiFo35mSrSXMbTrXbFsdqZb5LJR3Lb1ET5mMNvbonk",
+        "token_0_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "token_1_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "observation_key": "3rfizFDvGK7SNXAktbD5xRgve9TE9RrT1s6jeAf55qDx",
+        "auth_bump": 253,
+        "status": 0,
+        "lp_mint_decimals": 9,
+        "mint_0_decimals": 6,
+        "mint_1_decimals": 6,
+        "lp_supply": 358860667709,
+        "protocol_fees_token_0": 930534,
+        "protocol_fees_token_1": 11680093430,
+        "fund_fees_token_0": 246486,
+        "fund_fees_token_1": 3464539554,
+        "open_time": 1770668635,
+        "recent_epoch": 1103,
+        "creator_fee_on": 1,
+        "enable_creator_fee": true,
+        "creator_fees_token_0": 1060065,
+        "creator_fees_token_1": 0
+      }
     },
     {
       "pubkey": "HrYT1nsFfjuftmNHxFKw1XRAjhJYe9wZg8ePHBh512yg",
@@ -453,7 +1198,43 @@
       "space": 429,
       "lamports": 3876720,
       "executable": false,
-      "context_slot": 480360719
+      "context_slot": 480360719,
+      "decoded": {
+        "type": "PoolState",
+        "epoch": 814,
+        "auth_bump": 250,
+        "status": 2,
+        "base_decimals": 6,
+        "quote_decimals": 9,
+        "migrate_type": 0,
+        "supply": 69000000000000,
+        "total_base_sell": 54723900000000,
+        "virtual_base": 74038766786150,
+        "virtual_quote": 30000852951,
+        "real_base": 54723900000000,
+        "real_quote": 85000000004,
+        "total_quote_fund_raising": 85000000000,
+        "quote_protocol_fee": 0,
+        "platform_fee": 0,
+        "migrate_fee": 0,
+        "vesting_schedule": {
+          "total_locked_amount": 0,
+          "cliff_period": 0,
+          "unlock_period": 0,
+          "start_time": 0,
+          "allocated_share_amount": 0
+        },
+        "global_config": "6s1xP3hpbAfFoNtUNF8mfHsjr2Bd97JxFJRWLbL6aHuX",
+        "platform_config": "FfYek5vEz23cMkWsdJwG2oa6EphsvXSHrGpdALN4g6W1",
+        "base_mint": "CDBdbNqmrLu1PcgjrFG52yxg71QnFhBZcUE6PSFdbonk",
+        "quote_mint": "So11111111111111111111111111111111111111112",
+        "base_vault": "9KM9m4fN1y1MFEkBDyvY89AKv13Cno6sVDgJeb7mhhEz",
+        "quote_vault": "DQvYvCJK1iXEygbs5V2fFu8JV2MjknkttLNJJtkoZUuU",
+        "creator": "BmzDgHABrmhzRpx9BSh6qiG6AY99nBsxePzZB3XRdGJW",
+        "token_program_flag": 0,
+        "amm_creator_fee_on": "QuoteToken",
+        "platform_vesting_share": 0
+      }
     },
     {
       "pubkey": "CDBdbNqmrLu1PcgjrFG52yxg71QnFhBZcUE6PSFdbonk",
@@ -463,7 +1244,13 @@
       "space": 82,
       "lamports": 22540651392,
       "executable": false,
-      "context_slot": 480360719
+      "context_slot": 480360719,
+      "decoded": {
+        "mint_authority": null,
+        "supply_raw": 68985208746386,
+        "decimals": 6,
+        "freeze_authority": null
+      }
     },
     {
       "pubkey": "6mDstBgjtCVNpgXL4WFVUHsVzR6BpGhibEC6br8RQnP7",
@@ -473,7 +1260,15 @@
       "space": 607,
       "lamports": 1892625,
       "executable": false,
-      "context_slot": 480360719
+      "context_slot": 480360719,
+      "decoded": {
+        "update_authority": "WLHv2UAZm6z4KyaaELi5pjdbJh6RESMva1Rnn8pJVVh",
+        "mint": "CDBdbNqmrLu1PcgjrFG52yxg71QnFhBZcUE6PSFdbonk",
+        "name": "Let's BONK",
+        "symbol": "LetsBONK",
+        "uri": "https://sapphire-working-koi-276.mypinata.cloud/ipfs/bafkreidzqis2ax6c5242thpdrpok35zhrc2f4noi7zbd74lzsmiktgtjxy",
+        "is_mutable": false
+      }
     },
     {
       "pubkey": "Hv1i8WrxEhL8djBuxhFGJxXTt4qEupywWKFSgGB5A7w6",
@@ -493,7 +1288,43 @@
       "space": 429,
       "lamports": 3876720,
       "executable": false,
-      "context_slot": 480360719
+      "context_slot": 480360719,
+      "decoded": {
+        "type": "PoolState",
+        "epoch": 993,
+        "auth_bump": 250,
+        "status": 2,
+        "base_decimals": 6,
+        "quote_decimals": 9,
+        "migrate_type": 1,
+        "supply": 1000000000000000,
+        "total_base_sell": 793100000000000,
+        "virtual_base": 1073025605596382,
+        "virtual_quote": 30000852951,
+        "real_base": 793100000000000,
+        "real_quote": 85000000076,
+        "total_quote_fund_raising": 85000000000,
+        "quote_protocol_fee": 437600523,
+        "platform_fee": 0,
+        "migrate_fee": 0,
+        "vesting_schedule": {
+          "total_locked_amount": 0,
+          "cliff_period": 0,
+          "unlock_period": 0,
+          "start_time": 0,
+          "allocated_share_amount": 0
+        },
+        "global_config": "6s1xP3hpbAfFoNtUNF8mfHsjr2Bd97JxFJRWLbL6aHuX",
+        "platform_config": "BuM6KDpWiTcxvrpXywWFiw45R2RNH8WURdvqoTDV1BW4",
+        "base_mint": "61qNX1UoKDMypgDJzNGFra3Mb6DQPyUmf6zDayZ7bonk",
+        "quote_mint": "So11111111111111111111111111111111111111112",
+        "base_vault": "6wXPAJ9aWZ9tnUcVHhthRuLKN8HPsy5y1u6RbMrtQDP7",
+        "quote_vault": "CfpGvL4sBbTiQYiLEnzKgVadBwdLU2vzx3bQohmPtM2W",
+        "creator": "FzaKKXhhU7ba76NJ9fffoa5Gt4LhSnME1rcMxrrwT4Dw",
+        "token_program_flag": 0,
+        "amm_creator_fee_on": "QuoteToken",
+        "platform_vesting_share": 0
+      }
     },
     {
       "pubkey": "61qNX1UoKDMypgDJzNGFra3Mb6DQPyUmf6zDayZ7bonk",
@@ -503,7 +1334,13 @@
       "space": 82,
       "lamports": 1461600,
       "executable": false,
-      "context_slot": 480360719
+      "context_slot": 480360719,
+      "decoded": {
+        "mint_authority": null,
+        "supply_raw": 990700783289635,
+        "decimals": 6,
+        "freeze_authority": null
+      }
     },
     {
       "pubkey": "AEVVTfJPSnyR5tqeovAcLYXYY5huwb4ECfhjhoqZD2Dr",
@@ -513,7 +1350,15 @@
       "space": 607,
       "lamports": 1892625,
       "executable": false,
-      "context_slot": 480360719
+      "context_slot": 480360719,
+      "decoded": {
+        "update_authority": "WLHv2UAZm6z4KyaaELi5pjdbJh6RESMva1Rnn8pJVVh",
+        "mint": "61qNX1UoKDMypgDJzNGFra3Mb6DQPyUmf6zDayZ7bonk",
+        "name": "BEPE",
+        "symbol": "Bepe",
+        "uri": "https://ipfs.io/ipfs/bafkreig3fagzwdtulvvo2jtbdi5ksxdmz77omm2eu75gec3hky6g5xflma",
+        "is_mutable": false
+      }
     },
     {
       "pubkey": "81RM4fW51f9YeSBiyq99r8E6qZfKYFShRzX8LRaJfPi8",
@@ -523,7 +1368,36 @@
       "space": 637,
       "lamports": 5324400,
       "executable": false,
-      "context_slot": 480360719
+      "context_slot": 480360719,
+      "decoded": {
+        "type": "PoolState",
+        "amm_config": "GtdipqAcw8eAYxGcANs3vpN7UaN7UH7u89Kd8wPqLThd",
+        "pool_creator": "5jFLVBsJ6uVdFd89pqfG9eytCLjtqjwcGwTuwYu5ZKQu",
+        "token_0_vault": "FAQTTfsuEnJHXqSXYDLMjx84rUH3NV5U4VhywhgUcpeS",
+        "token_1_vault": "DLTVgo1NdX53bd1MJeFMLKzPsZ5Wb9YzqePhr3ZjdiqC",
+        "lp_mint": "9HQMk2Y7vnrxBnsAhbU5JzR7F6ckBr5Pgd2Phaq2ZoNA",
+        "token_0_mint": "So11111111111111111111111111111111111111112",
+        "token_1_mint": "61qNX1UoKDMypgDJzNGFra3Mb6DQPyUmf6zDayZ7bonk",
+        "token_0_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "token_1_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "observation_key": "DZVviuUqoME6ErTkd55KMLJuX77sLMQTPkqVxZCTETao",
+        "auth_bump": 253,
+        "status": 0,
+        "lp_mint_decimals": 9,
+        "mint_0_decimals": 9,
+        "mint_1_decimals": 6,
+        "lp_supply": 4193626117779,
+        "protocol_fees_token_0": 30928088,
+        "protocol_fees_token_1": 45139950384,
+        "fund_fees_token_0": 81797146,
+        "fund_fees_token_1": 202653100456,
+        "open_time": 1782491428,
+        "recent_epoch": 1111,
+        "creator_fee_on": 1,
+        "enable_creator_fee": true,
+        "creator_fees_token_0": 90779,
+        "creator_fees_token_1": 0
+      }
     },
     {
       "pubkey": "Ap98dMvLSCcLdUP1D8DWzByLZ7sAJXrfdeiCkACaZx1B",
@@ -533,7 +1407,20 @@
       "space": 266,
       "lamports": 2742240,
       "executable": false,
-      "context_slot": 480360719
+      "context_slot": 480360719,
+      "decoded": {
+        "address": "Ap98dMvLSCcLdUP1D8DWzByLZ7sAJXrfdeiCkACaZx1B",
+        "platform": "BuM6KDpWiTcxvrpXywWFiw45R2RNH8WURdvqoTDV1BW4",
+        "cp_pool": "81RM4fW51f9YeSBiyq99r8E6qZfKYFShRzX8LRaJfPi8",
+        "mint_a": "So11111111111111111111111111111111111111112",
+        "mint_b": "61qNX1UoKDMypgDJzNGFra3Mb6DQPyUmf6zDayZ7bonk",
+        "delegate": "FzaKKXhhU7ba76NJ9fffoa5Gt4LhSnME1rcMxrrwT4Dw",
+        "created": 1782493297,
+        "updated": 1797022853,
+        "claimed_a": 315776455343,
+        "claimed_b": 0,
+        "total_sol_claimed_raw": 315776455343
+      }
     },
     {
       "pubkey": "6TDzEjqupvMXyQvkGmQreZ7rVVvcb11JtcMZ1XvRpZS8",
@@ -543,7 +1430,43 @@
       "space": 429,
       "lamports": 3876720,
       "executable": false,
-      "context_slot": 480360719
+      "context_slot": 480360719,
+      "decoded": {
+        "type": "PoolState",
+        "epoch": 814,
+        "auth_bump": 250,
+        "status": 2,
+        "base_decimals": 6,
+        "quote_decimals": 9,
+        "migrate_type": 1,
+        "supply": 1000000000000000,
+        "total_base_sell": 793100000000000,
+        "virtual_base": 1073025605596382,
+        "virtual_quote": 30000852951,
+        "real_base": 793100000000000,
+        "real_quote": 85000000022,
+        "total_quote_fund_raising": 85000000000,
+        "quote_protocol_fee": 0,
+        "platform_fee": 0,
+        "migrate_fee": 0,
+        "vesting_schedule": {
+          "total_locked_amount": 0,
+          "cliff_period": 0,
+          "unlock_period": 0,
+          "start_time": 0,
+          "allocated_share_amount": 0
+        },
+        "global_config": "6s1xP3hpbAfFoNtUNF8mfHsjr2Bd97JxFJRWLbL6aHuX",
+        "platform_config": "BuM6KDpWiTcxvrpXywWFiw45R2RNH8WURdvqoTDV1BW4",
+        "base_mint": "Hv69wUkD225TYq111eAar9CtjhNpzBTRFpHkpY3pbonk",
+        "quote_mint": "So11111111111111111111111111111111111111112",
+        "base_vault": "BdjhvzuPBgmcZXSJ2hwJ2jEkQvY1mN5rapZ9NFLKX8p",
+        "quote_vault": "7CBMxzRysacHcbri6XJwnPvHs8Wbr3oqoYkV7zTvegUv",
+        "creator": "DVuSekWTCbxS9GfoeQiHf18RuH9bHLT6WoSi6uSifE4G",
+        "token_program_flag": 0,
+        "amm_creator_fee_on": "QuoteToken",
+        "platform_vesting_share": 0
+      }
     },
     {
       "pubkey": "Hv69wUkD225TYq111eAar9CtjhNpzBTRFpHkpY3pbonk",
@@ -553,7 +1476,13 @@
       "space": 82,
       "lamports": 11874361272,
       "executable": false,
-      "context_slot": 480360719
+      "context_slot": 480360719,
+      "decoded": {
+        "mint_authority": null,
+        "supply_raw": 999228051701538,
+        "decimals": 6,
+        "freeze_authority": null
+      }
     },
     {
       "pubkey": "6HxKnoqofdeuYS2aE8EazWL8ABZGqu7NKK6cqKR9dmmX",
@@ -563,7 +1492,15 @@
       "space": 607,
       "lamports": 1892625,
       "executable": false,
-      "context_slot": 480360719
+      "context_slot": 480360719,
+      "decoded": {
+        "update_authority": "WLHv2UAZm6z4KyaaELi5pjdbJh6RESMva1Rnn8pJVVh",
+        "mint": "Hv69wUkD225TYq111eAar9CtjhNpzBTRFpHkpY3pbonk",
+        "name": "Company",
+        "symbol": "Company",
+        "uri": "https://ipfs.io/ipfs/bafkreihdsgrdw2n7iiudhwmyqgscqvytnd3x6y2ithh7rhcwsclfnhjsdy",
+        "is_mutable": false
+      }
     },
     {
       "pubkey": "EdnK98rDXiRVW5Lr5Ru75xD4jgCviDHfeRbTzbmbbDvU",
@@ -573,7 +1510,36 @@
       "space": 637,
       "lamports": 5324400,
       "executable": false,
-      "context_slot": 480360719
+      "context_slot": 480360719,
+      "decoded": {
+        "type": "PoolState",
+        "amm_config": "B5u5x9S5pyaJdonf7bXUiEnBfEXsJWhNxXfLGAbRFtg2",
+        "pool_creator": "WLHv2UAZm6z4KyaaELi5pjdbJh6RESMva1Rnn8pJVVh",
+        "token_0_vault": "8kwstip44BkWsJVZzqpWR2fo5oHEeF2E5ZPDvNv6o1kQ",
+        "token_1_vault": "JBwMhdvTTm5XtxRvHDXok516dQp2jLnqAXmVurEizfvS",
+        "lp_mint": "F9zwa3AQaqk44w11UfAu1PRunqPbVEDHdqB2DxHhxRUG",
+        "token_0_mint": "So11111111111111111111111111111111111111112",
+        "token_1_mint": "Hv69wUkD225TYq111eAar9CtjhNpzBTRFpHkpY3pbonk",
+        "token_0_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "token_1_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "observation_key": "FNWinujooxvP9vHmSVvWEZHVsyqEKDvkx2juVxwswMDN",
+        "auth_bump": 253,
+        "status": 0,
+        "lp_mint_decimals": 9,
+        "mint_0_decimals": 9,
+        "mint_1_decimals": 6,
+        "lp_supply": 146160424737,
+        "protocol_fees_token_0": 24898398,
+        "protocol_fees_token_1": 779543506049,
+        "fund_fees_token_0": 21743609,
+        "fund_fees_token_1": 338207726492,
+        "open_time": 1751492376,
+        "recent_epoch": 1111,
+        "creator_fee_on": 0,
+        "enable_creator_fee": false,
+        "creator_fees_token_0": 0,
+        "creator_fees_token_1": 0
+      }
     },
     {
       "pubkey": "648sv4YeHaFpDS6XxtMTPBbHjjJv25dThwoCp4QYBga2",
@@ -583,7 +1549,20 @@
       "space": 266,
       "lamports": 2742240,
       "executable": false,
-      "context_slot": 480360719
+      "context_slot": 480360719,
+      "decoded": {
+        "address": "648sv4YeHaFpDS6XxtMTPBbHjjJv25dThwoCp4QYBga2",
+        "platform": "BuM6KDpWiTcxvrpXywWFiw45R2RNH8WURdvqoTDV1BW4",
+        "cp_pool": "EdnK98rDXiRVW5Lr5Ru75xD4jgCviDHfeRbTzbmbbDvU",
+        "mint_a": "So11111111111111111111111111111111111111112",
+        "mint_b": "Hv69wUkD225TYq111eAar9CtjhNpzBTRFpHkpY3pbonk",
+        "delegate": "FxnyFij3vscKjvFrKg24FqhFWvnjg2tFj22tHbtT3QKW",
+        "created": 1751493623,
+        "updated": 1790811157,
+        "claimed_a": 846306668863,
+        "claimed_b": 153121004202059,
+        "total_sol_claimed_raw": 1664094205696
+      }
     },
     {
       "pubkey": "AyHssbuWaBV6rvNjabXq8HmzoorkBApZFwrhZeQHeNjx",
@@ -593,7 +1572,43 @@
       "space": 429,
       "lamports": 1434275,
       "executable": false,
-      "context_slot": 480360719
+      "context_slot": 480360719,
+      "decoded": {
+        "type": "PoolState",
+        "epoch": 1111,
+        "auth_bump": 250,
+        "status": 0,
+        "base_decimals": 6,
+        "quote_decimals": 8,
+        "migrate_type": 1,
+        "supply": 100000000000000,
+        "total_base_sell": 79310000000000,
+        "virtual_base": 107302562193907,
+        "virtual_quote": 3980684,
+        "real_base": 308947224540,
+        "real_quote": 11570,
+        "total_quote_fund_raising": 11278284,
+        "quote_protocol_fee": 93367,
+        "platform_fee": 0,
+        "migrate_fee": 0,
+        "vesting_schedule": {
+          "total_locked_amount": 0,
+          "cliff_period": 0,
+          "unlock_period": 0,
+          "start_time": 0,
+          "allocated_share_amount": 0
+        },
+        "global_config": "8csjxupsXZT6mg1nHSRTfypa8oHLmxGSqz6Vk3oC4wDu",
+        "platform_config": "FfYek5vEz23cMkWsdJwG2oa6EphsvXSHrGpdALN4g6W1",
+        "base_mint": "6yNCaz4u338nUJe1zZX7MKyJiJjHxJtSV41Yf2yXSbjc",
+        "quote_mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+        "base_vault": "41Rq3RMRr2cFtVdy26S4jxQTravH9vMWNGBB9L3MfQA2",
+        "quote_vault": "A2acQg1rtxN1PgZmJGCwZcVuud3FYbq6RvJrwzWvCjxx",
+        "creator": "7797LWoeEmHnhK31kNtTpxRVamxjVGhQFE2VUMftCejx",
+        "token_program_flag": 0,
+        "amm_creator_fee_on": "QuoteToken",
+        "platform_vesting_share": 0
+      }
     },
     {
       "pubkey": "6yNCaz4u338nUJe1zZX7MKyJiJjHxJtSV41Yf2yXSbjc",
@@ -603,7 +1618,13 @@
       "space": 82,
       "lamports": 540750,
       "executable": false,
-      "context_slot": 480360719
+      "context_slot": 480360719,
+      "decoded": {
+        "mint_authority": null,
+        "supply_raw": 100000000000000,
+        "decimals": 6,
+        "freeze_authority": null
+      }
     },
     {
       "pubkey": "sJvPbDLzLTZMCyYzWHLW722E7PetmqzKtiXgjZp3ssx",
@@ -613,7 +1634,15 @@
       "space": 607,
       "lamports": 11892625,
       "executable": false,
-      "context_slot": 480360719
+      "context_slot": 480360719,
+      "decoded": {
+        "update_authority": "WLHv2UAZm6z4KyaaELi5pjdbJh6RESMva1Rnn8pJVVh",
+        "mint": "6yNCaz4u338nUJe1zZX7MKyJiJjHxJtSV41Yf2yXSbjc",
+        "name": "FoolCoin",
+        "symbol": "FOOLCOIN",
+        "uri": "http://qpqpqpqpqp.com/metadata/f35362c32ced714.json",
+        "is_mutable": false
+      }
     },
     {
       "pubkey": "HnDZkH6U77du5WUsegREMYHg3Wh44XuNazoBjfbUet81",
@@ -623,7 +1652,43 @@
       "space": 429,
       "lamports": 1434275,
       "executable": false,
-      "context_slot": 480360719
+      "context_slot": 480360719,
+      "decoded": {
+        "type": "PoolState",
+        "epoch": 1111,
+        "auth_bump": 250,
+        "status": 0,
+        "base_decimals": 6,
+        "quote_decimals": 9,
+        "migrate_type": 1,
+        "supply": 1000000000000000,
+        "total_base_sell": 793100000000000,
+        "virtual_base": 1073025605596382,
+        "virtual_quote": 30000852951,
+        "real_base": 0,
+        "real_quote": 1,
+        "total_quote_fund_raising": 85000000000,
+        "quote_protocol_fee": 4751830,
+        "platform_fee": 0,
+        "migrate_fee": 0,
+        "vesting_schedule": {
+          "total_locked_amount": 0,
+          "cliff_period": 0,
+          "unlock_period": 0,
+          "start_time": 0,
+          "allocated_share_amount": 0
+        },
+        "global_config": "6s1xP3hpbAfFoNtUNF8mfHsjr2Bd97JxFJRWLbL6aHuX",
+        "platform_config": "FfYek5vEz23cMkWsdJwG2oa6EphsvXSHrGpdALN4g6W1",
+        "base_mint": "CrkGQekDiNzjfhfr6n8di8yTfFgKeEKKz26r6b6L4EvG",
+        "quote_mint": "So11111111111111111111111111111111111111112",
+        "base_vault": "E237LnLehRnsivRgn6QafJVMJcNinWv4hWjEvWGLisxF",
+        "quote_vault": "FMim8JWxLWjZxp84ey9eRe6p7RBYs5XaQmU9qdUuYma2",
+        "creator": "37mDWo8aE8ouYckoHapkfkdApzLbktygW1sqgVyZQZ6R",
+        "token_program_flag": 0,
+        "amm_creator_fee_on": "QuoteToken",
+        "platform_vesting_share": 0
+      }
     },
     {
       "pubkey": "CrkGQekDiNzjfhfr6n8di8yTfFgKeEKKz26r6b6L4EvG",
@@ -633,7 +1698,13 @@
       "space": 82,
       "lamports": 540750,
       "executable": false,
-      "context_slot": 480360719
+      "context_slot": 480360719,
+      "decoded": {
+        "mint_authority": null,
+        "supply_raw": 1000000000000000,
+        "decimals": 6,
+        "freeze_authority": null
+      }
     },
     {
       "pubkey": "7hnpaqJGDWqTRxo2hhK5x4EW168oPECFFCUMBhYKvpMj",
@@ -643,7 +1714,15 @@
       "space": 607,
       "lamports": 11892625,
       "executable": false,
-      "context_slot": 480360719
+      "context_slot": 480360719,
+      "decoded": {
+        "update_authority": "WLHv2UAZm6z4KyaaELi5pjdbJh6RESMva1Rnn8pJVVh",
+        "mint": "CrkGQekDiNzjfhfr6n8di8yTfFgKeEKKz26r6b6L4EvG",
+        "name": "FOREVERPUNCH",
+        "symbol": "PUNCHFOREV",
+        "uri": "https://gateway.irys.xyz/8DBR1PTQARVx7fEkTrbHnSELM1LK67c3Fne6RwnjcxeV",
+        "is_mutable": false
+      }
     },
     {
       "pubkey": "5XZBbACeyyhTH2NdkwbARQJiKRCT97LCmQGGmFx9bonk",
@@ -653,7 +1732,13 @@
       "space": 82,
       "lamports": 1461600,
       "executable": false,
-      "context_slot": 480361217
+      "context_slot": 480361217,
+      "decoded": {
+        "mint_authority": null,
+        "supply_raw": 999616968838260,
+        "decimals": 6,
+        "freeze_authority": null
+      }
     },
     {
       "pubkey": "Cfm5NhVNtGniNcduEXr78tE73TP6jfyxZutV9G7A9D2u",
@@ -663,7 +1748,43 @@
       "space": 429,
       "lamports": 3876720,
       "executable": false,
-      "context_slot": 480361217
+      "context_slot": 480361217,
+      "decoded": {
+        "type": "PoolState",
+        "epoch": 920,
+        "auth_bump": 250,
+        "status": 2,
+        "base_decimals": 6,
+        "quote_decimals": 9,
+        "migrate_type": 1,
+        "supply": 1000000000000000,
+        "total_base_sell": 793100000000000,
+        "virtual_base": 1073025605596382,
+        "virtual_quote": 30000852951,
+        "real_base": 793100000000000,
+        "real_quote": 85000001455,
+        "total_quote_fund_raising": 85000000000,
+        "quote_protocol_fee": 0,
+        "platform_fee": 177169370,
+        "migrate_fee": 0,
+        "vesting_schedule": {
+          "total_locked_amount": 0,
+          "cliff_period": 0,
+          "unlock_period": 0,
+          "start_time": 0,
+          "allocated_share_amount": 0
+        },
+        "global_config": "6s1xP3hpbAfFoNtUNF8mfHsjr2Bd97JxFJRWLbL6aHuX",
+        "platform_config": "FfYek5vEz23cMkWsdJwG2oa6EphsvXSHrGpdALN4g6W1",
+        "base_mint": "5XZBbACeyyhTH2NdkwbARQJiKRCT97LCmQGGmFx9bonk",
+        "quote_mint": "So11111111111111111111111111111111111111112",
+        "base_vault": "do7K37sJjwHLjjLc1Schgf77m2LgvBUyn5J64KkAoFj",
+        "quote_vault": "Av4zqNd6Db9zPYnrnPjw6rqVHPnnk85qPxt91H2zFJ7G",
+        "creator": "ArfVe1K5gt5zsxzRCWSQeWc1rJSJjZzuuYxmvRh71mMQ",
+        "token_program_flag": 0,
+        "amm_creator_fee_on": "QuoteToken",
+        "platform_vesting_share": 0
+      }
     },
     {
       "pubkey": "8ofQDsD9t9mSog7JX8YRw9NhPbqeWGXdUDRjcsMRB47Q",
@@ -673,7 +1794,15 @@
       "space": 607,
       "lamports": 1892625,
       "executable": false,
-      "context_slot": 480361217
+      "context_slot": 480361217,
+      "decoded": {
+        "update_authority": "WLHv2UAZm6z4KyaaELi5pjdbJh6RESMva1Rnn8pJVVh",
+        "mint": "5XZBbACeyyhTH2NdkwbARQJiKRCT97LCmQGGmFx9bonk",
+        "name": "Beliefless Coin",
+        "symbol": "BELIEFLESS",
+        "uri": "https://ipfs.io/ipfs/bafkreihgl3wcbkdbel7jzwfxprdf45ffck4wnpmyy6osbnskdd4larutfe",
+        "is_mutable": false
+      }
     },
     {
       "pubkey": "BEig3L2BMKd6bBCQ4b9Nbw3A2YGRfGw895Ve3z5nVttY",
@@ -683,7 +1812,36 @@
       "space": 637,
       "lamports": 5324400,
       "executable": false,
-      "context_slot": 480361217
+      "context_slot": 480361217,
+      "decoded": {
+        "type": "PoolState",
+        "amm_config": "D4FPEruKEHrG5TenZ2mpDGEfu1iUvTiqBxvpU8HLBvC2",
+        "pool_creator": "ArfVe1K5gt5zsxzRCWSQeWc1rJSJjZzuuYxmvRh71mMQ",
+        "token_0_vault": "4z5zxAs5vQYz514yvM7t1CGGjryLQHSQTWCiMSTvF6L2",
+        "token_1_vault": "G5ntjHLUuQPC53f4EbK7R991AfkYbQCg7Uon1ZdcWzEK",
+        "lp_mint": "N8qAGo8vxKEapvPJEWH1tv1ghz6q6sjhT1bTatcEkj9",
+        "token_0_mint": "So11111111111111111111111111111111111111112",
+        "token_1_mint": "5XZBbACeyyhTH2NdkwbARQJiKRCT97LCmQGGmFx9bonk",
+        "token_0_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "token_1_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "observation_key": "2K2aG7hhUU7wxmq5FYdjYHo5wV3KJchFppeo5qv1rzdM",
+        "auth_bump": 253,
+        "status": 0,
+        "lp_mint_decimals": 9,
+        "mint_0_decimals": 9,
+        "mint_1_decimals": 6,
+        "lp_supply": 4135829022961,
+        "protocol_fees_token_0": 0,
+        "protocol_fees_token_1": 902377,
+        "fund_fees_token_0": 19452083,
+        "fund_fees_token_1": 151014257907,
+        "open_time": 1764105212,
+        "recent_epoch": 955,
+        "creator_fee_on": 1,
+        "enable_creator_fee": true,
+        "creator_fees_token_0": 1782011080,
+        "creator_fees_token_1": 0
+      }
     },
     {
       "pubkey": "4LdXbWxrAmG3rAiWY6V3SkT4wgsB9ViSc3QN2Rq5EM73",
@@ -693,7 +1851,20 @@
       "space": 266,
       "lamports": 2742240,
       "executable": false,
-      "context_slot": 480361217
+      "context_slot": 480361217,
+      "decoded": {
+        "address": "4LdXbWxrAmG3rAiWY6V3SkT4wgsB9ViSc3QN2Rq5EM73",
+        "platform": "FfYek5vEz23cMkWsdJwG2oa6EphsvXSHrGpdALN4g6W1",
+        "cp_pool": "BEig3L2BMKd6bBCQ4b9Nbw3A2YGRfGw895Ve3z5nVttY",
+        "mint_a": "So11111111111111111111111111111111111111112",
+        "mint_b": "5XZBbACeyyhTH2NdkwbARQJiKRCT97LCmQGGmFx9bonk",
+        "delegate": "D4ABi8msCabnJzjm5PX22kcB3xk5TFMbYik8D7PyHBsR",
+        "created": 1764108229,
+        "updated": 1768428265,
+        "claimed_a": 863408790,
+        "claimed_b": 0,
+        "total_sol_claimed_raw": 863408790
+      }
     },
     {
       "pubkey": "G4zwEA9NSd3nMBbEj31MMPq2853Brx2oGsKzex3ebonk",
@@ -703,7 +1874,13 @@
       "space": 82,
       "lamports": 11293825185,
       "executable": false,
-      "context_slot": 480361217
+      "context_slot": 480361217,
+      "decoded": {
+        "mint_authority": null,
+        "supply_raw": 994586855569286,
+        "decimals": 6,
+        "freeze_authority": null
+      }
     },
     {
       "pubkey": "3Chm2xwsFzn8hQW628636DNKUkVVhDMwHmibv8qVKVEb",
@@ -713,7 +1890,43 @@
       "space": 429,
       "lamports": 3876720,
       "executable": false,
-      "context_slot": 480361217
+      "context_slot": 480361217,
+      "decoded": {
+        "type": "PoolState",
+        "epoch": 817,
+        "auth_bump": 250,
+        "status": 2,
+        "base_decimals": 6,
+        "quote_decimals": 9,
+        "migrate_type": 1,
+        "supply": 1000000000000000,
+        "total_base_sell": 793100000000000,
+        "virtual_base": 1073025605596382,
+        "virtual_quote": 30000852951,
+        "real_base": 793100000000000,
+        "real_quote": 85000000427,
+        "total_quote_fund_raising": 85000000000,
+        "quote_protocol_fee": 0,
+        "platform_fee": 0,
+        "migrate_fee": 0,
+        "vesting_schedule": {
+          "total_locked_amount": 0,
+          "cliff_period": 0,
+          "unlock_period": 0,
+          "start_time": 0,
+          "allocated_share_amount": 0
+        },
+        "global_config": "6s1xP3hpbAfFoNtUNF8mfHsjr2Bd97JxFJRWLbL6aHuX",
+        "platform_config": "FfYek5vEz23cMkWsdJwG2oa6EphsvXSHrGpdALN4g6W1",
+        "base_mint": "G4zwEA9NSd3nMBbEj31MMPq2853Brx2oGsKzex3ebonk",
+        "quote_mint": "So11111111111111111111111111111111111111112",
+        "base_vault": "AatiaYDM21xtEG7qdEhwiPq5Kf6rJLNdgazm7n1rpD8S",
+        "quote_vault": "FwZLDgCkQk8ABv21N5nYadYXhN5ddq2stYCLuBd5h4sA",
+        "creator": "h28VBbXEVKWk1MvTJiNQNhfwjBZRoW3SLx3WnAxNJnD",
+        "token_program_flag": 0,
+        "amm_creator_fee_on": "QuoteToken",
+        "platform_vesting_share": 0
+      }
     },
     {
       "pubkey": "mVGfNkvB1gZy1Lmy24dHAnGshGvsLeMXYVpLuwCmj9R",
@@ -723,7 +1936,15 @@
       "space": 607,
       "lamports": 1892625,
       "executable": false,
-      "context_slot": 480361217
+      "context_slot": 480361217,
+      "decoded": {
+        "update_authority": "WLHv2UAZm6z4KyaaELi5pjdbJh6RESMva1Rnn8pJVVh",
+        "mint": "G4zwEA9NSd3nMBbEj31MMPq2853Brx2oGsKzex3ebonk",
+        "name": "Momo",
+        "symbol": "MOMO",
+        "uri": "https://ipfs.io/ipfs/bafkreidkkf4wyyp6fqkh5ugjob6zm75yqylhus4aenbhm4zowth6g42rma",
+        "is_mutable": false
+      }
     },
     {
       "pubkey": "EPVwQEJCnenVSNYECMA2955BGTqJk2ptXuggrvtiFFG2",
@@ -733,7 +1954,36 @@
       "space": 637,
       "lamports": 6358401,
       "executable": false,
-      "context_slot": 480361217
+      "context_slot": 480361217,
+      "decoded": {
+        "type": "PoolState",
+        "amm_config": "D4FPEruKEHrG5TenZ2mpDGEfu1iUvTiqBxvpU8HLBvC2",
+        "pool_creator": "WLHv2UAZm6z4KyaaELi5pjdbJh6RESMva1Rnn8pJVVh",
+        "token_0_vault": "6LDUBNB37fkXS4XU1wwWvPBTGKH6gAzu7qDv1z2zTwAy",
+        "token_1_vault": "5D7jWJ9tCEc27Zv9kau3vFJmJDUcgDFf1ZhL4erh7xtg",
+        "lp_mint": "5zssBGBoFgtwRV5ApacJMCWkUX4bjGyFvVUBUzbrSfBo",
+        "token_0_mint": "So11111111111111111111111111111111111111112",
+        "token_1_mint": "G4zwEA9NSd3nMBbEj31MMPq2853Brx2oGsKzex3ebonk",
+        "token_0_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "token_1_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "observation_key": "8f2wMp3XactVM7kjzmwMDe6SA8agcbVH7pnKsK3HKqGx",
+        "auth_bump": 253,
+        "status": 0,
+        "lp_mint_decimals": 9,
+        "mint_0_decimals": 9,
+        "mint_1_decimals": 6,
+        "lp_supply": 3375706944742,
+        "protocol_fees_token_0": 41029315,
+        "protocol_fees_token_1": 26599520255,
+        "fund_fees_token_0": 61079990,
+        "fund_fees_token_1": 44623367324,
+        "open_time": 1751924632,
+        "recent_epoch": 1111,
+        "creator_fee_on": 0,
+        "enable_creator_fee": false,
+        "creator_fees_token_0": 0,
+        "creator_fees_token_1": 0
+      }
     },
     {
       "pubkey": "4mezWTd8CGyBjmP2qP6V1xV3KZ1V7wcTBxzTeDfdLAEQ",
@@ -743,7 +1993,73 @@
       "space": 266,
       "lamports": 2742240,
       "executable": false,
-      "context_slot": 480361217
+      "context_slot": 480361217,
+      "decoded": {
+        "address": "4mezWTd8CGyBjmP2qP6V1xV3KZ1V7wcTBxzTeDfdLAEQ",
+        "platform": "FfYek5vEz23cMkWsdJwG2oa6EphsvXSHrGpdALN4g6W1",
+        "cp_pool": "EPVwQEJCnenVSNYECMA2955BGTqJk2ptXuggrvtiFFG2",
+        "mint_a": "So11111111111111111111111111111111111111112",
+        "mint_b": "G4zwEA9NSd3nMBbEj31MMPq2853Brx2oGsKzex3ebonk",
+        "delegate": "63P1LP58N8fZkEvBfMwfvtvMzrqT3hgq5ZSrAzUUQrvw",
+        "created": 1751925632,
+        "updated": 1796977902,
+        "claimed_a": 168496246405,
+        "claimed_b": 4746541543085,
+        "total_sol_claimed_raw": 289823869029
+      }
+    },
+    {
+      "pubkey": "8csjxupsXZT6mg1nHSRTfypa8oHLmxGSqz6Vk3oC4wDu",
+      "owner": "LanMV9sAd7wArD4vJFi2qDdfnVhFxYSUg6eADduJ3uj",
+      "space": 371,
+      "lamports": 3473040,
+      "executable": false,
+      "context_slot": 480362631,
+      "data_base64": "lQicyqD8sNkABAAAAAAAAAAAAAAAAAAAAAAAxAkAAAAAAAAAAAAAAAAAAICWmAAAAAAAP0IPAAAAAAABAAAAAAAAAPBJAgAAAAAAAQAAAAAAAAAjPOpHTWy1E9rUIcguaB+A7XUSRV37kfxoNjuZ2RVlggyz4e5t0cIQzcDSX4MHTIDK0v9FiO4+tNA3FD3gRgUiDLPevnctauoG6DOOMPSKGFjctO/P9tXw/LdYKgFdwIUGML1SYnBjHI8sW0M/s3jLoiH369IfbHsD8odEFvzLFAYwvGw1LgPHgfQBOLmbBdQ7GAZ6dG85H/e4gZH21Q8QAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+      "data_sha256": "9fed3a4f40d60adb138d5e3d6d2c800bea0111bb0505d9afa131babe478b52c1",
+      "decoded": {
+        "type": "GlobalConfig",
+        "epoch": 1024,
+        "curve_type": 0,
+        "index": 0,
+        "migrate_fee": 0,
+        "trade_fee_rate": 2500,
+        "max_share_fee_rate": 0,
+        "min_base_supply": 10000000,
+        "max_lock_rate": 999999,
+        "min_base_sell_rate": 1,
+        "min_base_migrate_rate": 150000,
+        "min_quote_fund_raising": 1,
+        "quote_mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+        "protocol_fee_owner": "rayvTLcCMDs7P5tgpuoNA6ZYeLERegeCphdqLSgdKms",
+        "migrate_fee_owner": "rayHQtJKrtvqUs3HnhDW9RKubHRbu87eESKEYD5xosa",
+        "migrate_to_amm_wallet": "RAYzrepoBdjSFg7MZj2vy4XBSv2azKRXC72ztUMZMJB",
+        "migrate_to_cpswap_wallet": "RAYpQbFNq9i3mu6cKpTKKRwwHFDeK5AuZz8xvxUrCgw"
+      }
+    },
+    {
+      "pubkey": "CRRS5ieQmBrZjWhcj99JuGrT5tyuWDaGAXLXLFjbAtjQ",
+      "owner": "CPMMoo8L3F4NbTegBCKVNunggL7H1ZpdTHKxQB5qKP1C",
+      "space": 236,
+      "lamports": 2533440,
+      "executable": false,
+      "context_slot": 480362631,
+      "data_base64": "2vQhaMvLK2/+AAsAxAkAAAAAAADA1AEAAAAAAECcAAAAAAAAgNHwCAAAAAAF2xU6D/SH9pzeiQAf7ExGlbbUIV6iRLh71Otyh/hXqNcGSjj20XsRPl9m3PtjuHN//OJkSr8KALmLNDVtY4WDECcAAAAAAABQwwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+      "data_sha256": "4dd92e898a9bddfce868707efe2a810ba7d31761caf66c6f6b90001005d6ed76",
+      "decoded": {
+        "type": "AmmConfig",
+        "bump": 254,
+        "disable_create_pool": false,
+        "index": 11,
+        "trade_fee_rate": 2500,
+        "protocol_fee_rate": 120000,
+        "fund_fee_rate": 40000,
+        "create_pool_fee": 150000000,
+        "protocol_owner": "ProCXqRcXJjoUd1RNoo28bSizAA6EEqt9wURZYPDc5u",
+        "fund_owner": "FUNDduJTA7XcckKHKfAoEnnhuSud2JUCUZv6opWEjrBU",
+        "creator_fee_rate": 10000,
+        "creator_fee_share_rate": 50000
+      }
     }
   ],
   "rent_exemption_lamports_by_bytes": {
@@ -1149,5 +2465,1033 @@
     ],
     "fee_lamports": 5000
   },
-  "classification": "CONFIRMED ON-CHAIN"
+  "classification": "CONFIRMED ON-CHAIN",
+  "chain_genesis_hash": "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d",
+  "external_platform_comparisons": [
+    {
+      "signature": "2oNSjqyCiod8Bt9kqJVMFqgSZtWoqDXP7ggQWtXobx13SkK2WiWFvAweaD24zv8YCZ2AAXSR2QCtJ19Wf9jf8u5L",
+      "slot": 416025994,
+      "utc": "2026-04-27T15:08:38+00:00",
+      "err": null,
+      "fee_payer": "bwamJzztZsepfkteWRChggmXuiiCQvpLqPietdNfSXa",
+      "signers": [
+        "bwamJzztZsepfkteWRChggmXuiiCQvpLqPietdNfSXa",
+        "3Q2p7K3ZEVZmAHQjGW63uwADB1MuPsMrRUZCs8Z4birb"
+      ],
+      "fee_lamports": 1010000,
+      "explorer": "https://solscan.io/tx/2oNSjqyCiod8Bt9kqJVMFqgSZtWoqDXP7ggQWtXobx13SkK2WiWFvAweaD24zv8YCZ2AAXSR2QCtJ19Wf9jf8u5L",
+      "platform": "kNDdb5HKMBFTH9yqRuHMJdhgFvum3A3C7LW5FgAyrFe",
+      "mint": "3Q2p7K3ZEVZmAHQjGW63uwADB1MuPsMrRUZCs8Z4birb",
+      "payer": "bwamJzztZsepfkteWRChggmXuiiCQvpLqPietdNfSXa",
+      "creator": "bwamJzztZsepfkteWRChggmXuiiCQvpLqPietdNfSXa"
+    },
+    {
+      "signature": "3cXYmLY5YHspDgEp5n7ibqFBDSiahp442eT3Sv1toKihhL5XebkHksaop4N5pdyPx97Hg8w9ysV7TMHP55AoTT95",
+      "slot": 404487403,
+      "utc": "2026-03-06T00:34:13+00:00",
+      "err": null,
+      "fee_payer": "DMdne2B7V4BcYav3rbTd7rC6FNFUiVov2Mtk3xwbGkzH",
+      "signers": [
+        "DMdne2B7V4BcYav3rbTd7rC6FNFUiVov2Mtk3xwbGkzH",
+        "6jyyLBy6ZgH21VognaKv6CX5JL1qCNpDhNA33Z5YuefE"
+      ],
+      "fee_lamports": 10000,
+      "explorer": "https://solscan.io/tx/3cXYmLY5YHspDgEp5n7ibqFBDSiahp442eT3Sv1toKihhL5XebkHksaop4N5pdyPx97Hg8w9ysV7TMHP55AoTT95",
+      "platform": "kNDdb5HKMBFTH9yqRuHMJdhgFvum3A3C7LW5FgAyrFe",
+      "mint": "6jyyLBy6ZgH21VognaKv6CX5JL1qCNpDhNA33Z5YuefE",
+      "payer": "DMdne2B7V4BcYav3rbTd7rC6FNFUiVov2Mtk3xwbGkzH",
+      "creator": "DMdne2B7V4BcYav3rbTd7rC6FNFUiVov2Mtk3xwbGkzH"
+    },
+    {
+      "signature": "2fHaqeM36vnTPFZRBTgdZLfkWeYaZYBMuQnyZz7opjDH32wNXVPJ4UCVn3VEYbdUgBVEuSZiBsYe2bpPHAKJG81j",
+      "slot": 404442676,
+      "utc": "2026-03-05T19:40:47+00:00",
+      "err": null,
+      "fee_payer": "B2Tm7fhJoL5ERG2WzUQ6yagwe61zdTMcr8s3NhzbTTxV",
+      "signers": [
+        "B2Tm7fhJoL5ERG2WzUQ6yagwe61zdTMcr8s3NhzbTTxV",
+        "wxXx4xZKp7LsAP81z7CfoDk7Zypo2LqBShspZmNWKc4"
+      ],
+      "fee_lamports": 10000,
+      "explorer": "https://solscan.io/tx/2fHaqeM36vnTPFZRBTgdZLfkWeYaZYBMuQnyZz7opjDH32wNXVPJ4UCVn3VEYbdUgBVEuSZiBsYe2bpPHAKJG81j",
+      "platform": "kNDdb5HKMBFTH9yqRuHMJdhgFvum3A3C7LW5FgAyrFe",
+      "mint": "wxXx4xZKp7LsAP81z7CfoDk7Zypo2LqBShspZmNWKc4",
+      "payer": "B2Tm7fhJoL5ERG2WzUQ6yagwe61zdTMcr8s3NhzbTTxV",
+      "creator": "B2Tm7fhJoL5ERG2WzUQ6yagwe61zdTMcr8s3NhzbTTxV"
+    }
+  ],
+  "verified_migrations": {
+    "belief": {
+      "signature": "3nSwkpcoeboV3LtZKRCBLoe25p7NYPHpK42uQr7Jm5HWyPhmHMtU6pjBipy2pTFv34pt6Nm19ybFXWt6LheLHqJS",
+      "slot": 382500654,
+      "utc": "2025-11-25T21:13:31+00:00",
+      "err": null,
+      "fee_payer": "RAYpQbFNq9i3mu6cKpTKKRwwHFDeK5AuZz8xvxUrCgw",
+      "signers": [
+        "RAYpQbFNq9i3mu6cKpTKKRwwHFDeK5AuZz8xvxUrCgw",
+        "HZK3hG4fW26zgUm5CECzTVPXrzmAAMucSzbwrzCXXzxs",
+        "3CTUbVNSqfmWJff5MFge2ufzRt2BuiJwdrwUVuK2da9D"
+      ],
+      "fee_lamports": 65001,
+      "explorer": "https://solscan.io/tx/3nSwkpcoeboV3LtZKRCBLoe25p7NYPHpK42uQr7Jm5HWyPhmHMtU6pjBipy2pTFv34pt6Nm19ybFXWt6LheLHqJS",
+      "launch_pool": "Cfm5NhVNtGniNcduEXr78tE73TP6jfyxZutV9G7A9D2u",
+      "cp_pool": "BEig3L2BMKd6bBCQ4b9Nbw3A2YGRfGw895Ve3z5nVttY",
+      "cp_config": "D4FPEruKEHrG5TenZ2mpDGEfu1iUvTiqBxvpU8HLBvC2",
+      "lp_mint": "N8qAGo8vxKEapvPJEWH1tv1ghz6q6sjhT1bTatcEkj9",
+      "lock_program": "LockrWmn6K5twhz3y9w1dQERbmgSaRkfnTeTKbpofwE",
+      "instruction_accounts": [
+        "RAYpQbFNq9i3mu6cKpTKKRwwHFDeK5AuZz8xvxUrCgw",
+        "5XZBbACeyyhTH2NdkwbARQJiKRCT97LCmQGGmFx9bonk",
+        "So11111111111111111111111111111111111111112",
+        "FfYek5vEz23cMkWsdJwG2oa6EphsvXSHrGpdALN4g6W1",
+        "CPMMoo8L3F4NbTegBCKVNunggL7H1ZpdTHKxQB5qKP1C",
+        "BEig3L2BMKd6bBCQ4b9Nbw3A2YGRfGw895Ve3z5nVttY",
+        "GpMZbSM2GgvTKHJirzeGfMFoaZ8UR2X7F4v8vHTvxFbL",
+        "N8qAGo8vxKEapvPJEWH1tv1ghz6q6sjhT1bTatcEkj9",
+        "G5ntjHLUuQPC53f4EbK7R991AfkYbQCg7Uon1ZdcWzEK",
+        "4z5zxAs5vQYz514yvM7t1CGGjryLQHSQTWCiMSTvF6L2",
+        "D4FPEruKEHrG5TenZ2mpDGEfu1iUvTiqBxvpU8HLBvC2",
+        "DNXgeM9EiiaAbaWvwjHj9fQQLAX5ZsfHyvmYUNRAdNC8",
+        "2K2aG7hhUU7wxmq5FYdjYHo5wV3KJchFppeo5qv1rzdM",
+        "LockrWmn6K5twhz3y9w1dQERbmgSaRkfnTeTKbpofwE",
+        "3f7GcQFG397GAaEnv51zR6tsTVihYRydnydDD1cXekxH",
+        "Eg3hCVDEFfLGR2cAzWyQ7en8Hc589t6o7CZyJYHZM9UR",
+        "WLHv2UAZm6z4KyaaELi5pjdbJh6RESMva1Rnn8pJVVh",
+        "Cfm5NhVNtGniNcduEXr78tE73TP6jfyxZutV9G7A9D2u",
+        "6s1xP3hpbAfFoNtUNF8mfHsjr2Bd97JxFJRWLbL6aHuX",
+        "do7K37sJjwHLjjLc1Schgf77m2LgvBUyn5J64KkAoFj",
+        "Av4zqNd6Db9zPYnrnPjw6rqVHPnnk85qPxt91H2zFJ7G",
+        "2dhNETDZEMxpNCNTVUJGMr6S2tKgVbDnPhkMHrfy7RYt",
+        "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+        "11111111111111111111111111111111",
+        "SysvarRent111111111111111111111111111111111",
+        "metaqbxxUerdq28cj1RbAWkYQm3ybzjb6a8bt518x1s",
+        "5jFLVBsJ6uVdFd89pqfG9eytCLjtqjwcGwTuwYu5ZKQu",
+        "HZK3hG4fW26zgUm5CECzTVPXrzmAAMucSzbwrzCXXzxs",
+        "EWYroUHZygDuk1XuJA6m351LM2EK5hoyrfwSBfkUFdms",
+        "3maViPrGxzmrVCGQwrYSt6Dduric7rviPyJostGxEGQg",
+        "25qx2c7o74YPwXW9jDmquZaFwe6YtWRa5CPWNwHLFqyu",
+        "ArfVe1K5gt5zsxzRCWSQeWc1rJSJjZzuuYxmvRh71mMQ",
+        "3CTUbVNSqfmWJff5MFge2ufzRt2BuiJwdrwUVuK2da9D",
+        "Dp877burJQoMFLGuWmK5rdin1hVGoYzzvNzGnqW9EfLa",
+        "2ekTRV7BpKMCKZk3spYMRgZfaHs5anw3qsEsXkQPGqy8",
+        "Bs3sZR5dJ7Mjn9nFXQqRPeewDs4F3RFf2BPh44dZeWvD",
+        "7NrevmQXcRTRGsgruwTCwWkn9qwA29rXcMwfenWunHP"
+      ],
+      "programs": [
+        "11111111111111111111111111111111",
+        "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+        "CPMMoo8L3F4NbTegBCKVNunggL7H1ZpdTHKxQB5qKP1C",
+        "ComputeBudget111111111111111111111111111111",
+        "LanMV9sAd7wArD4vJFi2qDdfnVhFxYSUg6eADduJ3uj",
+        "LockrWmn6K5twhz3y9w1dQERbmgSaRkfnTeTKbpofwE",
+        "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "metaqbxxUerdq28cj1RbAWkYQm3ybzjb6a8bt518x1s"
+      ],
+      "selected_logs": [
+        "Program log: Instruction: MigrateToCpswap",
+        "Program log: lock platform liquidity",
+        "Program log: Instruction: LockCpLiquidity",
+        "Program log: burn liquidity"
+      ]
+    },
+    "bunks": {
+      "signature": "4J5JDDiZ9pyg2HTz7Sfs8oFYcBBJXHEz2xhyi8ncXYMknUc42otdXU1XqWhStVuy23XVPJ3vfbQwbRW6YyWSfHS1",
+      "slot": 355589612,
+      "utc": "2025-07-25T06:23:23+00:00",
+      "err": null,
+      "fee_payer": "RAYpQbFNq9i3mu6cKpTKKRwwHFDeK5AuZz8xvxUrCgw",
+      "signers": [
+        "RAYpQbFNq9i3mu6cKpTKKRwwHFDeK5AuZz8xvxUrCgw",
+        "ESMrskpjNRPivgBHet6YJtC6KgReuFJRKzRBnK21Tjcq",
+        "4AZc1T2Jx2rjsteBhaMnugJHquXoSppJijPBfr72JWrb"
+      ],
+      "fee_lamports": 65001,
+      "explorer": "https://solscan.io/tx/4J5JDDiZ9pyg2HTz7Sfs8oFYcBBJXHEz2xhyi8ncXYMknUc42otdXU1XqWhStVuy23XVPJ3vfbQwbRW6YyWSfHS1",
+      "launch_pool": "vkuVHowYMjoptHXkCBUfWgLXiVUGWwz2X7FRonhQ9Qz",
+      "cp_pool": "JB3LuuMbnV5t3LK8kWaJJEyfiWNhpjyTrHXbzh8hGxCT",
+      "cp_config": "D4FPEruKEHrG5TenZ2mpDGEfu1iUvTiqBxvpU8HLBvC2",
+      "lp_mint": "At9hYgYTXqaaQPRV2nqMUweDSLTRzGwJBvWBvaPNvdGN",
+      "lock_program": "LockrWmn6K5twhz3y9w1dQERbmgSaRkfnTeTKbpofwE",
+      "instruction_accounts": [
+        "RAYpQbFNq9i3mu6cKpTKKRwwHFDeK5AuZz8xvxUrCgw",
+        "67Gcb2zHQZKAv7kLXhNkDQRvP6MYW6MZRAcahKjybonk",
+        "So11111111111111111111111111111111111111112",
+        "FfYek5vEz23cMkWsdJwG2oa6EphsvXSHrGpdALN4g6W1",
+        "CPMMoo8L3F4NbTegBCKVNunggL7H1ZpdTHKxQB5qKP1C",
+        "JB3LuuMbnV5t3LK8kWaJJEyfiWNhpjyTrHXbzh8hGxCT",
+        "GpMZbSM2GgvTKHJirzeGfMFoaZ8UR2X7F4v8vHTvxFbL",
+        "At9hYgYTXqaaQPRV2nqMUweDSLTRzGwJBvWBvaPNvdGN",
+        "Hevq9yTfXmjKGXazYeFLasZjhRvrooe4YLEjtxzu5EHf",
+        "6Fe2QMi1Dz8S7d9KwxF5vCoexniRTXnXTcpj7sbKVx39",
+        "D4FPEruKEHrG5TenZ2mpDGEfu1iUvTiqBxvpU8HLBvC2",
+        "DNXgeM9EiiaAbaWvwjHj9fQQLAX5ZsfHyvmYUNRAdNC8",
+        "eKRxiK3evC3o17BQmA2n2VTVAPkwCcTTFjLBh47g6tD",
+        "LockrWmn6K5twhz3y9w1dQERbmgSaRkfnTeTKbpofwE",
+        "3f7GcQFG397GAaEnv51zR6tsTVihYRydnydDD1cXekxH",
+        "38gBzbKuCAJU5nvKhS3vkb4iqg8Jg3U9hHyWwycJbz85",
+        "WLHv2UAZm6z4KyaaELi5pjdbJh6RESMva1Rnn8pJVVh",
+        "vkuVHowYMjoptHXkCBUfWgLXiVUGWwz2X7FRonhQ9Qz",
+        "6s1xP3hpbAfFoNtUNF8mfHsjr2Bd97JxFJRWLbL6aHuX",
+        "BHKLf8MeDn1VyvictuJN6R6rXJjM8jLZqcnscCu2wHq6",
+        "A25zm9zZpd2d5iJE87mwkXXhBou9PwWT77YSa3sYRLQ7",
+        "4ihti8VHPL5SiMgzPM36mF6m7kcK6rZ4gXyNViFeJnUj",
+        "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+        "11111111111111111111111111111111",
+        "SysvarRent111111111111111111111111111111111",
+        "metaqbxxUerdq28cj1RbAWkYQm3ybzjb6a8bt518x1s",
+        "5jFLVBsJ6uVdFd89pqfG9eytCLjtqjwcGwTuwYu5ZKQu",
+        "ESMrskpjNRPivgBHet6YJtC6KgReuFJRKzRBnK21Tjcq",
+        "3aKxmHBUFFG8sX788kB5AVUbMhLA9vnByxU3RjecBQ9K",
+        "45fb9MxLDH3xaqiVkJfmGkaAZR3aCUeatpGuMK7JncJd",
+        "AiMvrBCet9CBC1KifAr6wLPStJATLRXbNo5B72fWHVws",
+        "9MRo1TPWvYVPKGjPNDgcoKnoHVi1zxo4DLkGTM2fM3we",
+        "4AZc1T2Jx2rjsteBhaMnugJHquXoSppJijPBfr72JWrb",
+        "7pVUHNFdcc4twoEjpFqyjn3jhswCcTbri93kUDBKX8X8",
+        "9JC7RVvUvawtQpHjQfH9ZyAwwEKs4iyA7McHTz5tm6wq",
+        "DvrV765CQfbqFtumMikDuNX4qrgywAodbnbQXRnGbZnA"
+      ],
+      "programs": [
+        "11111111111111111111111111111111",
+        "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+        "CPMMoo8L3F4NbTegBCKVNunggL7H1ZpdTHKxQB5qKP1C",
+        "ComputeBudget111111111111111111111111111111",
+        "LanMV9sAd7wArD4vJFi2qDdfnVhFxYSUg6eADduJ3uj",
+        "LockrWmn6K5twhz3y9w1dQERbmgSaRkfnTeTKbpofwE",
+        "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "metaqbxxUerdq28cj1RbAWkYQm3ybzjb6a8bt518x1s"
+      ],
+      "selected_logs": [
+        "Program log: Instruction: MigrateToCpswap",
+        "Program log: lock platform liquidity",
+        "Program log: Instruction: LockCpLiquidity",
+        "Program log: burn liquidity"
+      ]
+    },
+    "crybb": {
+      "signature": "3o1LCuobBThrC2tYcBrAwJ1yVSFrGSJe7JKE7L2P7BSdK7d8dRAE1AsngRqaWy4mhL4stTp37UReBHcoTjivrfMC",
+      "slot": 345704054,
+      "utc": "2025-06-09T17:41:56+00:00",
+      "err": null,
+      "fee_payer": "RAYpQbFNq9i3mu6cKpTKKRwwHFDeK5AuZz8xvxUrCgw",
+      "signers": [
+        "RAYpQbFNq9i3mu6cKpTKKRwwHFDeK5AuZz8xvxUrCgw",
+        "9i1o14oVpxf6zbDqEvNzEptSTiEVcJobo8xJA4Pie8EV",
+        "EYghCdoMAVRFCJ1dgnHQHJSdEtWAemSALfMHE4TgMFb2"
+      ],
+      "fee_lamports": 25001,
+      "explorer": "https://solscan.io/tx/3o1LCuobBThrC2tYcBrAwJ1yVSFrGSJe7JKE7L2P7BSdK7d8dRAE1AsngRqaWy4mhL4stTp37UReBHcoTjivrfMC",
+      "launch_pool": "FNjPzqf5jWQypGCJzv4HVyZyTnxyFpTmgXRqn2yq9FuV",
+      "cp_pool": "2tsj3yf94wPE83weh13V7WW7wJshgz6zP4ZSDkhzd82N",
+      "cp_config": "D4FPEruKEHrG5TenZ2mpDGEfu1iUvTiqBxvpU8HLBvC2",
+      "lp_mint": "8EX1YEe27onjQbNJVwt8kDBLHTAe7acrEAgfXLjnPKb8",
+      "lock_program": "LockrWmn6K5twhz3y9w1dQERbmgSaRkfnTeTKbpofwE",
+      "instruction_accounts": [
+        "RAYpQbFNq9i3mu6cKpTKKRwwHFDeK5AuZz8xvxUrCgw",
+        "FP2XnGpqP5opNZujB6KPpXYWSAwq7BbTUVUnRij1bonk",
+        "So11111111111111111111111111111111111111112",
+        "FfYek5vEz23cMkWsdJwG2oa6EphsvXSHrGpdALN4g6W1",
+        "CPMMoo8L3F4NbTegBCKVNunggL7H1ZpdTHKxQB5qKP1C",
+        "2tsj3yf94wPE83weh13V7WW7wJshgz6zP4ZSDkhzd82N",
+        "GpMZbSM2GgvTKHJirzeGfMFoaZ8UR2X7F4v8vHTvxFbL",
+        "8EX1YEe27onjQbNJVwt8kDBLHTAe7acrEAgfXLjnPKb8",
+        "F244J2Gg8rfRhdB8hgWpYYEt4ifCN5783pZEMq3VyF8Q",
+        "BWyb3J5RzuM72B43E3qWjdYJNi3528FKMC5QRqmzrQDr",
+        "D4FPEruKEHrG5TenZ2mpDGEfu1iUvTiqBxvpU8HLBvC2",
+        "DNXgeM9EiiaAbaWvwjHj9fQQLAX5ZsfHyvmYUNRAdNC8",
+        "CppNrAYXpYvsd5oGhtTCw95f9Jkt9gRAVSFv2gvEfF8V",
+        "LockrWmn6K5twhz3y9w1dQERbmgSaRkfnTeTKbpofwE",
+        "3f7GcQFG397GAaEnv51zR6tsTVihYRydnydDD1cXekxH",
+        "BFA9sdUhoiFZSDawbJnK8qWD9DNcFUn2kEGmh79xhAp",
+        "WLHv2UAZm6z4KyaaELi5pjdbJh6RESMva1Rnn8pJVVh",
+        "FNjPzqf5jWQypGCJzv4HVyZyTnxyFpTmgXRqn2yq9FuV",
+        "6s1xP3hpbAfFoNtUNF8mfHsjr2Bd97JxFJRWLbL6aHuX",
+        "6KAGb52snnPFRRkJE4yodvzdiqqainbXzber6tGchSsK",
+        "2yj2gWyPMVRK4VDCNwWYZnHbB25RQaMyfa2UYBBcAVqA",
+        "CcS5zjZ79d6DRRK8jEJRpRvPUZFJFfZQcuuRK3X3DgXj",
+        "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+        "11111111111111111111111111111111",
+        "SysvarRent111111111111111111111111111111111",
+        "metaqbxxUerdq28cj1RbAWkYQm3ybzjb6a8bt518x1s",
+        "5jFLVBsJ6uVdFd89pqfG9eytCLjtqjwcGwTuwYu5ZKQu",
+        "9i1o14oVpxf6zbDqEvNzEptSTiEVcJobo8xJA4Pie8EV",
+        "4uNUSA5EeRNJbimtXtB73pW44HZiZ7Xrf5M57b6jy13E",
+        "4qPY8NbTab8bANPJDp6Vgw2b4HTz9yn5Usmnd3JqHcGs",
+        "9MBrSGkbGpKfKRUK7RCAZWzpybKbhUsNjKQUxuFkjXwM",
+        "Crytp7oEtbA4gkh6B6Mgvx5Yz28AKEdTLvKFj2apMALQ",
+        "EYghCdoMAVRFCJ1dgnHQHJSdEtWAemSALfMHE4TgMFb2",
+        "6boGuYNsYR6HKLAc9jgZBVcXe5K7rJEVkHGijFRcZqVw",
+        "DEjxxHkrkTT8UnTNyoyUH6S6waei2j8EQNSCCmqP9X1a",
+        "2ivEtEtH5y2oNX8omVGMs74uRf2FqnWigmckJEcbvHNL"
+      ],
+      "programs": [
+        "11111111111111111111111111111111",
+        "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+        "CPMMoo8L3F4NbTegBCKVNunggL7H1ZpdTHKxQB5qKP1C",
+        "ComputeBudget111111111111111111111111111111",
+        "LanMV9sAd7wArD4vJFi2qDdfnVhFxYSUg6eADduJ3uj",
+        "LockrWmn6K5twhz3y9w1dQERbmgSaRkfnTeTKbpofwE",
+        "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "metaqbxxUerdq28cj1RbAWkYQm3ybzjb6a8bt518x1s"
+      ],
+      "selected_logs": [
+        "Program log: Instruction: MigrateToCpswap",
+        "Program log: lock platform liquidity",
+        "Program log: Instruction: LockCpLiquidity",
+        "Program log: burn liquidity"
+      ]
+    },
+    "valentine": {
+      "signature": "dDdHPCHhDubsGbc7ryFijumv8i9m2jM4r5uL9zQfce5EKMUWWZy1ALsDZemHQbnNyuzS9SiFPVgyMbsev2YuNMX",
+      "slot": 353656552,
+      "utc": "2025-07-16T09:44:14+00:00",
+      "err": null,
+      "fee_payer": "RAYpQbFNq9i3mu6cKpTKKRwwHFDeK5AuZz8xvxUrCgw",
+      "signers": [
+        "RAYpQbFNq9i3mu6cKpTKKRwwHFDeK5AuZz8xvxUrCgw",
+        "2atNsJeQ5TEKREZxahVoWyHYcxCkNEubt95SGjnKsc6h",
+        "8dYoCYdmRCQuvJS3MQvtvTzqoZ8dzH4FXudwYLgJ4swr"
+      ],
+      "fee_lamports": 25001,
+      "explorer": "https://solscan.io/tx/dDdHPCHhDubsGbc7ryFijumv8i9m2jM4r5uL9zQfce5EKMUWWZy1ALsDZemHQbnNyuzS9SiFPVgyMbsev2YuNMX",
+      "launch_pool": "3aAX8GtLoVzcn4woqCexwYhGaZJ9fPPFSdGwtG1n9zNr",
+      "cp_pool": "44goD5iUuiUK5xuGHDnW4jPHehADwtYnxr8qxGi2XYsR",
+      "cp_config": "D4FPEruKEHrG5TenZ2mpDGEfu1iUvTiqBxvpU8HLBvC2",
+      "lp_mint": "4FXcWaQVtKco5EzF7MUnY5mGgQCmyLWFkgLStpPB7vJ4",
+      "lock_program": "LockrWmn6K5twhz3y9w1dQERbmgSaRkfnTeTKbpofwE",
+      "instruction_accounts": [
+        "RAYpQbFNq9i3mu6cKpTKKRwwHFDeK5AuZz8xvxUrCgw",
+        "9GtvcnDUvGsuibktxiMjLQ2yyBq5akUahuBs8yANbonk",
+        "So11111111111111111111111111111111111111112",
+        "FfYek5vEz23cMkWsdJwG2oa6EphsvXSHrGpdALN4g6W1",
+        "CPMMoo8L3F4NbTegBCKVNunggL7H1ZpdTHKxQB5qKP1C",
+        "44goD5iUuiUK5xuGHDnW4jPHehADwtYnxr8qxGi2XYsR",
+        "GpMZbSM2GgvTKHJirzeGfMFoaZ8UR2X7F4v8vHTvxFbL",
+        "4FXcWaQVtKco5EzF7MUnY5mGgQCmyLWFkgLStpPB7vJ4",
+        "3DnhXJNoN7ZS1BERN4HXr2osTf46HyNtU37weLWMwmVc",
+        "5esq63eXMdoDPgfTcM8DfD1RiXSjSuvCgxYaAqkU9ojR",
+        "D4FPEruKEHrG5TenZ2mpDGEfu1iUvTiqBxvpU8HLBvC2",
+        "DNXgeM9EiiaAbaWvwjHj9fQQLAX5ZsfHyvmYUNRAdNC8",
+        "HUFtZXkNy4FhG2HH7xjWqDZk962ZDdN65s5FFGsbRofP",
+        "LockrWmn6K5twhz3y9w1dQERbmgSaRkfnTeTKbpofwE",
+        "3f7GcQFG397GAaEnv51zR6tsTVihYRydnydDD1cXekxH",
+        "2pRi98Q5dKDkXnrSMHwU8UGtHQ2PFLCmX4Vp6GEdTnix",
+        "WLHv2UAZm6z4KyaaELi5pjdbJh6RESMva1Rnn8pJVVh",
+        "3aAX8GtLoVzcn4woqCexwYhGaZJ9fPPFSdGwtG1n9zNr",
+        "6s1xP3hpbAfFoNtUNF8mfHsjr2Bd97JxFJRWLbL6aHuX",
+        "6hoZd9yc4vTxETvzEnMMSMVk3R4Rs6TBAhA18fX6dKs",
+        "3DytDBJzNdg52U4Ku6EdJkRCDUxe662mcFWtSC6iETdK",
+        "D2wjgpyx3SzUSM7zFJXQ2smxUutEsxKhRpeHWzKLD5tQ",
+        "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+        "11111111111111111111111111111111",
+        "SysvarRent111111111111111111111111111111111",
+        "metaqbxxUerdq28cj1RbAWkYQm3ybzjb6a8bt518x1s",
+        "5jFLVBsJ6uVdFd89pqfG9eytCLjtqjwcGwTuwYu5ZKQu",
+        "2atNsJeQ5TEKREZxahVoWyHYcxCkNEubt95SGjnKsc6h",
+        "A17UW6KdZGK8hmZ8r1ngRpeVjUxS7MuDnj2LkRfMRNzk",
+        "GAPiJmwEfCzojjijw9j4A7iesYR1DfZkvE5fBeeMUzZ6",
+        "5g7ktpDFA6hYvJ2NKdqM6p8H15nNTRUWygn6GnbJzNgd",
+        "B8WicPqBgrGmAa8QMQgdJCFFFAAaPbSxzLUG9dW6WstF",
+        "8dYoCYdmRCQuvJS3MQvtvTzqoZ8dzH4FXudwYLgJ4swr",
+        "J3TvpN5vJqv9CCZvNPSndu8RW74DYtHSoTeeqsD3yJS2",
+        "Cdg2JG2fofstWDUwNo41a9rJUzLTvN9GpVEUzu8GvVKD",
+        "BhgiQpQYZJxkpLvPCe9AYvT7uyYm28vL3fCs8Us9kfN7"
+      ],
+      "programs": [
+        "11111111111111111111111111111111",
+        "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+        "CPMMoo8L3F4NbTegBCKVNunggL7H1ZpdTHKxQB5qKP1C",
+        "ComputeBudget111111111111111111111111111111",
+        "LanMV9sAd7wArD4vJFi2qDdfnVhFxYSUg6eADduJ3uj",
+        "LockrWmn6K5twhz3y9w1dQERbmgSaRkfnTeTKbpofwE",
+        "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "metaqbxxUerdq28cj1RbAWkYQm3ybzjb6a8bt518x1s"
+      ],
+      "selected_logs": [
+        "Program log: Instruction: MigrateToCpswap",
+        "Program log: lock platform liquidity",
+        "Program log: Instruction: LockCpLiquidity",
+        "Program log: burn liquidity"
+      ]
+    }
+  },
+  "protocol_platform_snapshots": [
+    {
+      "address": "8pCtbn9iatQ8493mDQax4xfEUjhoVBpUWYVQoRU18333",
+      "type": "PlatformConfig",
+      "epoch": 795,
+      "platform_fee_wallet": "3ZesBXR33cL6pYiuRxE7mH3khLN3kQVxtbMrQxsnLi28",
+      "platform_nft_wallet": "3ZesBXR33cL6pYiuRxE7mH3khLN3kQVxtbMrQxsnLi28",
+      "platform_scale": 1000000,
+      "creator_scale": 0,
+      "burn_scale": 0,
+      "fee_rate": 10000,
+      "name": "letsbonk.fun",
+      "web": "https://letsbonk.fun/",
+      "img": "https://sapphire-working-koi-276.mypinata.cloud/ipfs/bafkreicgnuyebtmnyhmjbwd32t5w2hcwbtwqlrxsc5eedpgtjy7q4remfa",
+      "cpswap_config": "2fGXL8uhqxJ4tpgtosHZXT4zcQap6j62z3bMDxdkMvy5",
+      "creator_fee_rate": 0,
+      "transfer_fee_extension_auth": "11111111111111111111111111111111",
+      "platform_vesting_wallet": "11111111111111111111111111111111",
+      "platform_vesting_scale": 0,
+      "platform_cp_creator": "11111111111111111111111111111111",
+      "restrict_global_config": 0,
+      "restrict_curve_param": 0,
+      "curve_rule_manager": "11111111111111111111111111111111"
+    },
+    {
+      "address": "FfYek5vEz23cMkWsdJwG2oa6EphsvXSHrGpdALN4g6W1",
+      "type": "PlatformConfig",
+      "epoch": 949,
+      "platform_fee_wallet": "YvWXoyyRpD5fPVZHZV6SY8NS1nuTFmyewxudD3mwuE3",
+      "platform_nft_wallet": "5jFLVBsJ6uVdFd89pqfG9eytCLjtqjwcGwTuwYu5ZKQu",
+      "platform_scale": 1,
+      "creator_scale": 0,
+      "burn_scale": 999999,
+      "fee_rate": 12500,
+      "name": "letsbonk.fun",
+      "web": "https://letsbonk.fun/",
+      "img": "https://sapphire-working-koi-276.mypinata.cloud/ipfs/bafkreicgnuyebtmnyhmjbwd32t5w2hcwbtwqlrxsc5eedpgtjy7q4remfa",
+      "cpswap_config": "GtdipqAcw8eAYxGcANs3vpN7UaN7UH7u89Kd8wPqLThd",
+      "creator_fee_rate": 0,
+      "transfer_fee_extension_auth": "11111111111111111111111111111111",
+      "platform_vesting_wallet": "5jFLVBsJ6uVdFd89pqfG9eytCLjtqjwcGwTuwYu5ZKQu",
+      "platform_vesting_scale": 0,
+      "platform_cp_creator": "5jFLVBsJ6uVdFd89pqfG9eytCLjtqjwcGwTuwYu5ZKQu",
+      "restrict_global_config": 0,
+      "restrict_curve_param": 0,
+      "curve_rule_manager": "11111111111111111111111111111111"
+    },
+    {
+      "address": "BuM6KDpWiTcxvrpXywWFiw45R2RNH8WURdvqoTDV1BW4",
+      "type": "PlatformConfig",
+      "epoch": 949,
+      "platform_fee_wallet": "YvWXoyyRpD5fPVZHZV6SY8NS1nuTFmyewxudD3mwuE3",
+      "platform_nft_wallet": "5jFLVBsJ6uVdFd89pqfG9eytCLjtqjwcGwTuwYu5ZKQu",
+      "platform_scale": 1,
+      "creator_scale": 0,
+      "burn_scale": 999999,
+      "fee_rate": 12500,
+      "name": "letsbonk.fun",
+      "web": "https://letsbonk.fun/",
+      "img": "https://sapphire-working-koi-276.mypinata.cloud/ipfs/bafkreicgnuyebtmnyhmjbwd32t5w2hcwbtwqlrxsc5eedpgtjy7q4remfa",
+      "cpswap_config": "GtdipqAcw8eAYxGcANs3vpN7UaN7UH7u89Kd8wPqLThd",
+      "creator_fee_rate": 0,
+      "transfer_fee_extension_auth": "11111111111111111111111111111111",
+      "platform_vesting_wallet": "5jFLVBsJ6uVdFd89pqfG9eytCLjtqjwcGwTuwYu5ZKQu",
+      "platform_vesting_scale": 0,
+      "platform_cp_creator": "5jFLVBsJ6uVdFd89pqfG9eytCLjtqjwcGwTuwYu5ZKQu",
+      "restrict_global_config": 0,
+      "restrict_curve_param": 0,
+      "curve_rule_manager": "11111111111111111111111111111111"
+    },
+    {
+      "address": "82NMHVCKwehXgbXMyzL41mvv3sdkypaMCtTxvJ4CtTzm",
+      "type": "PlatformConfig",
+      "epoch": 1059,
+      "platform_fee_wallet": "YvWXoyyRpD5fPVZHZV6SY8NS1nuTFmyewxudD3mwuE3",
+      "platform_nft_wallet": "F8b4Rd7dNzCKW7vJL1GjVNCnTNKUv3un5mmUYUUDcKuP",
+      "platform_scale": 1,
+      "creator_scale": 0,
+      "burn_scale": 999999,
+      "fee_rate": 10000,
+      "name": "letsbonk.fun",
+      "web": "https://letsbonk.fun/",
+      "img": "https://sapphire-working-koi-276.mypinata.cloud/ipfs/bafkreicgnuyebtmnyhmjbwd32t5w2hcwbtwqlrxsc5eedpgtjy7q4remfa",
+      "cpswap_config": "CRRS5ieQmBrZjWhcj99JuGrT5tyuWDaGAXLXLFjbAtjQ",
+      "creator_fee_rate": 500,
+      "transfer_fee_extension_auth": "11111111111111111111111111111111",
+      "platform_vesting_wallet": "F8b4Rd7dNzCKW7vJL1GjVNCnTNKUv3un5mmUYUUDcKuP",
+      "platform_vesting_scale": 0,
+      "platform_cp_creator": "F8b4Rd7dNzCKW7vJL1GjVNCnTNKUv3un5mmUYUUDcKuP",
+      "restrict_global_config": 1,
+      "restrict_curve_param": 0,
+      "curve_rule_manager": "11111111111111111111111111111111"
+    }
+  ],
+  "platform_registrations": {
+    "8pCtbn9iatQ8493mDQax4xfEUjhoVBpUWYVQoRU18333": {
+      "signature": "3AU3aocrnwrcn2uYYSrYrsoKfhFYCN77VcCb2SNCCVVrCDoqjNyZ72denYRA2XqrQdh4FV5TW45LYVjtJSm4Fhpg",
+      "slot": 343547948,
+      "utc": "2025-05-30T21:52:09+00:00",
+      "err": null,
+      "fee_payer": "7t1CvvmepQmuaBrLZrcFvu267mkUSuuhqFS9kCGG3wuU",
+      "signers": [
+        "7t1CvvmepQmuaBrLZrcFvu267mkUSuuhqFS9kCGG3wuU"
+      ],
+      "fee_lamports": 5000,
+      "explorer": "https://solscan.io/tx/3AU3aocrnwrcn2uYYSrYrsoKfhFYCN77VcCb2SNCCVVrCDoqjNyZ72denYRA2XqrQdh4FV5TW45LYVjtJSm4Fhpg",
+      "administrator": "7t1CvvmepQmuaBrLZrcFvu267mkUSuuhqFS9kCGG3wuU",
+      "fee_wallet_at_registration": "3ZesBXR33cL6pYiuRxE7mH3khLN3kQVxtbMrQxsnLi28",
+      "nft_wallet_at_registration": "3ZesBXR33cL6pYiuRxE7mH3khLN3kQVxtbMrQxsnLi28",
+      "cp_config_at_registration": "2fGXL8uhqxJ4tpgtosHZXT4zcQap6j62z3bMDxdkMvy5",
+      "instruction_data_hex": "b05ac4affd71dc1440420f00000000000000000000000000000000000000000010270000000000000c0000006c657473626f6e6b2e66756e1500000068747470733a2f2f6c657473626f6e6b2e66756e2f7000000068747470733a2f2f73617070686972652d776f726b696e672d6b6f692d3237362e6d7970696e6174612e636c6f75642f697066732f6261666b72656963676e75796562746d6e79686d6a627764333274357732686377627477716c72787363356565647067746a7937713472656d6661",
+      "instruction_accounts": [
+        "7t1CvvmepQmuaBrLZrcFvu267mkUSuuhqFS9kCGG3wuU",
+        "3ZesBXR33cL6pYiuRxE7mH3khLN3kQVxtbMrQxsnLi28",
+        "3ZesBXR33cL6pYiuRxE7mH3khLN3kQVxtbMrQxsnLi28",
+        "8pCtbn9iatQ8493mDQax4xfEUjhoVBpUWYVQoRU18333",
+        "2fGXL8uhqxJ4tpgtosHZXT4zcQap6j62z3bMDxdkMvy5",
+        "11111111111111111111111111111111"
+      ]
+    },
+    "FfYek5vEz23cMkWsdJwG2oa6EphsvXSHrGpdALN4g6W1": {
+      "signature": "4Fc2ZZK7sRZ5bBGN9mhxh9Ka9LjsTuS8QmZWUj5MTSxTniGdT8B76w2h6CH376uzsEzgiRuGauJZsGj7yCH1J6Ne",
+      "slot": 335839744,
+      "utc": "2025-04-25T16:12:48+00:00",
+      "err": null,
+      "fee_payer": "2P56vRWDrCBGkqYXxgSWAnuZQZrJPySRQGToTJThpmkN",
+      "signers": [
+        "2P56vRWDrCBGkqYXxgSWAnuZQZrJPySRQGToTJThpmkN"
+      ],
+      "fee_lamports": 5000,
+      "explorer": "https://solscan.io/tx/4Fc2ZZK7sRZ5bBGN9mhxh9Ka9LjsTuS8QmZWUj5MTSxTniGdT8B76w2h6CH376uzsEzgiRuGauJZsGj7yCH1J6Ne",
+      "administrator": "2P56vRWDrCBGkqYXxgSWAnuZQZrJPySRQGToTJThpmkN",
+      "fee_wallet_at_registration": "9mgcJRDhnL4ZNXS8cxjrVNkeFNggtFmRLXUgJL1pdY2A",
+      "nft_wallet_at_registration": "CEvCY8ooykKxbmcvVszn5skA1Zten5Nsv9kW4xXgfqDX",
+      "cp_config_at_registration": "11111111111111111111111111111111",
+      "instruction_data_hex": "b05ac4affd71dc14a0860100000000000000000000000000a0bb0d000000000010270000000000000c0000006c657473626f6e6b2e66756e1500000068747470733a2f2f6c657473626f6e6b2e66756e2f7000000068747470733a2f2f73617070686972652d776f726b696e672d6b6f692d3237362e6d7970696e6174612e636c6f75642f697066732f6261666b72656963676e75796562746d6e79686d6a627764333274357732686377627477716c72787363356565647067746a7937713472656d6661",
+      "instruction_accounts": [
+        "2P56vRWDrCBGkqYXxgSWAnuZQZrJPySRQGToTJThpmkN",
+        "9mgcJRDhnL4ZNXS8cxjrVNkeFNggtFmRLXUgJL1pdY2A",
+        "CEvCY8ooykKxbmcvVszn5skA1Zten5Nsv9kW4xXgfqDX",
+        "FfYek5vEz23cMkWsdJwG2oa6EphsvXSHrGpdALN4g6W1",
+        "11111111111111111111111111111111"
+      ]
+    }
+  },
+  "verified_loader_events": [
+    {
+      "signature": "5wDvu6eFe2gMLUnjvNazNehuAHLVSpuEHiH1esp2rKpXve7FChMidNqGxFzQ9nm9EQnojW1gAWNCu4ENRmtLtadx",
+      "slot": 333611979,
+      "utc": "2025-04-15T10:58:07+00:00",
+      "err": null,
+      "fee_payer": "BufAu6GLFYcjpbZXBDU8462ttsR5cmFDinSk2JSAj1kh",
+      "signers": [
+        "BufAu6GLFYcjpbZXBDU8462ttsR5cmFDinSk2JSAj1kh",
+        "LanMV9sAd7wArD4vJFi2qDdfnVhFxYSUg6eADduJ3uj"
+      ],
+      "fee_lamports": 24850,
+      "explorer": "https://solscan.io/tx/5wDvu6eFe2gMLUnjvNazNehuAHLVSpuEHiH1esp2rKpXve7FChMidNqGxFzQ9nm9EQnojW1gAWNCu4ENRmtLtadx",
+      "loader_messages": [
+        "Deployed program LanMV9sAd7wArD4vJFi2qDdfnVhFxYSUg6eADduJ3uj"
+      ]
+    },
+    {
+      "signature": "5Struan6zantS3DJeaPHxYWixzCFaqjF3LAoMsyw1HZZDuNM651VYGoKMMb2Ap3WDh3aa8eV61QoM9cLvdL7ty2q",
+      "slot": 333863231,
+      "utc": "2025-04-16T14:46:11+00:00",
+      "err": null,
+      "fee_payer": "6KTbnuxCsDsJywdtDLqtgS9DD3q5pBTkRMsYev2q249v",
+      "signers": [
+        "6KTbnuxCsDsJywdtDLqtgS9DD3q5pBTkRMsYev2q249v"
+      ],
+      "fee_lamports": 5000,
+      "explorer": "https://solscan.io/tx/5Struan6zantS3DJeaPHxYWixzCFaqjF3LAoMsyw1HZZDuNM651VYGoKMMb2Ap3WDh3aa8eV61QoM9cLvdL7ty2q",
+      "loader_messages": [
+        "Upgraded program LanMV9sAd7wArD4vJFi2qDdfnVhFxYSUg6eADduJ3uj"
+      ]
+    },
+    {
+      "signature": "22jJ9be1BGCR6Y7etkHRwWDZRVXU7nP5G2wc5PuT7zGtwpTjCa6BwQmZVkzpiejKD2fiaQJgNX14zUh6D6Km8hmW",
+      "slot": 334007334,
+      "utc": "2025-04-17T06:46:09+00:00",
+      "err": null,
+      "fee_payer": "6KTbnuxCsDsJywdtDLqtgS9DD3q5pBTkRMsYev2q249v",
+      "signers": [
+        "6KTbnuxCsDsJywdtDLqtgS9DD3q5pBTkRMsYev2q249v"
+      ],
+      "fee_lamports": 5000,
+      "explorer": "https://solscan.io/tx/22jJ9be1BGCR6Y7etkHRwWDZRVXU7nP5G2wc5PuT7zGtwpTjCa6BwQmZVkzpiejKD2fiaQJgNX14zUh6D6Km8hmW",
+      "loader_messages": [
+        "Upgraded program LanMV9sAd7wArD4vJFi2qDdfnVhFxYSUg6eADduJ3uj"
+      ]
+    },
+    {
+      "signature": "47JgqhngB74gHnu5v3j5wAaD1nsAVyTbTSbMhH7qFdEK6ESA3oLiZXTv4wEJfGzkhg6nResThEwijp9H9k4vrF7M",
+      "slot": 335256521,
+      "utc": "2025-04-22T23:58:42+00:00",
+      "err": null,
+      "fee_payer": "6KTbnuxCsDsJywdtDLqtgS9DD3q5pBTkRMsYev2q249v",
+      "signers": [
+        "6KTbnuxCsDsJywdtDLqtgS9DD3q5pBTkRMsYev2q249v"
+      ],
+      "fee_lamports": 5000,
+      "explorer": "https://solscan.io/tx/47JgqhngB74gHnu5v3j5wAaD1nsAVyTbTSbMhH7qFdEK6ESA3oLiZXTv4wEJfGzkhg6nResThEwijp9H9k4vrF7M",
+      "loader_messages": [
+        "Upgraded program LanMV9sAd7wArD4vJFi2qDdfnVhFxYSUg6eADduJ3uj"
+      ]
+    },
+    {
+      "signature": "Crv1uodLs8FbxDyfGTzdgYYCR8eUiopxTNAWzwuhdMuQSMFp8FLmjsxzy8SonncwkvCAqGKgrLCYZuwQvU9dMoC",
+      "slot": 336049809,
+      "utc": "2025-04-26T15:20:02+00:00",
+      "err": null,
+      "fee_payer": "6KTbnuxCsDsJywdtDLqtgS9DD3q5pBTkRMsYev2q249v",
+      "signers": [
+        "6KTbnuxCsDsJywdtDLqtgS9DD3q5pBTkRMsYev2q249v"
+      ],
+      "fee_lamports": 5000,
+      "explorer": "https://solscan.io/tx/Crv1uodLs8FbxDyfGTzdgYYCR8eUiopxTNAWzwuhdMuQSMFp8FLmjsxzy8SonncwkvCAqGKgrLCYZuwQvU9dMoC",
+      "loader_messages": [
+        "Upgraded program LanMV9sAd7wArD4vJFi2qDdfnVhFxYSUg6eADduJ3uj"
+      ]
+    },
+    {
+      "signature": "3Cb4hmRX5i8LQVcZJuKRRv6ZsL6TNtY2yF1Vu1UeP6Bzb3mbNMokMsuJSyEvA2Q64ndvorG84dsk47CnRtqbwTPT",
+      "slot": 336937690,
+      "utc": "2025-04-30T16:56:41+00:00",
+      "err": null,
+      "fee_payer": "6KTbnuxCsDsJywdtDLqtgS9DD3q5pBTkRMsYev2q249v",
+      "signers": [
+        "6KTbnuxCsDsJywdtDLqtgS9DD3q5pBTkRMsYev2q249v"
+      ],
+      "fee_lamports": 5000,
+      "explorer": "https://solscan.io/tx/3Cb4hmRX5i8LQVcZJuKRRv6ZsL6TNtY2yF1Vu1UeP6Bzb3mbNMokMsuJSyEvA2Q64ndvorG84dsk47CnRtqbwTPT",
+      "loader_messages": [
+        "Upgraded program LanMV9sAd7wArD4vJFi2qDdfnVhFxYSUg6eADduJ3uj"
+      ]
+    },
+    {
+      "signature": "4EaLKiY6xGhpvM5AZS9zyTrNZsynnMSRABBRfqvc7aHiZzg5XgK7C3HU3tsDDCJUkARsXu5ZzMCLA8hywf1NxQiP",
+      "slot": 341441205,
+      "utc": "2025-05-21T07:12:24+00:00",
+      "err": null,
+      "fee_payer": "3peVWiJedDuGuQiqsTraPcaUrJwGnPNCVbqvAe5DeVeu",
+      "signers": [
+        "3peVWiJedDuGuQiqsTraPcaUrJwGnPNCVbqvAe5DeVeu",
+        "BR336QJpcFE9a5DEnMSmjG3kNPzto4fyp32xdjZFAVTx"
+      ],
+      "fee_lamports": 10000,
+      "explorer": "https://solscan.io/tx/4EaLKiY6xGhpvM5AZS9zyTrNZsynnMSRABBRfqvc7aHiZzg5XgK7C3HU3tsDDCJUkARsXu5ZzMCLA8hywf1NxQiP",
+      "loader_messages": [
+        "Deployed program BR336QJpcFE9a5DEnMSmjG3kNPzto4fyp32xdjZFAVTx"
+      ]
+    },
+    {
+      "signature": "opE1wMxaXTwbr52xSR2fqM7XSA7k4ZQCw7oMQjYfxGfbZEz8bugmis5U1368ZE2onuq9PV4Eq7XVwSaj6sSZHfQ",
+      "slot": 341720193,
+      "utc": "2025-05-22T13:47:48+00:00",
+      "err": null,
+      "fee_payer": "6KTbnuxCsDsJywdtDLqtgS9DD3q5pBTkRMsYev2q249v",
+      "signers": [
+        "6KTbnuxCsDsJywdtDLqtgS9DD3q5pBTkRMsYev2q249v"
+      ],
+      "fee_lamports": 5000,
+      "explorer": "https://solscan.io/tx/opE1wMxaXTwbr52xSR2fqM7XSA7k4ZQCw7oMQjYfxGfbZEz8bugmis5U1368ZE2onuq9PV4Eq7XVwSaj6sSZHfQ",
+      "loader_messages": [
+        "Upgraded program LanMV9sAd7wArD4vJFi2qDdfnVhFxYSUg6eADduJ3uj"
+      ]
+    },
+    {
+      "signature": "5Zo11JLedsLZLuhp9F5WqYup3Wh3g78bCBJoPwMTCWK6DAguZVD7eg28uWgcDKwXKPe4KiRjrKbTCG4dJM8zeoi8",
+      "slot": 343212956,
+      "utc": "2025-05-29T09:12:16+00:00",
+      "err": null,
+      "fee_payer": "6KTbnuxCsDsJywdtDLqtgS9DD3q5pBTkRMsYev2q249v",
+      "signers": [
+        "6KTbnuxCsDsJywdtDLqtgS9DD3q5pBTkRMsYev2q249v"
+      ],
+      "fee_lamports": 5000,
+      "explorer": "https://solscan.io/tx/5Zo11JLedsLZLuhp9F5WqYup3Wh3g78bCBJoPwMTCWK6DAguZVD7eg28uWgcDKwXKPe4KiRjrKbTCG4dJM8zeoi8",
+      "loader_messages": [
+        "Upgraded program LanMV9sAd7wArD4vJFi2qDdfnVhFxYSUg6eADduJ3uj"
+      ]
+    },
+    {
+      "signature": "25MA4QdSir9UqQvzw4zATJ96WyadBFjqQkJhR96QRT8n4jQDnUZPTxu5nB1FpafkvpT4xdt6bf8FjBHZXkYE3b15",
+      "slot": 351050828,
+      "utc": "2025-07-04T10:49:51+00:00",
+      "err": null,
+      "fee_payer": "6KTbnuxCsDsJywdtDLqtgS9DD3q5pBTkRMsYev2q249v",
+      "signers": [
+        "6KTbnuxCsDsJywdtDLqtgS9DD3q5pBTkRMsYev2q249v"
+      ],
+      "fee_lamports": 5000,
+      "explorer": "https://solscan.io/tx/25MA4QdSir9UqQvzw4zATJ96WyadBFjqQkJhR96QRT8n4jQDnUZPTxu5nB1FpafkvpT4xdt6bf8FjBHZXkYE3b15",
+      "loader_messages": [
+        "Upgraded program LanMV9sAd7wArD4vJFi2qDdfnVhFxYSUg6eADduJ3uj"
+      ]
+    },
+    {
+      "signature": "41bCfPvS2b6B961J6vjSMLmrjBXRrhPEesHUmsLSEed3Kf6drEB98ve8YMPpKV8BnkxMczoD7FYzuzuJgoBuW1zP",
+      "slot": 360865973,
+      "utc": "2025-08-18T11:09:41+00:00",
+      "err": null,
+      "fee_payer": "8aSRiwajnkCP3ZhWTqTGJBy82ELo3Rt1CoEk5Hyjiqiy",
+      "signers": [
+        "8aSRiwajnkCP3ZhWTqTGJBy82ELo3Rt1CoEk5Hyjiqiy"
+      ],
+      "fee_lamports": 9443,
+      "explorer": "https://solscan.io/tx/41bCfPvS2b6B961J6vjSMLmrjBXRrhPEesHUmsLSEed3Kf6drEB98ve8YMPpKV8BnkxMczoD7FYzuzuJgoBuW1zP",
+      "loader_messages": [
+        "Upgraded program LanMV9sAd7wArD4vJFi2qDdfnVhFxYSUg6eADduJ3uj"
+      ]
+    },
+    {
+      "signature": "5GM3wve6scxEKiCqh3K34Vw3EA7LSeK7p8HSCvwHv66jEAhwQtfwMycX4FfEHB2YrgsNoVeUx47zJQJkodSa65m",
+      "slot": 391432175,
+      "utc": "2026-01-05T07:18:13+00:00",
+      "err": null,
+      "fee_payer": "6KTbnuxCsDsJywdtDLqtgS9DD3q5pBTkRMsYev2q249v",
+      "signers": [
+        "6KTbnuxCsDsJywdtDLqtgS9DD3q5pBTkRMsYev2q249v"
+      ],
+      "fee_lamports": 5000,
+      "explorer": "https://solscan.io/tx/5GM3wve6scxEKiCqh3K34Vw3EA7LSeK7p8HSCvwHv66jEAhwQtfwMycX4FfEHB2YrgsNoVeUx47zJQJkodSa65m",
+      "loader_messages": [
+        "Upgraded program LanMV9sAd7wArD4vJFi2qDdfnVhFxYSUg6eADduJ3uj"
+      ]
+    },
+    {
+      "signature": "KkN6UQojidx8fJLoEZJ1GverrJk82wxfqnj288k7No9eF2EYoroX9z8ccS8kuQLCKKMPHXFZLc4vaMgG2MZYJGh",
+      "slot": 393210936,
+      "utc": "2026-01-13T11:05:35+00:00",
+      "err": null,
+      "fee_payer": "6KTbnuxCsDsJywdtDLqtgS9DD3q5pBTkRMsYev2q249v",
+      "signers": [
+        "6KTbnuxCsDsJywdtDLqtgS9DD3q5pBTkRMsYev2q249v"
+      ],
+      "fee_lamports": 5000,
+      "explorer": "https://solscan.io/tx/KkN6UQojidx8fJLoEZJ1GverrJk82wxfqnj288k7No9eF2EYoroX9z8ccS8kuQLCKKMPHXFZLc4vaMgG2MZYJGh",
+      "loader_messages": [
+        "Upgraded program LanMV9sAd7wArD4vJFi2qDdfnVhFxYSUg6eADduJ3uj"
+      ]
+    },
+    {
+      "signature": "3Y2RmCmHfS7dVkKDFcy8ChucsmxgqW2GU9HfrK31TTAVUgvkCx7e774Rw9QPmnmpdtVm2xSgQuafpa7XWaPDoSmU",
+      "slot": 396281724,
+      "utc": "2026-01-27T14:17:44+00:00",
+      "err": null,
+      "fee_payer": "6KTbnuxCsDsJywdtDLqtgS9DD3q5pBTkRMsYev2q249v",
+      "signers": [
+        "6KTbnuxCsDsJywdtDLqtgS9DD3q5pBTkRMsYev2q249v"
+      ],
+      "fee_lamports": 5000,
+      "explorer": "https://solscan.io/tx/3Y2RmCmHfS7dVkKDFcy8ChucsmxgqW2GU9HfrK31TTAVUgvkCx7e774Rw9QPmnmpdtVm2xSgQuafpa7XWaPDoSmU",
+      "loader_messages": [
+        "Upgraded program LanMV9sAd7wArD4vJFi2qDdfnVhFxYSUg6eADduJ3uj"
+      ]
+    },
+    {
+      "signature": "3RAN9XN52ydJP2aUCG4k81ihuTgKvjUyrGziBDiKVk1bWadjk4sY7M7Xgb5SJgD44mzMfMT9pib6RqqVmrbMUsEG",
+      "slot": 404661502,
+      "utc": "2026-03-06T19:39:59+00:00",
+      "err": null,
+      "fee_payer": "6KTbnuxCsDsJywdtDLqtgS9DD3q5pBTkRMsYev2q249v",
+      "signers": [
+        "6KTbnuxCsDsJywdtDLqtgS9DD3q5pBTkRMsYev2q249v"
+      ],
+      "fee_lamports": 5000,
+      "explorer": "https://solscan.io/tx/3RAN9XN52ydJP2aUCG4k81ihuTgKvjUyrGziBDiKVk1bWadjk4sY7M7Xgb5SJgD44mzMfMT9pib6RqqVmrbMUsEG",
+      "loader_messages": [
+        "Upgraded program LanMV9sAd7wArD4vJFi2qDdfnVhFxYSUg6eADduJ3uj"
+      ]
+    },
+    {
+      "signature": "2tx67UXwRfm21mDiPZbt7n2CWcHxGWTFDGTkWpnNbEYzCoBeaC8NWi83QdZg8gNHzVFrfcyngND66XU64gRQJ2of",
+      "slot": 405482824,
+      "utc": "2026-03-10T13:32:58+00:00",
+      "err": null,
+      "fee_payer": "6KTbnuxCsDsJywdtDLqtgS9DD3q5pBTkRMsYev2q249v",
+      "signers": [
+        "6KTbnuxCsDsJywdtDLqtgS9DD3q5pBTkRMsYev2q249v"
+      ],
+      "fee_lamports": 45000,
+      "explorer": "https://solscan.io/tx/2tx67UXwRfm21mDiPZbt7n2CWcHxGWTFDGTkWpnNbEYzCoBeaC8NWi83QdZg8gNHzVFrfcyngND66XU64gRQJ2of",
+      "loader_messages": [
+        "Upgraded program LanMV9sAd7wArD4vJFi2qDdfnVhFxYSUg6eADduJ3uj"
+      ]
+    },
+    {
+      "signature": "4ryRnH9PouPhVPGCEzAzsrK25h5eRjkkisce7rPS6nFDq16jnKZu21PJqpDsyRKUakyRL9fuk1L2ThMg7bJbSMqu",
+      "slot": 409017247,
+      "utc": "2026-03-26T15:53:57+00:00",
+      "err": null,
+      "fee_payer": "6KTbnuxCsDsJywdtDLqtgS9DD3q5pBTkRMsYev2q249v",
+      "signers": [
+        "6KTbnuxCsDsJywdtDLqtgS9DD3q5pBTkRMsYev2q249v"
+      ],
+      "fee_lamports": 45000,
+      "explorer": "https://solscan.io/tx/4ryRnH9PouPhVPGCEzAzsrK25h5eRjkkisce7rPS6nFDq16jnKZu21PJqpDsyRKUakyRL9fuk1L2ThMg7bJbSMqu",
+      "loader_messages": [
+        "Upgraded program LanMV9sAd7wArD4vJFi2qDdfnVhFxYSUg6eADduJ3uj"
+      ]
+    },
+    {
+      "signature": "4ZCTpTq3ao4R3U7eNnmbbnk5292Y4iDtQ12s54f8r9FmwUDRjYG4JnzSvEAqySfXtE5NbQNPxfLS6KR7togWRgRt",
+      "slot": 427148490,
+      "utc": "2026-06-17T21:07:41+00:00",
+      "err": null,
+      "fee_payer": "4aky1VxQ92ToCKvFtQhj7XbjKH4okmcHHNHDx4RriVgz",
+      "signers": [
+        "4aky1VxQ92ToCKvFtQhj7XbjKH4okmcHHNHDx4RriVgz",
+        "HqiVhrtWBMJj5MvHmCRCSQERJLpkNvY3oDaJgsUCYWDN"
+      ],
+      "fee_lamports": 12802,
+      "explorer": "https://solscan.io/tx/4ZCTpTq3ao4R3U7eNnmbbnk5292Y4iDtQ12s54f8r9FmwUDRjYG4JnzSvEAqySfXtE5NbQNPxfLS6KR7togWRgRt",
+      "loader_messages": [
+        "Upgraded program LanMV9sAd7wArD4vJFi2qDdfnVhFxYSUg6eADduJ3uj"
+      ]
+    },
+    {
+      "signature": "2NNmtfnD3Sp17BerGYuwa4xxmRBzRDW6XjcF3B3EpmTAwEUERR6sUHS4jezUCAhwrZUTGcw9LDzyL4sC6nC5xG7P",
+      "slot": 431439693,
+      "utc": "2026-07-07T19:38:24+00:00",
+      "err": null,
+      "fee_payer": "AZEvpc6RqVWt5uS1LiAXw9ann6bKKDwFBTCgZVWR2Zna",
+      "signers": [
+        "AZEvpc6RqVWt5uS1LiAXw9ann6bKKDwFBTCgZVWR2Zna",
+        "HqiVhrtWBMJj5MvHmCRCSQERJLpkNvY3oDaJgsUCYWDN"
+      ],
+      "fee_lamports": 13534,
+      "explorer": "https://solscan.io/tx/2NNmtfnD3Sp17BerGYuwa4xxmRBzRDW6XjcF3B3EpmTAwEUERR6sUHS4jezUCAhwrZUTGcw9LDzyL4sC6nC5xG7P",
+      "loader_messages": [
+        "Upgraded program LanMV9sAd7wArD4vJFi2qDdfnVhFxYSUg6eADduJ3uj"
+      ]
+    },
+    {
+      "signature": "2hXgd8CAJLd7XYzjnbusp6qmoEABron9bGaanycW1kmLP2maq5tWaV1eSYh6cmgLjNStkfgfrgf8iWnTnrQCFvjB",
+      "slot": 439845864,
+      "utc": "2026-08-17T12:02:33+00:00",
+      "err": null,
+      "fee_payer": "7W4mr6bHDgF1euonrraAF8easT5G6tEiRJdyVqNpu6tn",
+      "signers": [
+        "7W4mr6bHDgF1euonrraAF8easT5G6tEiRJdyVqNpu6tn",
+        "HqiVhrtWBMJj5MvHmCRCSQERJLpkNvY3oDaJgsUCYWDN"
+      ],
+      "fee_lamports": 12779,
+      "explorer": "https://solscan.io/tx/2hXgd8CAJLd7XYzjnbusp6qmoEABron9bGaanycW1kmLP2maq5tWaV1eSYh6cmgLjNStkfgfrgf8iWnTnrQCFvjB",
+      "loader_messages": [
+        "Upgraded program LanMV9sAd7wArD4vJFi2qDdfnVhFxYSUg6eADduJ3uj"
+      ]
+    },
+    {
+      "signature": "4GiPQ66kyP5YC6absSj2PZNkfHLq7Q1cLe7GH3NCnfhyjkWZg4b7fkBBgs5WeG2hSXSpfd1yXoicVPKAk59YyCUu",
+      "slot": 441306927,
+      "utc": "2026-08-24T03:37:32+00:00",
+      "err": null,
+      "fee_payer": "7W4mr6bHDgF1euonrraAF8easT5G6tEiRJdyVqNpu6tn",
+      "signers": [
+        "7W4mr6bHDgF1euonrraAF8easT5G6tEiRJdyVqNpu6tn",
+        "HqiVhrtWBMJj5MvHmCRCSQERJLpkNvY3oDaJgsUCYWDN"
+      ],
+      "fee_lamports": 12811,
+      "explorer": "https://solscan.io/tx/4GiPQ66kyP5YC6absSj2PZNkfHLq7Q1cLe7GH3NCnfhyjkWZg4b7fkBBgs5WeG2hSXSpfd1yXoicVPKAk59YyCUu",
+      "loader_messages": [
+        "Upgraded program LanMV9sAd7wArD4vJFi2qDdfnVhFxYSUg6eADduJ3uj"
+      ]
+    },
+    {
+      "signature": "mE4YcAH6F6TZxsDHxqaZKcH4F295AYDkNaKB6pLjF2Pc8soEYMdYpVnfqSy6XyaYMrCVn6Q8Vf4Y4M42etyeYtw",
+      "slot": 441408980,
+      "utc": "2026-08-24T13:57:46+00:00",
+      "err": null,
+      "fee_payer": "7W4mr6bHDgF1euonrraAF8easT5G6tEiRJdyVqNpu6tn",
+      "signers": [
+        "7W4mr6bHDgF1euonrraAF8easT5G6tEiRJdyVqNpu6tn",
+        "HqiVhrtWBMJj5MvHmCRCSQERJLpkNvY3oDaJgsUCYWDN"
+      ],
+      "fee_lamports": 13047,
+      "explorer": "https://solscan.io/tx/mE4YcAH6F6TZxsDHxqaZKcH4F295AYDkNaKB6pLjF2Pc8soEYMdYpVnfqSy6XyaYMrCVn6Q8Vf4Y4M42etyeYtw",
+      "loader_messages": [
+        "Upgraded program LanMV9sAd7wArD4vJFi2qDdfnVhFxYSUg6eADduJ3uj"
+      ]
+    },
+    {
+      "signature": "3A6HHeNgQrA8upb9iwkiuEPJwmZn99CdUqXLXr4Rzy6Dgj3NdiGpU9WQCXcsb3CrnPKFMGGGwxJJPLF659NNJNTU",
+      "slot": 441799667,
+      "utc": "2026-08-26T05:39:44+00:00",
+      "err": null,
+      "fee_payer": "7W4mr6bHDgF1euonrraAF8easT5G6tEiRJdyVqNpu6tn",
+      "signers": [
+        "7W4mr6bHDgF1euonrraAF8easT5G6tEiRJdyVqNpu6tn",
+        "HqiVhrtWBMJj5MvHmCRCSQERJLpkNvY3oDaJgsUCYWDN"
+      ],
+      "fee_lamports": 12908,
+      "explorer": "https://solscan.io/tx/3A6HHeNgQrA8upb9iwkiuEPJwmZn99CdUqXLXr4Rzy6Dgj3NdiGpU9WQCXcsb3CrnPKFMGGGwxJJPLF659NNJNTU",
+      "loader_messages": [
+        "Upgraded program LanMV9sAd7wArD4vJFi2qDdfnVhFxYSUg6eADduJ3uj"
+      ]
+    },
+    {
+      "signature": "4PAcnttTCCNAnGcoj7V5BLtN9dp2R9nr3QrkKhLueV42Si2tcYWj7dKZR3Dn29ywiJQSUGPXQJu7VsMG2SegGsnc",
+      "slot": 441800970,
+      "utc": "2026-08-26T05:47:38+00:00",
+      "err": null,
+      "fee_payer": "AaUu9okTZ9wUBTSYJ3QhXp7ssxGbabsAbyTJ91orVUUq",
+      "signers": [
+        "AaUu9okTZ9wUBTSYJ3QhXp7ssxGbabsAbyTJ91orVUUq",
+        "HqiVhrtWBMJj5MvHmCRCSQERJLpkNvY3oDaJgsUCYWDN"
+      ],
+      "fee_lamports": 12826,
+      "explorer": "https://solscan.io/tx/4PAcnttTCCNAnGcoj7V5BLtN9dp2R9nr3QrkKhLueV42Si2tcYWj7dKZR3Dn29ywiJQSUGPXQJu7VsMG2SegGsnc",
+      "loader_messages": [
+        "Upgraded program LanMV9sAd7wArD4vJFi2qDdfnVhFxYSUg6eADduJ3uj"
+      ]
+    },
+    {
+      "signature": "UyVhNoNAJNa2G9FWCAaV1a3XThvEkfHvXdKWxoAJo7vCCPb1e3DP9xuK65LTM8n6yW794vGfWwPBJEpr3eT9fax",
+      "slot": 442153426,
+      "utc": "2026-08-27T17:35:35+00:00",
+      "err": null,
+      "fee_payer": "4aky1VxQ92ToCKvFtQhj7XbjKH4okmcHHNHDx4RriVgz",
+      "signers": [
+        "4aky1VxQ92ToCKvFtQhj7XbjKH4okmcHHNHDx4RriVgz",
+        "HqiVhrtWBMJj5MvHmCRCSQERJLpkNvY3oDaJgsUCYWDN"
+      ],
+      "fee_lamports": 12903,
+      "explorer": "https://solscan.io/tx/UyVhNoNAJNa2G9FWCAaV1a3XThvEkfHvXdKWxoAJo7vCCPb1e3DP9xuK65LTM8n6yW794vGfWwPBJEpr3eT9fax",
+      "loader_messages": [
+        "Upgraded program LanMV9sAd7wArD4vJFi2qDdfnVhFxYSUg6eADduJ3uj"
+      ]
+    },
+    {
+      "signature": "2wHN7xvidZvk4D7kekNBfK7YrWQ9gWp1yTaeEdrzhaQrs1j9DEWo5b9qgXiWSGeBghqRrnjhWuRxazWibQudhYgM",
+      "slot": 443729848,
+      "utc": "2026-09-02T15:21:45+00:00",
+      "err": null,
+      "fee_payer": "AaUu9okTZ9wUBTSYJ3QhXp7ssxGbabsAbyTJ91orVUUq",
+      "signers": [
+        "AaUu9okTZ9wUBTSYJ3QhXp7ssxGbabsAbyTJ91orVUUq",
+        "HqiVhrtWBMJj5MvHmCRCSQERJLpkNvY3oDaJgsUCYWDN"
+      ],
+      "fee_lamports": 12796,
+      "explorer": "https://solscan.io/tx/2wHN7xvidZvk4D7kekNBfK7YrWQ9gWp1yTaeEdrzhaQrs1j9DEWo5b9qgXiWSGeBghqRrnjhWuRxazWibQudhYgM",
+      "loader_messages": [
+        "Upgraded program LanMV9sAd7wArD4vJFi2qDdfnVhFxYSUg6eADduJ3uj"
+      ]
+    },
+    {
+      "signature": "sxhNQibL1jpJoxfCZcHMijyCwBBzC5FcMfyqkCobc7yonBcspviytkBxPPwm7XrMCkmqHzk7nwSCtSNkjyzomTv",
+      "slot": 443733445,
+      "utc": "2026-09-02T15:40:40+00:00",
+      "err": null,
+      "fee_payer": "7W4mr6bHDgF1euonrraAF8easT5G6tEiRJdyVqNpu6tn",
+      "signers": [
+        "7W4mr6bHDgF1euonrraAF8easT5G6tEiRJdyVqNpu6tn",
+        "HqiVhrtWBMJj5MvHmCRCSQERJLpkNvY3oDaJgsUCYWDN"
+      ],
+      "fee_lamports": 12808,
+      "explorer": "https://solscan.io/tx/sxhNQibL1jpJoxfCZcHMijyCwBBzC5FcMfyqkCobc7yonBcspviytkBxPPwm7XrMCkmqHzk7nwSCtSNkjyzomTv",
+      "loader_messages": [
+        "Upgraded program LanMV9sAd7wArD4vJFi2qDdfnVhFxYSUg6eADduJ3uj"
+      ]
+    },
+    {
+      "signature": "3JSJyPNTff1m4HSZSyqRBVZhpnWmrMmp41d7ssYdxVTYVR4c7Xrn6xtRVZMeKx56BWe8mrzGewz9T11HX2kmHmS",
+      "slot": 446221802,
+      "utc": "2026-09-11T18:11:14+00:00",
+      "err": null,
+      "fee_payer": "AZEvpc6RqVWt5uS1LiAXw9ann6bKKDwFBTCgZVWR2Zna",
+      "signers": [
+        "AZEvpc6RqVWt5uS1LiAXw9ann6bKKDwFBTCgZVWR2Zna",
+        "HqiVhrtWBMJj5MvHmCRCSQERJLpkNvY3oDaJgsUCYWDN"
+      ],
+      "fee_lamports": 12762,
+      "explorer": "https://solscan.io/tx/3JSJyPNTff1m4HSZSyqRBVZhpnWmrMmp41d7ssYdxVTYVR4c7Xrn6xtRVZMeKx56BWe8mrzGewz9T11HX2kmHmS",
+      "loader_messages": [
+        "Upgraded program LanMV9sAd7wArD4vJFi2qDdfnVhFxYSUg6eADduJ3uj"
+      ]
+    },
+    {
+      "signature": "4YMv4qCo3RU7KU7MkExGYRLD8kYef9TXJB5wK3aFWCSm5zYixMSQrLwsP2QtYERcQgumy1gmCYWkT9fFy4ukfvxw",
+      "slot": 464811076,
+      "utc": "2026-11-03T07:15:16+00:00",
+      "err": null,
+      "fee_payer": "3peVWiJedDuGuQiqsTraPcaUrJwGnPNCVbqvAe5DeVeu",
+      "signers": [
+        "3peVWiJedDuGuQiqsTraPcaUrJwGnPNCVbqvAe5DeVeu"
+      ],
+      "fee_lamports": 5000,
+      "explorer": "https://solscan.io/tx/4YMv4qCo3RU7KU7MkExGYRLD8kYef9TXJB5wK3aFWCSm5zYixMSQrLwsP2QtYERcQgumy1gmCYWkT9fFy4ukfvxw",
+      "loader_messages": [
+        "Upgraded program BR336QJpcFE9a5DEnMSmjG3kNPzto4fyp32xdjZFAVTx"
+      ]
+    },
+    {
+      "signature": "2Y37x1J3fXnkzKjaviXo3LrcjDfmhHEEkeri6A7Hhz2XuGGr9oWDUampUUzMxohT7btgPbAvYoxGmJ95W2c4QmG9",
+      "slot": 478594274,
+      "utc": "2026-12-07T12:54:51+00:00",
+      "err": null,
+      "fee_payer": "4aky1VxQ92ToCKvFtQhj7XbjKH4okmcHHNHDx4RriVgz",
+      "signers": [
+        "4aky1VxQ92ToCKvFtQhj7XbjKH4okmcHHNHDx4RriVgz",
+        "HqiVhrtWBMJj5MvHmCRCSQERJLpkNvY3oDaJgsUCYWDN"
+      ],
+      "fee_lamports": 13332,
+      "explorer": "https://solscan.io/tx/2Y37x1J3fXnkzKjaviXo3LrcjDfmhHEEkeri6A7Hhz2XuGGr9oWDUampUUzMxohT7btgPbAvYoxGmJ95W2c4QmG9",
+      "loader_messages": [
+        "Upgraded program LanMV9sAd7wArD4vJFi2qDdfnVhFxYSUg6eADduJ3uj"
+      ]
+    }
+  ],
+  "additional_migration_after_august_2026": {
+    "signature": "5BvJbZ2g72pDA9YvaEyHcZmJ6vasHRMp267ZMGCauVUeH3vaQSZqciXr9EqvGL5BybQxHQV9GbFBD5Kvf37RE1Z4",
+    "slot": 455772665,
+    "utc": "2026-10-11T19:51:00+00:00",
+    "err": null,
+    "fee_payer": "RAYpQbFNq9i3mu6cKpTKKRwwHFDeK5AuZz8xvxUrCgw",
+    "signers": [
+      "RAYpQbFNq9i3mu6cKpTKKRwwHFDeK5AuZz8xvxUrCgw",
+      "EvWSceEqvZgSWBLKMoBrrxnwbFjispjj5jSFpTpdWace"
+    ],
+    "fee_lamports": 60001,
+    "explorer": "https://solscan.io/tx/5BvJbZ2g72pDA9YvaEyHcZmJ6vasHRMp267ZMGCauVUeH3vaQSZqciXr9EqvGL5BybQxHQV9GbFBD5Kvf37RE1Z4",
+    "instruction_accounts": [
+      "RAYpQbFNq9i3mu6cKpTKKRwwHFDeK5AuZz8xvxUrCgw",
+      "9JMeXEWsyHskF4UbfLFx6smLY95SQc2JtHY2vTrDbonk",
+      "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "82NMHVCKwehXgbXMyzL41mvv3sdkypaMCtTxvJ4CtTzm",
+      "CPMMoo8L3F4NbTegBCKVNunggL7H1ZpdTHKxQB5qKP1C",
+      "GY8zdC7SK5mavmKnDEAxkZ6y3L7nJgQzULpMhLYWNMJ9",
+      "GpMZbSM2GgvTKHJirzeGfMFoaZ8UR2X7F4v8vHTvxFbL",
+      "6V1m18LyDuC4cbYqREVL1ZbnaJWRwH5hQxwsUQ69z5pb",
+      "GdYw35DpDkpYgbE72KS1kMEigjwVWE3TiC71r5MJyiL1",
+      "Ffoc9NM2u7qS2gq6wrdLMA6YFrhNUbUTabL9uGqwotyX",
+      "CRRS5ieQmBrZjWhcj99JuGrT5tyuWDaGAXLXLFjbAtjQ",
+      "DNXgeM9EiiaAbaWvwjHj9fQQLAX5ZsfHyvmYUNRAdNC8",
+      "ENC1pTAdsmg8RoRodDmzMQASF7qMMMrqbi7QGmpnXQG3",
+      "LockrWmn6K5twhz3y9w1dQERbmgSaRkfnTeTKbpofwE",
+      "3f7GcQFG397GAaEnv51zR6tsTVihYRydnydDD1cXekxH",
+      "728WfiWV4UEtCdgbu95ytGvp5jm83cyXchQxrWVDGWVF",
+      "WLHv2UAZm6z4KyaaELi5pjdbJh6RESMva1Rnn8pJVVh",
+      "7x3AMtZGhYqE1aXUwgEZFGsa5qibR6PnW1X9PWjPQnn2",
+      "7G6Gg6rCnaegAhPBdZnRKCkzDWB6K6j4vmhtivSJhVtA",
+      "HHE5rxJXtSW9yWX4xN6qVPhXWQAmA8JfkGy6HTHcB1Vf",
+      "9BQMxB8h4yjGFC7BS87GjA22Bq18WhkibkPTecHYLgm3",
+      "3odqdkZkYJ13fnM5ygvKGfST4mWuP5U5BLJCRtxRMFBz",
+      "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+      "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+      "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+      "11111111111111111111111111111111",
+      "SysvarRent111111111111111111111111111111111",
+      "metaqbxxUerdq28cj1RbAWkYQm3ybzjb6a8bt518x1s",
+      "F8b4Rd7dNzCKW7vJL1GjVNCnTNKUv3un5mmUYUUDcKuP",
+      "EvWSceEqvZgSWBLKMoBrrxnwbFjispjj5jSFpTpdWace",
+      "4YDMyehSa9yEk71WFoAbw74MPr97SoDN6qD2P2Y9W5zC",
+      "4eU6iB2XjhQoaEPoYdZgwLP67exR2y3WVBXPwsBthrRf",
+      "GyEtNcUYk3LtugMP93aWXGDFDQsYk6LK1So13xZeDrq5",
+      "A3DFKhFnZBV1P7Yjodr93NMyWGChAvYECubPD9vCWSb1",
+      "7NrevmQXcRTRGsgruwTCwWkn9qwA29rXcMwfenWunHP",
+      "F8b4Rd7dNzCKW7vJL1GjVNCnTNKUv3un5mmUYUUDcKuP",
+      "6nRbHmSYNx6JiDjDPb6SDa7z4ddSdNAs3iBxxj9KCoF",
+      "8iUVheoND6WM7ixqDzHtd4uPWLqKDCYHcwQN7cCo2948"
+    ],
+    "logs": [
+      "Program log: Instruction: MigrateToCpswap",
+      "Program log: Instruction: InitializeWithPermission",
+      "Program log: lock platform liquidity",
+      "Program log: Instruction: LockCpLiquidity",
+      "Program log: burn liquidity"
+    ]
+  }
 }

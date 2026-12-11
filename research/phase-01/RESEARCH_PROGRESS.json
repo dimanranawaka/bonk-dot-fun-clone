@@ -7,7 +7,10 @@
     "Pinned public SDK, program IDLs, CPMM, documentation, client build and API configurations",
     "Located June and August 2025 operator reward statements",
     "Decoded mainnet program and ProgramData headers, four client-linked platform accounts, sample launches and reward accounts",
-    "Matched the BUNKS operator-side transaction to the community-published reward wallet"
+    "Matched the BUNKS operator-side transaction to the community-published reward wallet",
+    "Decoded 13 branded launches, three external LaunchLab controls and four platform configurations.",
+    "Matched the dated December IDL to the deployed program and catalogued all 29 entries.",
+    "Recorded 30 verified loader events and two platform registration receipts."
   ],
   "sources_examined": "SOURCE_REGISTRY.json",
   "confirmed_discoveries": [
@@ -21,9 +24,8 @@
     "Direct X page unavailable in web reader. Retrieved public posts by status ID using a syndication mirror."
   ],
   "next_steps": [
-    "Cross-match the signing authority against candidate payment histories",
-    "Reconcile fee eras, indexers and architectural options",
-    "Verify all required deliverables and publish final research checkpoint"
+    "Publish case evidence, comparative indexer findings, fee flows and architecture options.",
+    "Validate the full deliverable set and synchronize main."
   ],
   "architecture_decision": null
 }

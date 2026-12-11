@@ -10,3 +10,8 @@
 
 - Captured finalized accounts, dated program upgrades and launch signatures. Identified a fourth client-linked platform outside the three named entries in the platform API.
 - Matched the BUNKS community’s published beneficiary to its on-chain assignment and retained the historical deployment separately.
+
+### LaunchLab and platform investigation
+
+- Added the deployed-program catalogue, historical interfaces, registration receipts and four decoded platform configurations.
+- Documented the public application and SDK boundaries, including the separate rewards program.
