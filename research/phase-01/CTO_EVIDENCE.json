@@ -1,0 +1,83 @@
+{
+  "accessed_date": "2026-12-12",
+  "reward_program": "BR336QJpcFE9a5DEnMSmjG3kNPzto4fyp32xdjZFAVTx",
+  "finalized_delegate_filter": {
+    "context_slot": 480360343,
+    "data_size": 266,
+    "discriminator_byte": 1,
+    "option_byte_at_137": 1,
+    "count": 507
+  },
+  "anchor_case": {
+    "id": "bunks",
+    "deployment": {
+      "signature": "46MkCE5kxZxAJWiDGoDiLaCQsVGeuAWnaY7djmmvnToH7XTA8WToEbvaHPiHkEB9bZfQgxf3891HQy29vzQrBzw4",
+      "slot": 355588932,
+      "utc": "2025-07-25T06:18:55+00:00",
+      "err": null,
+      "version": 0,
+      "fee_payer": "9MRo1TPWvYVPKGjPNDgcoKnoHVi1zxo4DLkGTM2fM3we",
+      "signers": [
+        "9MRo1TPWvYVPKGjPNDgcoKnoHVi1zxo4DLkGTM2fM3we",
+        "67Gcb2zHQZKAv7kLXhNkDQRvP6MYW6MZRAcahKjybonk"
+      ],
+      "fee_lamports": 160000,
+      "launch_instruction": "afaf6d1f0d989bed",
+      "instruction_payer": "9MRo1TPWvYVPKGjPNDgcoKnoHVi1zxo4DLkGTM2fM3we",
+      "creator": "9MRo1TPWvYVPKGjPNDgcoKnoHVi1zxo4DLkGTM2fM3we",
+      "global_config": "6s1xP3hpbAfFoNtUNF8mfHsjr2Bd97JxFJRWLbL6aHuX",
+      "platform": "FfYek5vEz23cMkWsdJwG2oa6EphsvXSHrGpdALN4g6W1",
+      "pool": "vkuVHowYMjoptHXkCBUfWgLXiVUGWwz2X7FRonhQ9Qz",
+      "mint": "67Gcb2zHQZKAv7kLXhNkDQRvP6MYW6MZRAcahKjybonk",
+      "quote_mint": "So11111111111111111111111111111111111111112",
+      "invoked_programs": [
+        "11111111111111111111111111111111",
+        "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+        "ComputeBudget111111111111111111111111111111",
+        "LanMV9sAd7wArD4vJFi2qDdfnVhFxYSUg6eADduJ3uj",
+        "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "metaqbxxUerdq28cj1RbAWkYQm3ybzjb6a8bt518x1s"
+      ],
+      "explorer": "https://solscan.io/tx/46MkCE5kxZxAJWiDGoDiLaCQsVGeuAWnaY7djmmvnToH7XTA8WToEbvaHPiHkEB9bZfQgxf3891HQy29vzQrBzw4"
+    },
+    "delegate_assignment": {
+      "signature": "HYT2uErMx9QMyHJaC2bkWMPCsTTBxXhwkWVRrGAbL8MgAwTPWTouCw4UgU8wQFSQRUUQt5UFh4FvSTheZSyVh2u",
+      "slot": 356326745,
+      "utc": "2025-07-28T16:00:28+00:00",
+      "err": null,
+      "version": "legacy",
+      "fee_payer": "3peVWiJedDuGuQiqsTraPcaUrJwGnPNCVbqvAe5DeVeu",
+      "signers": [
+        "3peVWiJedDuGuQiqsTraPcaUrJwGnPNCVbqvAe5DeVeu"
+      ],
+      "fee_lamports": 5000,
+      "instruction_hex": "01",
+      "accounts": [
+        "3peVWiJedDuGuQiqsTraPcaUrJwGnPNCVbqvAe5DeVeu",
+        "vkuVHowYMjoptHXkCBUfWgLXiVUGWwz2X7FRonhQ9Qz",
+        "JB3LuuMbnV5t3LK8kWaJJEyfiWNhpjyTrHXbzh8hGxCT",
+        "9WwTWjimpoo3tioNVkcHowNnqxmJrqpJPKgKdbUVDYpQ",
+        "11111111111111111111111111111111",
+        "8yL85StAwGgYExYo2jbBk9sUwEhhUNGyC21yxrs9g6Zv"
+      ]
+    },
+    "final_reward_state": {
+      "address": "9WwTWjimpoo3tioNVkcHowNnqxmJrqpJPKgKdbUVDYpQ",
+      "platform": "FfYek5vEz23cMkWsdJwG2oa6EphsvXSHrGpdALN4g6W1",
+      "cp_pool": "JB3LuuMbnV5t3LK8kWaJJEyfiWNhpjyTrHXbzh8hGxCT",
+      "mint_a": "So11111111111111111111111111111111111111112",
+      "mint_b": "67Gcb2zHQZKAv7kLXhNkDQRvP6MYW6MZRAcahKjybonk",
+      "delegate": "8yL85StAwGgYExYo2jbBk9sUwEhhUNGyC21yxrs9g6Zv",
+      "created": 1753426939,
+      "updated": 1767459840,
+      "claimed_a": 9419546919,
+      "claimed_b": 8554557109272,
+      "total_sol_claimed_raw": 18849257387,
+      "mint": "67Gcb2zHQZKAv7kLXhNkDQRvP6MYW6MZRAcahKjybonk"
+    },
+    "community_approval_notice": "https://x.com/SolBunks/status/1950478338297880984",
+    "community_contact_notice": "https://x.com/SolBunks/status/1948997779340050444",
+    "evidence_class": "SUPPORTED BY TRANSACTION EVIDENCE"
+  },
+  "notes": "Delegate filter totals describe an account layout. A positive result alone does not establish a takeover."
+}

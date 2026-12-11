@@ -5,3 +5,8 @@
 - Connected the empty workspace to the project GitHub repository on main.
 - Pinned Raydium's SDK, demo, IDL, CPMM and documentation. Recorded the BONKfun client fingerprint and the three entries named letsbonk.fun in Raydium's public platform list.
 - Located the June and August 2025 reward statements and opened an investigation into how the later policies map to actual payouts.
+
+## 2026-12-12 — Mainnet and CTO evidence
+
+- Captured finalized accounts, dated program upgrades and launch signatures. Identified a fourth client-linked platform outside the three named entries in the platform API.
+- Matched the BUNKS community’s published beneficiary to its on-chain assignment and retained the historical deployment separately.

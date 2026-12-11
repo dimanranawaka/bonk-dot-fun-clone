@@ -3,3 +3,5 @@
 Independent investigation of the Solana launchpad, its Community Takeover (CTO) process and the relationship between execution, creator identity and fee rights. Research date 2026-12-12 (Asia/Colombo).
 
 The [research progress register](research/phase-01/RESEARCH_PROGRESS.json) records the evidence gathered and the open questions. The [source registry](research/phase-01/SOURCE_REGISTRY.json) pins the sources used. This repository is in Phase 1, a public, read-only investigation. Proceeding to Phase 2 requires the project owner's approval.
+
+The [finalized account and transaction evidence](research/phase-01/ONCHAIN_EVIDENCE.json) and [CTO case evidence](research/phase-01/CTO_EVIDENCE.json) include the BUNKS delegation and its matching public wallet.
