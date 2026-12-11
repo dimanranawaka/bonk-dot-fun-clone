@@ -1,0 +1,7 @@
+# Changelog
+
+## 2026-12-12 — Phase 1 evidence baseline
+
+- Connected the empty workspace to the project GitHub repository on main.
+- Pinned Raydium's SDK, demo, IDL, CPMM and documentation. Recorded the BONKfun client fingerprint and the three entries named letsbonk.fun in Raydium's public platform list.
+- Located the June and August 2025 reward statements and opened an investigation into how the later policies map to actual payouts.

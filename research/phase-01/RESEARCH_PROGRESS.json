@@ -1,0 +1,25 @@
+{
+  "as_of": "2026-12-12",
+  "phase": 1,
+  "status": "in_progress",
+  "completed": [
+    "Connected empty origin and verified main",
+    "Pinned public SDK, program IDLs, CPMM, documentation, client build and API configurations",
+    "Located June and August 2025 operator reward statements"
+  ],
+  "sources_examined": "SOURCE_REGISTRY.json",
+  "confirmed_discoveries": [
+    "Public listing includes three entries named letsbonk.fun",
+    "BONKfun client includes BONK-branded services and Raydium services",
+    "August 2025 announcement distinguishes creator and CTO team rewards"
+  ],
+  "unsuccessful_attempts": [
+    "Direct X page unavailable in web reader. Retrieved public posts by status ID using a syndication mirror."
+  ],
+  "next_steps": [
+    "Inspect the public rewards UI and seek named CTO records",
+    "Decode mainnet accounts, original deployments and migration histories",
+    "Compare third-party displays and complete the deliverables"
+  ],
+  "architecture_decision": null
+}
