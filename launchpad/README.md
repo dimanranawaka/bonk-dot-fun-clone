@@ -16,7 +16,7 @@ npm start
 
 Open [Relay on this computer](http://127.0.0.1:4173/) in the browser with your wallet extension. The server binds to loopback. If it is already running, just open the link.
 
-1. Enter a new name, symbol and public metadata JSON link. The form starts empty. The on-chain limits used here are 32, 10 and 200 UTF-8 bytes respectively.
+1. Enter a new name and symbol. Choose **Upload image & metadata** to create a public JSON link, or paste your own. The form starts empty. The limits used here are 32, 10 and 200 UTF-8 bytes for the name, symbol and URI respectively.
 2. Connect **Wallet A** and enter **Wallet B**. Use a distinct Solana public address. Verify every character. Off-curve addresses require control through their program. The interface accepts unused addresses and ordinary empty-data system accounts.
 3. Select **Review launch**. This creates an unsigned preview with a fresh mint. Check A, B, mint, metadata, fees and estimated SOL debit. Refreshing the review generates a different mint.
 4. To proceed, confirm the details and choose **Launch on mainnet**. Check the wallet request before approving. Approval can spend real SOL and create a permanent public token. A failed transaction can still cost a network fee.
@@ -26,8 +26,10 @@ Open [Relay on this computer](http://127.0.0.1:4173/) in the browser with your w
 
 Use your own public HTTPS or IPFS link. Relay checks the link format. Open the link yourself to verify its contents, availability and artwork before approving. The URI is public on-chain. Use a permanent host and keep credentials and temporary sharing links out of it.
 
-- **Create metadata** exports `metadata.json` using the form name, symbol, description and a public image URL. Host this file and paste its link into the form.
-- For optional direct uploads, provide `LAUNCHPAD_PINATA_JWT` through the server process environment and restart. The [Pinata upload API](https://docs.pinata.cloud/files/uploading-files) receives the image and JSON only after separate publication consent. Each upload is public and uses storage. A successful image upload may remain public if JSON upload fails or you cancel the launch.
+- **Pinata setup** — The local server reads `PINATA_JWT` or `LAUNCHPAD_PINATA_JWT` from its process environment, then `launchpad/.env.local`, then the repository root `.env.local`. The first configured value wins. Use an ignored local file and refresh the page after editing it. The browser receives only an upload availability flag. Keep the JWT out of the form and Git.
+- **Upload image & metadata** — Choose or drop a PNG, JPEG or WebP file up to 3 MB, check the preview, enter a description and confirm publication. Select **Publish image & metadata**. The [Pinata upload API](https://docs.pinata.cloud/files/uploading-files) stores the original file publicly and then the JSON with its public image link. Remove sensitive embedded details from your image first. This uses Pinata storage independently of any token launch. If JSON publication fails, the image can remain public.
+- **Review** — Relay fills the metadata URI and shows links to the image and JSON. Check both. Changing the token name or symbol clears the generated URI so you can publish a matching version. Existing public versions remain on IPFS.
+- **Export JSON** — Select this tab or use **Create metadata** when Pinata is unavailable. Supply an existing public image URL, download `metadata.json`, host it and paste its public link into the form.
 - The server reads `LAUNCHPAD_RPC_URL` from its process environment if you supply a dedicated HTTPS mainnet endpoint. The default is Solana's public mainnet endpoint. The selected RPC sees the proposed public transaction during simulation. Keep all credentials outside the project.
 
 ## What gets created
@@ -52,4 +54,4 @@ On December 12, 2026 the live curve rates were 1.25% platform, 0.25% protocol an
 - A verified receipt requires a successful finalized transaction, the expected initialization accounts and the matching LaunchLab pool. RPC outages or unavailable historical state can prevent verification.
 - An unsigned mainnet browser preview at slot `480586054` estimated 0.0153906 SOL in total including 0.000014 SOL in network and priority fees. No real wallet approval, broadcast, paid launch or live IPFS upload was performed during development.
 
-Run `npm test` for offline encoding, role and receipt checks. With the app running, `npm run check:ui` uses installed Chrome in a clean profile for read-only interface checks. Neither command signs or submits transactions.
+Run `npm test` for offline checks of encoding, roles, receipts, configuration and Pinata requests. With the app running, `npm run check:ui` uses installed Chrome in a clean profile. When uploads are enabled, it intercepts the publish request locally to test the file picker, drag and drop, consent, preview and automatic URI entry. Neither command uploads files to Pinata, signs or submits transactions.

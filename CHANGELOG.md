@@ -60,3 +60,9 @@
 - Added [Relay](launchpad/README.md), a loopback application that lets A pay and approve a new LaunchLab token with B as its nonsigning creator. The current SOL route selects CPMM migration without an initial buy.
 - Added a blank metadata form, JSON export, optional Pinata publishing, mainnet cost review and a local receipt history with finalized transaction and pool checks.
 - Verified the A/B split with unsigned mainnet simulations, checked the browser interface and tested transaction encoding and receipt rejection. No launch was broadcast and no SOL was spent. The CTO reward investigation remains open.
+
+## 2026-12-12 — Pinata image and metadata publishing
+
+- Enabled direct uploads from Relay through the local server using the ignored `.env.local` configuration. Kept all credentials out of the browser.
+- Added image selection and drag and drop, preview, a description, public upload confirmation, links to both IPFS files and automatic metadata URI entry. Preserved JSON export and existing URI support.
+- Tested file handling, consent, upload sequencing and error handling with simulated Pinata responses. No files were published.

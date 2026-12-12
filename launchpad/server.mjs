@@ -1,12 +1,12 @@
 import { createServer } from 'node:http'
 import { readFile } from 'node:fs/promises'
 import { Buffer } from 'node:buffer'
+import { PinataError, pinataToken, publishMetadata } from './pinata.mjs'
 
 const port = Number(process.env.PORT || 4173)
 const hosts = new Set(['127.0.0.1:' + port, 'localhost:' + port])
 const endpoint = process.env.LAUNCHPAD_RPC_URL || 'https://api.mainnet-beta.solana.com'
 if (new URL(endpoint).protocol !== 'https:') throw Error('Use an HTTPS mainnet RPC endpoint.')
-const pinata = process.env.LAUNCHPAD_PINATA_JWT
 const methods = new Set(['getGenesisHash','getLatestBlockhash','getBlockHeight','getFeeForMessage',
   'getMultipleAccounts','getAccountInfo','simulateTransaction','getSignatureStatuses',
   'getSignaturesForAddress','getTransaction'])
@@ -48,34 +48,9 @@ async function rpc(req) {
   return {result:reply.result}
 }
 
-async function pin(file) {
-  const form = new FormData()
-  form.append('file',file)
-  form.append('network','public')
-  const response = await fetch('https://uploads.pinata.cloud/v3/files',{
-    method:'POST', headers:{Authorization:'Bearer ' + pinata}, body:form,redirect:'error',signal:AbortSignal.timeout(45000)
-  })
-  ensure(response.ok, 'IPFS publication failed. Check Pinata permissions or use a hosted metadata link.')
-  const cid = (await response.json()).data?.cid
-  ensure(typeof cid === 'string' && /^[a-zA-Z0-9]{40,110}$/.test(cid), 'Pinata did not return a valid CID.')
-  return 'https://ipfs.io/ipfs/' + cid
-}
-
 async function publish(req) {
-  ensure(pinata, 'No Pinata credential is configured on this computer.')
-  const {image,name,symbol,description,confirm} = await body(req, 4_300_000)
-  ensure(confirm === true && typeof image === 'string' && typeof name === 'string' && name.trim() &&
-    Buffer.byteLength(name) <= 32 && typeof symbol === 'string' && symbol.trim() && Buffer.byteLength(symbol) <= 10 &&
-    typeof description === 'string' && description.length <= 500,'Check the image and token details.')
-  const buf = Buffer.from(image,'base64')
-  const format = buf.subarray(0,8).toString('hex')==='89504e470d0a1a0a' ? 'png'
-    : buf.subarray(0,3).toString('hex')==='ffd8ff' ? 'jpeg'
-    : buf.toString('ascii',0,4)==='RIFF' && buf.toString('ascii',8,12)==='WEBP' ? 'webp' : null
-  ensure(format && buf.length <= 3*1024*1024, 'Choose a PNG, JPEG or WebP image up to 3 MB.')
-  const imageUrl = await pin(new File([buf], 'image.'+format,{type:'image/'+format}))
-  const json = JSON.stringify({name,symbol,description,image:imageUrl})
-  const uri = await pin(new File([json],'metadata.json',{type:'application/json'}))
-  return {uri,image:imageUrl}
+  const token = await pinataToken()
+  return publishMetadata(await body(req,4_300_000),token)
 }
 
 const server = createServer(async (req,res) => {
@@ -97,7 +72,7 @@ const server = createServer(async (req,res) => {
       if (req.url==='/api/rpc') return json(200,await rpc(req))
       if (req.url==='/api/publish') return json(200,await publish(req))
     }
-    if (req.method==='GET' && req.url==='/api/features') return json(200,{upload:Boolean(pinata)})
+    if (req.method==='GET' && req.url==='/api/features') return json(200,{upload:Boolean(await pinataToken())})
     const filename = req.url==='/' ? 'index.html' : req.url.slice(1)
     if (req.method!=='GET' || !/^[a-z0-9._-]+\.(js|css|html|woff2|txt)$/i.test(filename)) return json(404,{error:'Not found.'})
     const file = await readFile(new URL('dist/'+filename,import.meta.url))
@@ -105,7 +80,7 @@ const server = createServer(async (req,res) => {
     res.end(file)
   } catch (error) {
     if (error.code==='ENOENT') return json(404,{error:'Not found.'})
-    if (error instanceof RequestError) return json(400,{error:error.message})
+    if (error instanceof RequestError || error instanceof PinataError) return json(400,{error:error.message})
     json(502,{error:'Network request failed. Check the connection and retry.'})
   }
 })

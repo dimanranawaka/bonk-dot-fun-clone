@@ -14,7 +14,7 @@
     "build": "tsc --noEmit && node build.mjs",
     "start": "npm run build && node server.mjs",
     "serve": "node server.mjs",
-    "test": "node --test test/*.test.ts",
+    "test": "node --test test/*.test.ts test/*.test.mjs",
     "check:ui": "node test/interface.mjs"
   },
   "dependencies": {

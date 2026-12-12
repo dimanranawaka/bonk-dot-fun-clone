@@ -5,14 +5,15 @@ import { PublicKey } from '@solana/web3.js'
 import '@fontsource-variable/manrope/index.css'
 import '@fontsource-variable/space-grotesk/index.css'
 import './style.css'
-import { PLATFORM, bytes, publicWallet, validateToken } from './protocol.ts'
+import { PLATFORM, publicWallet, validateToken } from './protocol.ts'
 import { api, preview, readRoute } from './mainnet.ts'
 import type { Review } from './mainnet.ts'
 import { available, watchWallets } from './wallet.ts'
 import type { Choice, Session } from './wallet.ts'
 import { Mark, Orbit } from './Orbit.tsx'
 import { Address, Modal, Notice, Pair, errorText, short } from './shared.tsx'
-import { Metadata } from './Metadata.tsx'
+import { Metadata, TokenFields } from './Metadata.tsx'
+import type { Artwork } from './Metadata.tsx'
 import { LaunchReview } from './Review.tsx'
 import { ReceiptView, receipts, remember, forget } from './ReceiptView.tsx'
 import type { Receipt } from './receipt.ts'
@@ -22,7 +23,7 @@ type Panel = 'wallet'|'metadata'|'help'|'history'|'review'|'receipt'|null
 const percent=(ppm:number)=>(ppm/10000)+'%'
 function App() {
   const [draft,setDraft] = useState(blank)
-  const [image,setImage]=useState('')
+  const [artwork,setArtwork]=useState<Artwork|null>(null)
   const [published,setPublished]=useState(false)
   const [wallet,setWallet]=useState<Session|null>(null)
   const [choices,setChoices]=useState<Choice[]>([])
@@ -86,7 +87,8 @@ function App() {
     }
     const invalidate=published && ['name','symbol'].includes(k)
     setDraft({...draft,...(invalidate?{uri:''}:{}),[k]:v})
-    if(invalidate || k==='uri'){setImage('');setPublished(false)}
+    if(k==='uri')setArtwork(null)
+    if(invalidate || k==='uri')setPublished(false)
     setError(invalidate?'Details changed. Update the public metadata before continuing.':'')
   }
   function openWallet(){
@@ -122,7 +124,7 @@ function App() {
       prompted=true
       item.signature=await wallet.send(tx)
       try{remember(item)}catch{/* The mint is already stored locally. */}
-      setDraft(blank);setImage('');setPublished(false)
+      setDraft(blank);setArtwork(null);setPublished(false)
       openReceipt(item)
     }catch(err){
       if(prompted && (err as {code?:number})?.code===4001){
@@ -130,7 +132,7 @@ function App() {
         setReview(null);setPanel(null);setError('Wallet approval cancelled. Your form is still here.')
       }else if(prompted){
         // The wallet may have broadcast even though we lost the response.
-        setDraft(blank);setImage('');setPublished(false)
+        setDraft(blank);setArtwork(null);setPublished(false)
         openReceipt(item)
       }else{setError(errorText(err))}
     }finally{locked.current=false;setBusy('')}
@@ -166,15 +168,22 @@ function App() {
           <fieldset disabled={!!busy}>
             <section>
               <h2><Coins/>Token details</h2>
-              <div className="fields">
-                <label htmlFor="name">Token name <small className={bytes(name)>32?'warn':''}>{bytes(name)}/32</small>
-                  <input id="name" value={name} onChange={e=>edit('name',e.target.value)} autoComplete="off" placeholder="e.g. Solar Drift" maxLength={32}/></label>
-                <label htmlFor="symbol">Symbol
-                  <span className="symbol"><i>$</i><input id="symbol" value={symbol} onChange={e=>edit('symbol',e.target.value.toUpperCase().replace(/^[\s$]+/,''))} autoComplete="off" placeholder="DRIFT" maxLength={10}/></span></label>
+              <TokenFields name={name} symbol={symbol} edit={edit}/>
+              {allowUpload&&<button type="button" className="upload-entry" aria-label={published?'Edit image & metadata':'Upload image & metadata'} onClick={()=>show('metadata')}>
+                {artwork?<img src={artwork.preview} alt="Token artwork"/>:<ImagePlus/>}
+                <span>{published?'Image & metadata on IPFS':'Upload image & metadata'}
+                  <span>{published?'Edit and publish a new version':'PNG, JPEG or WebP · Up to 3 MB'}</span></span>
+                <ArrowRight/>
+              </button>}
+              <div className="field-top">
+                <label htmlFor="metadata">Metadata URI</label>
+                {published&&artwork?<span className="asset-links">
+                  <a className="accent" href={artwork.publicImage} target="_blank" rel="noreferrer">Image <ArrowUpRight/></a>
+                  <a className="accent" href={uri} target="_blank" rel="noreferrer">JSON <ArrowUpRight/></a>
+                </span>:!allowUpload&&<button type="button" className="accent" onClick={()=>show('metadata')}><ImagePlus/>Create metadata</button>}
               </div>
-              <div className="field-top"><label htmlFor="metadata">Metadata URI</label><button type="button" className="accent" onClick={()=>show('metadata')}><ImagePlus/>Create metadata</button></div>
               <input id="metadata" type="text" autoComplete="off" spellCheck={false} value={uri} placeholder="https://…/metadata.json or ipfs://…" onChange={e=>edit('uri',e.target.value.trim())}/>
-              <p className="hint">{published?'Published to IPFS. Editing the name or symbol clears this link.':'Public JSON with the token name, symbol, description and image.'}</p>
+              <p className="hint">{published?'Published to IPFS. Editing the name or symbol clears this link.':allowUpload?'Filled automatically after publishing, or paste an existing public JSON link.':'Public JSON with the token name, symbol, description and image.'}</p>
             </section>
             <section>
               <h2><WalletCards/>Wallet roles</h2>
@@ -189,7 +198,7 @@ function App() {
         </form>
         <aside>
           <div className="summary card">
-            <div className="artbox"><Orbit image={image} symbol={symbol}/><span className="preview-label">PREVIEW</span></div>
+            <div className="artbox"><Orbit image={artwork?.preview||''} symbol={symbol}/><span className="preview-label">PREVIEW</span></div>
             <div className="summary-inner">
               <div className="token-name"><h2>{name.trim()||'Your token'}</h2><span>${symbol||'SYMBOL'}</span></div>
               <div className="numbers">
@@ -221,8 +230,8 @@ function App() {
           <button className="secondary" onClick={()=>setChoices(available())}>Check again</button></>}
         <Notice message={error}/></>}
     </Modal>}
-    {panel==='metadata'&&<Metadata upload={allowUpload} name={name.trim()} symbol={symbol.trim()} close={()=>show(null)}
-      onReady={(uri,image)=>{setDraft({...draft,uri});setImage(image);setPublished(true);show(null)}}/>}
+    {panel==='metadata'&&<Metadata upload={allowUpload} artwork={artwork} name={name} symbol={symbol} edit={edit} close={()=>show(null)}
+      onReady={(uri,asset)=>{setDraft({...draft,uri});setArtwork(asset);setPublished(true);show(null)}}/>}
     {panel==='review'&&review&&<LaunchReview review={review} busy={!!busy} error={error} close={()=>show(null)} refresh={start} onSend={submit}/>}
     {panel==='history'&&<Modal title="Launches" close={()=>show(null)}>
       <p className="sub">The last 30 wallet submissions on this browser. Reopen a receipt to verify its mainnet status.</p>
@@ -232,7 +241,7 @@ function App() {
     {panel==='receipt'&&selected&&<ReceiptView item={selected} close={()=>show(null)}/>}
     {panel==='help'&&<Modal title="How it works" close={()=>show(null)}>
       <p className="sub">Relay is an independent interface to the letsbonk.fun configuration on Raydium LaunchLab. Launches are real and public.</p>
-      <h3>1. Set your token details</h3><p className="sub">Host your metadata JSON and image publicly. Use permanent links. The metadata URI is written on-chain and cannot be edited here.</p>
+      <h3>1. Set your token details</h3><p className="sub">Publish your image and metadata with Pinata or enter a permanent public JSON link. The metadata URI is written on-chain and cannot be edited here.</p>
       <h3>2. Choose the two wallets</h3><p className="sub">A funds creation. B is the creator at initialization and stays disconnected. This does not set a CTO delegate. The platform controls its fees and incentives. Solscan can label A as creator.</p>
       <h3>3. Review and sign</h3><p className="sub">A new mint key is generated in this tab. After a mainnet simulation, review the cost. The app signs only for the new mint. Your wallet authorizes and broadcasts the launch. No automatic purchase.</p>
       <div className="numbers">

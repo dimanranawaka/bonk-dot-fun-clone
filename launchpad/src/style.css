@@ -51,7 +51,16 @@ input:not([type=checkbox]):focus,textarea:focus {border-color:var(--accent);box-
 input::placeholder,textarea::placeholder {color:#838a98;opacity:1}
 .symbol {display:block;position:relative}
 .symbol i {position:absolute;color:#8e94a1;top:50%;transform:translateY(-50%);left:15px;font-style:normal}
-.symbol input#symbol {padding-left:34px}
+.symbol input:not([type=checkbox]) {padding-left:34px}
+.upload-entry {display:flex;gap:13px;width:100%;min-width:0;margin:0 0 18px;padding:12px 14px;border:1px dashed #6e5042;border-radius:12px;background:#261f1e;text-align:left;font-size:13px}
+.upload-entry:hover,.drop:hover,.drop:focus-within,.drop.dragging {background:#34241e;border-color:var(--accent)}
+.upload-entry>svg:first-child,.upload-entry img {flex:none;width:39px;height:39px;border-radius:9px;object-fit:cover}
+.upload-entry>svg:first-child {padding:9px;background:#482d23;color:#ffa581}
+.upload-entry>span {flex:1;min-width:0}
+.upload-entry>span span {display:block;font-size:11px;font-weight:550;color:#b9adb0;margin-top:2px}
+.upload-entry>svg:last-child,.drop svg {color:#ff986f}
+.asset-links,.asset-links a {display:inline-flex;align-items:center;gap:3px}
+.asset-links {gap:13px}
 .field-top {justify-content:space-between;gap:8px}
 .accent,.fee-note button {color:#ff946d;font-size:12px;gap:6px}
 .accent svg {width:15px;height:15px}
@@ -99,7 +108,7 @@ dialog::backdrop {background:#06070ac7;backdrop-filter:blur(7px)}
 .modal-heading {justify-content:space-between;margin-bottom:15px}
 .icon-btn {color:#abb0bc;width:28px;height:28px;flex-shrink:0}
 .sub,.status {font-size:13px;line-height:1.65;margin:5px 0 14px}
-.status,.notice,.token-mini,.drop {border:1px solid #373c47;padding:12px 14px;background:#1d2129;border-radius:11px;gap:9px}
+.status,.notice,.drop {border:1px solid #373c47;padding:12px 14px;background:#1d2129;border-radius:11px;gap:9px}
 .status.verified {color:#89edbf;background:#1b302a;border-color:#2d5043}
 .status.failed,.notice {background:#40251e66;border-color:#ff86574a;color:#ffc3a5}
 .status svg,.notice svg {flex-shrink:0}
@@ -121,10 +130,13 @@ input[type=checkbox] {accent-color:#ff8052;margin:3px 0 0;width:16px;height:16px
 .switch {display:flex;gap:10px;margin:16px 0}
 .switch button {background:#232731;flex:1;font-size:13px;border-radius:8px;padding:10px}
 .switch .selected {color:#ffab88;background:#402d23}
-.token-mini {font-weight:750;overflow-wrap:anywhere}
-.drop {display:grid;justify-items:center;border-style:dashed}
-.drop img {object-fit:cover;border-radius:10px}
-.drop input[type=file] {height:auto;padding:10px}
+dialog .fields {margin:0}
+dialog fieldset {grid-template-columns:minmax(0,1fr)}
+.drop {position:relative;display:grid;justify-items:center;min-width:0;text-align:center;border-style:dashed;border-color:#655145;padding:18px;cursor:pointer;gap:6px}
+.drop img {object-fit:contain;border-radius:10px}
+.drop span {overflow-wrap:anywhere;max-width:100%}
+.drop .hint {font-weight:500}
+.drop input[type=file] {position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;padding:0;margin:0}
 .empty {display:grid;justify-items:center;gap:12px;padding:20px}
 .spin {animation:rotate 1.2s linear infinite}
 @keyframes rotate{to{transform:rotate(360deg)}}

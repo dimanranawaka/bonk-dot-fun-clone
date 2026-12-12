@@ -2,6 +2,8 @@
 
 **[Open the mainnet launchpad guide](launchpad/README.md)** · To launch a new token, run `npm ci --ignore-scripts` and `npm start` in `launchpad/` with Node 24, then open [Relay](http://127.0.0.1:4173/). Wallet A approves and pays. B is the initial LaunchLab creator without signing. This separately requested app has no CTO reassignment or automatic reward routing. Only a wallet approval can authorize the paid launch.
 
+**[Token images and metadata](launchpad/README.md#metadata)** · Set `PINATA_JWT` in the ignored root `.env.local` and refresh Relay. **Upload image & metadata** publishes both files to IPFS after confirmation and fills the launch form. Public JSON links and manual export also work without Pinata.
+
 **Phase 1 is partially complete.** This repository documents how BONKfun launches tokens on Solana and how creator, payer and community reward roles behave across a takeover. The 12 December 2026 evidence snapshot includes all 19 requested research deliverables. The [executive summary](research/phase-01/PHASE_1_EXECUTIVE_SUMMARY.md) answers all twenty review questions and identifies the critical open mechanisms.
 
 **Phase 1.1** · [Barron before graduation](research/phase-01/PRE_GRADUATION_CTO_BARRON_ANALYSIS.md) verifies a branded launch with separate payer and creator accounts and reconciles all 557 curve trades with the two subsequent fee withdrawals. The 324 BR336 receipts during the launch include BUNKS and no Barron match. A pre-graduation economic CTO remains unverified. Wallet A deploys and executes. Wallet B is a passive beneficiary of redirected rewards.

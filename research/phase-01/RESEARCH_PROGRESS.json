@@ -242,6 +242,12 @@
     "network_and_priority_fee_lamports": 14000,
     "observed_creator_curve_fee_ppm": 0,
     "validation": "Unsigned mainnet simulations, browser review, JSON export and local protocol and receipt checks. No signing, broadcast, paid launch or live metadata publication.",
-    "reward_redirection_verified": false
+    "reward_redirection_verified": false,
+    "metadata_publishing": {
+      "date": "2026-12-12",
+      "provider": "Pinata public IPFS",
+      "features": "Local image selection and preview, explicit publication consent, server-side image and JSON uploads, automatic metadata URI and JSON export.",
+      "validation": "Read-only Pinata authentication succeeded. Automated checks used simulated uploads. No public file upload or mainnet submission."
+    }
   }
 }
