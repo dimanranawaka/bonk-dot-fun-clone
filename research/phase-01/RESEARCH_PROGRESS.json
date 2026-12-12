@@ -23,7 +23,8 @@
     "Expanded all 98 Friendly Takeover USD1 reward transactions, found 64 delegated USD1 credits and measured 120,849 raw USD1 of launch-transaction creator-vault accrual.",
     "Two actual StonkFun Token-2022 launches separate payer A from program-owned creator B; compared finalized pools and divergent Solscan/Raydium creation attribution.",
     "Completed the feature parity matrix, the A/B/C/D architecture assessment, authority review, 20-question summary and owner-review roadmap.",
-    "Verified Barron’s separate payer and creator at initialize, decoded the last pre-launch platform update, and identified the actual AMM V4 migration and LP burn."
+    "Verified Barron’s separate payer and creator at initialize, decoded the last pre-launch platform update, and identified the actual AMM V4 migration and LP burn.",
+    "Reconciled the entire Barron quote vault. Separated a zero-credit legacy creator-vault reference from a different mint and traced independent LP fee receipts."
   ],
   "sources_examined": {
     "register": "SOURCE_REGISTRY.json",
@@ -31,7 +32,7 @@
     "method": "Read-only public HTTP GET, published code/releases, finalized mainnet RPC and public explorer or participant testimony. ProgramData snapshots contain header bytes only."
   },
   "evidence_coverage": {
-    "individual_account_snapshots": 105,
+    "individual_account_snapshots": 111,
     "branded_platform_registrations": 4,
     "verified_loader_receipts": 31,
     "launchlab_idl_december_instruction_entries": 29,
@@ -52,7 +53,10 @@
       "BUNKS": 85,
       "Friendly Takeover USD1": 98
     },
-    "additional_bonkfun_split_payer_launches": 1
+    "additional_bonkfun_split_payer_launches": 1,
+    "barron_successful_curve_receipts": 561,
+    "barron_trade_events": 557,
+    "barron_mint_only_pre_migration_receipts": 6
   },
   "confirmed_discoveries": [
     "Validated four branded platform registrations; the public Raydium list and BONKfun UI each identify three with an intersection of two.",
@@ -179,6 +183,10 @@
       {
         "commit": "19f4c74ce6373f9eadb66ca184d2522ae30e9f54",
         "description": "Deliver Phase 1 research package and document remaining evidence gaps"
+      },
+      {
+        "commit": "2bb557978199b34c10271fabf100dd4875542cc2",
+        "description": "Verify Barron's split LaunchLab initialization, historical platform terms and AMM V4 graduation"
       }
     ],
     "delivery_commit_lookup": "The delivery commit is the Git commit containing this register; compare git rev-parse HEAD with git ls-remote --heads origin main."
@@ -191,7 +199,8 @@
       "SHA-256 and length of all captured account bytes and 507 delegate records",
       "Base58 public key and signature lengths, registered admin/PDA derivation for all four BONKfun platform accounts and seeds for all sampled global configs",
       "Per-case signed assignment, unchanged launch creator, graduated pool, and positive following credit",
-      "Chronological uniqueness of both complete transaction ledgers, raw USD1 balance delta and provider fields for the split-payer case"
+      "Chronological uniqueness of both complete transaction ledgers, raw USD1 balance delta and provider fields for the split-payer case",
+      "Barron. Linked all 557 trade events to both vaults and to each adjacent reserve state. Reconciled both fee collections, LP burn and distinct DAMM V2 position owner."
     ],
     "final_commit_and_push": "Obtain the containing commit hash from Git; the delivery response records a direct local/live-GitHub comparison."
   },
@@ -199,9 +208,13 @@
     "subject": "Barron",
     "mint": "A39FA7hysvEcHDRbN712ZzgMeqZ9YMo4124y8Eq9sy37",
     "pool": "4jHRKc1K6zEym6Vc1meTXyqhtXjXTyQU3ND2duS2xVe4",
-    "status": "genesis_and_migration_verified",
+    "status": "curve_and_secondary_market_reconciled",
     "question": "Q4",
     "report": "PRE_GRADUATION_CTO_BARRON_ANALYSIS.md",
-    "owner_clarification": "Wallet A deploys and executes. Wallet B passively receives redirected reward payments. Historical creator changes and assigning B as creator are outside the goal."
+    "owner_clarification": "Wallet A deploys and executes. Wallet B passively receives redirected reward payments. Historical creator changes and assigning B as creator are outside the goal.",
+    "confirmed_platform_fee_raw": 3630733610,
+    "confirmed_protocol_fee_raw": 907683550,
+    "unexplained_curve_quote_raw": 0,
+    "secondary_market": "2jofv9ZWje2v9vWUdhK1BnUK5PabLHtUhunuF3VwbKwD"
   }
 }

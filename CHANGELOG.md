@@ -44,3 +44,8 @@
 
 - Verified the payer and the distinct nonsigning creator on a letsbonk.fun initialization. Recorded the owner’s Wallet A and passive Wallet B requirements.
 - Reconstructed the pre-launch platform update and verified curve completion, AMM V4 migration and the full LP mint and burn. Preserved the original 51-transaction comparison.
+
+## 2026-12-12 — Phase 1.1 fee reconciliation
+
+- Linked every successful Barron curve receipt and all six extra mint transactions before migration. Matched the two post-migration collections with no unexplained WSOL.
+- Checked both vault derivations and a different mint using the same creator wallet. Traced a separate Meteora pool from the provider’s curve purchase to the LP claim and closure.

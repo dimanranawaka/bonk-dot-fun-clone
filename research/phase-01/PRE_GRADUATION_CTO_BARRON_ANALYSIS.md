@@ -47,3 +47,57 @@ All timestamps are UTC. The takeover report is a lead. The public name of the to
 **CONFIRMED ON-CHAIN.** The trading window from initialization to the last successful buy lasted 585 seconds. Graduation followed six seconds later. Migration signer `RAYzrepoBdjSFg7MZj2vy4XBSv2azKRXC72ztUMZMJB` moved 206,900,000 Barron and 85.000000159 WSOL into the AMM. It minted and burned all 4,193,625,119,827 issued LP units in the same transaction. [LP mint](https://solscan.io/account/A7DAbVX1EshtQhpefHPJoRoVdnaWzscutphMJwZ258Ve) supply was zero at slot 480561787. The migration establishes no creator-owned LP or Fee Key. The pool’s `open_time` of zero is not a graduation timestamp.
 
 [On-chain register](ONCHAIN_EVIDENCE.json) · [Sources and revisions](SOURCE_REGISTRY.json) · [Q4 and Q7](UNRESOLVED_QUESTIONS.md)
+
+## 4. Where every unit of the curve fees went
+
+**CONFIRMED ON-CHAIN.** The curve history returned 838 signatures through the capture. Of these, 277 failed and 561 succeeded. Every success was expanded through inner instructions. They comprise initialization, 557 trades, migration and two later fee collections. The trades consist of 384 exact-input buys, two exact-output buys and 171 exact-input sells. The 556 earlier trades end in status 0. The last trade ends in status 1. Of the two successful trades in slot 355812842, only transaction index 1400 completes the curve.
+
+| Quote flow | WSOL | Verification |
+|---|---:|---|
+| Buyers paid into the curve | +225.445716311 | Sum of 386 inputs |
+| Sellers received from the curve | −135.907298992 | Sum of 171 outputs |
+| Balance at completion | 89.538417319 | [Quote vault](https://solscan.io/account/FpkGoGpV3SBvcgtEpu3WdjtBDQKqAKyiiJn5qV3gMp47) before migration |
+| Sent to V4 at migration | −85.000000159 | The actual transfer exceeds the target by 159 raw units |
+| Accrued fees remaining | **4.538417160** | Quote vault after migration |
+| Platform claim, 27 July 2025 17:57:12 | −3.630733610 | [ClaimPlatformFee](https://solscan.io/tx/4kfpjo5YjZb8bwnBwyscVTmHRQjB4s7LTMTR6XVXFwpc9sK7KPe6SHvXDFCdGgEWwkLKuhzczScFWe8m6VX3Go4d), slot 356127988 |
+| Protocol claim, 2 February 2026 14:08:21 | −0.907683550 | [CollectFee](https://solscan.io/tx/eikGycnPitp4S9FAqztD7DZrGG4ubTsGbjvtqbrcwvGrR6LBqBPZtAhkzvTVRZNJiRoM3RgyPHWge32hUAGjoWX), slot 397580444 |
+| Remaining WSOL | **0.000000000** | No residual balance or unexplained outflow |
+
+The platform claim credited token account `GqTbm2b7vdNwsysKAeEqUusrySDAwdZtSj1vZ4xzxqie` owned by `YvWXoyyRpD5fPVZHZV6SY8NS1nuTFmyewxudD3mwuE3`. Its balance moved from 6,610,412,407,871 to 6,614,043,141,481 raw WSOL units. The protocol claim credited `GMviEs83DCLtuYeKg3jsoWnmvisAK3cyanoQiHntFdk8` owned by `rayvTLcCMDs7P5tgpuoNA6ZYeLERegeCphdqLSgdKms`. Only the transfer from Barron's quote vault under outer index 3 belongs here. The protocol transaction includes other pools.
+
+**SUPPORTED BY TRANSACTION EVIDENCE.** Each fee total equals the sum of its 557 trade-event entries. The quote reserve, token vaults and actual transfers balance in order after every trade. Neither launch wallet appears in any of these 557 transactions. No successful transaction on this curve changes the creator or pays a separate reward wallet. The two later collections settle protocol and platform fees. A subsequent discretionary transfer from a pooled treasury would require independent attribution. Two later `CollectExcessLamports` receipts touched only the quote vault among the curve accounts, with zero WSOL before and after.
+
+### The creator vault reference 13 seconds before curve completion
+
+**CONFIRMED BY SDK SOURCE.** The [July derivation](https://github.com/raydium-io/raydium-sdk-V2/blob/4e4699ee9161e615ae5a1a557329a9fbd39d8a71/src/raydium/launchpad/pda.ts#L58-L73) uses creator and quote mint as seeds. A second launch with the same creator and quote can share this address. The [later SDK](https://github.com/raydium-io/raydium-sdk-V2/blob/e7e5cabe9e3befbb80f96bb36f0a54f445dba029/src/raydium/launchpad/pda.ts) adds a prefix. Testing only that newer address would miss the most relevant receipt.
+
+**CONFIRMED ON-CHAIN.** A [0.02 WSOL buy at 07:06:47](https://solscan.io/tx/4fxbH8KqdqkM1vVUmJptvKwUrjrSCb5svEp4zhMesRPtDaz6YBoKBUkzEq9B18a8mbnsAGzPdzfiMBbcAyRQK8dW), slot 355812809, was the sole successful curve trade including the two extra vault addresses. Its 18 LaunchLab accounts include the legacy creator vault `GYSwnSYL6BQs6jEkJCyHtR5ZpDZmXXdDGaG18pjMHmPS` and legacy platform vault `AMWjewk8jvQkqyrUv5cowmbQdoS2ChbJopXXPtVqKtch`. Neither had a funded account before or after. The creator address had no SPL balance entry and no token transfer. All 20,000,000 raw WSOL entered the curve quote vault. The event recorded 50,000 protocol and 200,000 platform units and status 0. Supplying an account meta establishes no payment.
+
+A positive control rules out a misleading attribution. The same two launch keys initialized [a different token on 28 July](https://solscan.io/tx/2ZM4h4Pb1oEg6zXywQrt9GeYwruoWKA4w4JnCeaQFU8DVe2N1NTk1z8tpG9ibcPLNfECA9wwn14PZU7QHU7Yxx29), `ik8Fj36mCuHBFpdnEpThi3LjYhAur5iUgzNLxtuCcgo`. On 30 September its pool funded the shared vault in [two](https://solscan.io/tx/3JXWmSuwu9H4E8QXS88LKcGQZgvLYf5DJSyjU3mTgVTxcXRKAFXyekPm195URSWD1yo9N3qqnc2kwBivi75BDNA8) [trades](https://solscan.io/tx/2GMF2rHmvBjejndoJK2toeaKyBqjTsnDyMd7ELCeU4VHqyJCG4rGkteepujhskriVNBBcBHSG6K19scMnZAK4PYv), from 0 to 495,000 and then 983,565 raw WSOL. Neither transaction references Barron. The later vault snapshot contains 983,565 units. No part of that observed balance needs to be attributed to Barron.
+
+## 5. A second pool existed while the curve was open
+
+**CONFIRMED ON-CHAIN.** The mint had 840 signatures before migration. Six successful transactions referenced the mint outside the curve history, including a burn, two transfers, a market setup by the migration signer, and two transactions on [a Meteora DAMM V2 pool](https://solscan.io/account/2jofv9ZWje2v9vWUdhK1BnUK5PabLHtUhunuF3VwbKwD). This smaller market is important because it generated an observable fee for a third party.
+
+| 26 July 2025 | Independent liquidity position |
+|---|---|
+| 07:06:02 | [A buyer](https://solscan.io/tx/5ebkShWfcPkH9SHiNSN84QDYjMZvA7A1xQ1fsg2THRkR8DMipeVpdPXyZmEASbnMGk31Nx2nKbT1nMmWPbGXnJSn), `GXkmAthsgyzANcE9xEe7YyMJKsic67Ldao4BMpoNAnu7`, paid 0.025 WSOL on the curve and received 78,361.524172 Barron. |
+| 07:06:21 | [The same signer opened the pool](https://solscan.io/tx/tP6Hk9phJ8s8LWWAhWpFFk4gzzsMUe77uDN9amv5KJfPZ1jnw2MkgG79T2qq6aJNWAXJny3ooSf2WJkrAbqzvCu), depositing exactly those tokens and 0.025058762 WSOL. It received the position NFT. The surrounding LaunchLab trades still show status 0. |
+| 07:07:05 | [A routed trade](https://solscan.io/tx/3LQeTiCq4e83EJ64nj6qWLMvAX1PUXYSo3e2ABVL3jWsVgepYfVQaG48oa65jUUg9AdDPxghPdAo9agTmR9Bb7rg) entered Meteora after the curve closed and one second before V4 migration. The swap event reports 99,900,000 raw WSOL in, 39,960,000 LP fee, 9,990,000 protocol fee and zero referral and partner fees. The router separately transferred 100,000 raw WSOL. |
+| 07:47:32 | [The position owner claimed and closed](https://solscan.io/tx/3Up26Z8BftLUiKg1fsuUmUQy6ArZUaJfjwu3rUjLbuSEG8oLfYGdLjCKsoyhDMi1cmABg73ujxDGoPvFDSQxxKg1). `ClaimPositionFee` transferred 0.083361216 WSOL to that owner's account. `RemoveAllLiquidity` separately returned 47,583.370948 Barron and 0.041267416 WSOL. `ClosePosition` burned the NFT. |
+
+**SUPPORTED BY TRANSACTION EVIDENCE.** The position account, its NFT mint and token account each returned just the opening and closing receipts. The owner signed the claim. This is a payment to a liquidity provider who bought tokens and funded an independent pool. Neither launch wallet, BR336, nor the LaunchLab fee vault is the source of that position fee. The claim covers the position's lifetime. Only the much smaller interval before V4 migration is relevant to Q4. [Meteora July IDL](https://github.com/MeteoraAg/damm-v2-sdk/blob/a9958761ed5c2ce29a6d7498c09b85eac5f28353/src/idl/cp_amm.json)
+
+## 6. What the V4 route can pay
+
+**CONFIRMED BY OFFICIAL SOURCE** and **CONFIRMED ON-CHAIN.** The [V4 layout](https://github.com/raydium-io/raydium-sdk-V2/blob/e7e5cabe9e3befbb80f96bb36f0a54f445dba029/src/raydium/liquidity/layout.ts) and [fee specification](https://github.com/raydium-io/raydium-docs-v1/blob/2d040c47b2a5c8117c030102798c9ed9660b7f22/products/amm-v4/fees.mdx) match the account's swap ratio 25/10,000 and PnL ratio 12/100. On the AMM swap path the nominal 0.25% fee corresponds to 0.22% for liquidity and 0.03% for the protocol, subject to integer rounding and PnL accounting. V4 has no native creator-fee line. Its administrative owner is separate from the token creator.
+
+In [one post-migration V4 swap](https://solscan.io/tx/5E4P3bH81CiPYrjZ7x26QU5UuUeNhiKguFEXPsSeh5LV6B6Qg35M3Q4UhtRGT2biJakjET53WoBMPyDzBXBymUYV) 50,000,000 raw WSOL went in and 319,456,983,442 raw Barron came out. The two pool transfers show no direct creator distribution. Migration burned all LP issued to LaunchLab. There is no evidence of a transferable creator fee right left from that migration. Any independent incentive for this route would need a demonstrated source of funds and an allocation rule. Applying the percentages of a CPMM Fee Key to V4 volume would invent a payment.
+
+### Reproduce the reconciliation
+
+[ONCHAIN_EVIDENCE.json](ONCHAIN_EVIDENCE.json) contains `barron` for creation and `barron_fee_audit` for the trade ledger, gross flows, actual withdrawals, paired vault controls and independent liquidity position. Expand signatures with finalized `getTransaction`, parsed JSON and all inner instructions. Use the complete list of account keys including lookup tables. The trade table records raw integers with the column order above it.
+
+1. Sort by slot and transaction index. Match the 146-byte LaunchLab self-CPI prefix and the pool at offset 16. Decode little-endian protocol and platform amounts at 120 and 128. Preserve the trailing value at 136. Direction and status are at 144 and 145. Later event layouts have different lengths.
+2. Link each pair of before and after reserves to the adjacent trade. For each trade the signed quote-vault change equals the real quote change plus protocol and platform fees. Check the opposite movement in the Barron vault. A failed trade contributes no settled amount.
+3. Match the migration outflow and both fee transfers to the same source vault. Then isolate other markets by program, pool and position. A token symbol or creator/quote vault alone is insufficient.

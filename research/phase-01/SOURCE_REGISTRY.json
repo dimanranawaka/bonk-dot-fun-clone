@@ -2457,6 +2457,271 @@
       "retrieval": "Public read of linked source",
       "access_note": "Finalized public account inspected for Barron.",
       "kind": "Solana account"
+    },
+    {
+      "id": "ref-a785fed576",
+      "url": "https://raw.githubusercontent.com/MeteoraAg/damm-v2-sdk/a9958761ed5c2ce29a6d7498c09b85eac5f28353/src/idl/cp_amm.json",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Meteora DAMM V2 position NFT, fee claim, separate liquidity removal and swap event layouts.",
+      "kind": "Historical program source or IDL",
+      "sha256": "ba454e38eff38f4bf245ddf86c21462ccd708ed9a4ca2c18250a22ede232a965",
+      "bytes": 139230,
+      "revision": "a9958761ed5c2ce29a6d7498c09b85eac5f28353",
+      "source_date": "2025-07-18"
+    },
+    {
+      "id": "ref-e4a5d7b6d7",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-amm/2748852a7981c2b6909e07e10b1325669fbb9195/program/src/processor.rs",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "AMM V4 historical PnL implementation.",
+      "kind": "Historical program source or IDL",
+      "sha256": "b60ccb3910b8be51f2749e1a02c2fa246443844ad1340dc0fbd58091a5351c68",
+      "bytes": 278473,
+      "revision": "2748852a7981c2b6909e07e10b1325669fbb9195",
+      "source_date": "2025-07-25"
+    },
+    {
+      "id": "ref-7deeaa988c",
+      "url": "https://solscan.io/tx/4kfpjo5YjZb8bwnBwyscVTmHRQjB4s7LTMTR6XVXFwpc9sK7KPe6SHvXDFCdGgEWwkLKuhzczScFWe8m6VX3Go4d",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron • fee history or separate market control • finalized slot 356127988 via getTransaction",
+      "kind": "Solana public transaction",
+      "source_date": "2025-07-27"
+    },
+    {
+      "id": "ref-1a378c8206",
+      "url": "https://solscan.io/tx/eikGycnPitp4S9FAqztD7DZrGG4ubTsGbjvtqbrcwvGrR6LBqBPZtAhkzvTVRZNJiRoM3RgyPHWge32hUAGjoWX",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron • fee history or separate market control • finalized slot 397580444 via getTransaction",
+      "kind": "Solana public transaction",
+      "source_date": "2026-02-02"
+    },
+    {
+      "id": "ref-c4a8fd7554",
+      "url": "https://solscan.io/tx/4sV46NYLzKqDEe5DCyzwn3XBo3vyxnUX26tzdHFNKxQN7Cb1dsyuzLN45saxghMJJiLNCqDTJhZFxe1XeTBQ8wxp",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron • fee history or separate market control • finalized slot 355812432 via getTransaction",
+      "kind": "Solana public transaction",
+      "source_date": "2025-07-26"
+    },
+    {
+      "id": "ref-84829fba18",
+      "url": "https://solscan.io/tx/4CKXrPNU4ZAGPxA1erBfvay4YV3zgnjddh8Jj1RDG9xiQGXaFqqPRnWwHE8qgWxSkB5jfvGaz8cdKhy8xWjFYBJC",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron • fee history or separate market control • finalized slot 355812530 via getTransaction",
+      "kind": "Solana public transaction",
+      "source_date": "2025-07-26"
+    },
+    {
+      "id": "ref-cded64c0ff",
+      "url": "https://solscan.io/tx/tP6Hk9phJ8s8LWWAhWpFFk4gzzsMUe77uDN9amv5KJfPZ1jnw2MkgG79T2qq6aJNWAXJny3ooSf2WJkrAbqzvCu",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron • fee history or separate market control • finalized slot 355812742 via getTransaction",
+      "kind": "Solana public transaction",
+      "source_date": "2025-07-26"
+    },
+    {
+      "id": "ref-bc4556a47f",
+      "url": "https://solscan.io/tx/3MbMfpeRhtZceBoHPyDbo7Pt6EKcp2cMh4nLb4gyJjWBsxJupeKZZBPug1sWU2ZAnSdUHutRLV8Y1384zb2hFUgW",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron • fee history or separate market control • finalized slot 355812806 via getTransaction",
+      "kind": "Solana public transaction",
+      "source_date": "2025-07-26"
+    },
+    {
+      "id": "ref-85a8a45bde",
+      "url": "https://solscan.io/tx/4t87XthmyvCaEW22VbHTfVi7HpQYeG3WtH4k49NXdoKuR9RN4kmVSy1kWVxW54TdWAY7xyx4siA1HtQKG9ps143a",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron • fee history or separate market control • finalized slot 355812847 via getTransaction",
+      "kind": "Solana public transaction",
+      "source_date": "2025-07-26"
+    },
+    {
+      "id": "ref-a9fa6b398c",
+      "url": "https://solscan.io/tx/3LQeTiCq4e83EJ64nj6qWLMvAX1PUXYSo3e2ABVL3jWsVgepYfVQaG48oa65jUUg9AdDPxghPdAo9agTmR9Bb7rg",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron • fee history or separate market control • finalized slot 355812857 via getTransaction",
+      "kind": "Solana public transaction",
+      "source_date": "2025-07-26"
+    },
+    {
+      "id": "ref-9e6396504e",
+      "url": "https://solscan.io/tx/PfvRVDwTCMpyMmZSsvn5uyRembSkniXXESh9BvsD2rPoqEa8FFpCkAPDohQ5k1BR1CqqYJYpApKXXqAu5pUsgSA",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron • fee history or separate market control • finalized slot 479532578 via getTransaction",
+      "kind": "Solana public transaction",
+      "source_date": "2026-12-09"
+    },
+    {
+      "id": "ref-8fc93fe9ea",
+      "url": "https://solscan.io/tx/4C8dmZbuuCMESXg7C5jJ4gZoTRXSJr8SGGbfXL6wXmFrxTyDyastNVP1ag1ThnLstysAcp93p4oSNpoXptwqZNgy",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron • fee history or separate market control • finalized slot 446437653 via getTransaction",
+      "kind": "Solana public transaction",
+      "source_date": "2026-09-12"
+    },
+    {
+      "id": "ref-e2fb846f9b",
+      "url": "https://solscan.io/tx/4fxbH8KqdqkM1vVUmJptvKwUrjrSCb5svEp4zhMesRPtDaz6YBoKBUkzEq9B18a8mbnsAGzPdzfiMBbcAyRQK8dW",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron • fee history or separate market control • finalized slot 355812809 via getTransaction",
+      "kind": "Solana public transaction",
+      "source_date": "2025-07-26"
+    },
+    {
+      "id": "ref-c67fd26a9e",
+      "url": "https://solscan.io/tx/3JXWmSuwu9H4E8QXS88LKcGQZgvLYf5DJSyjU3mTgVTxcXRKAFXyekPm195URSWD1yo9N3qqnc2kwBivi75BDNA8",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron • fee history or separate market control • finalized slot 370331100 via getTransaction",
+      "kind": "Solana public transaction",
+      "source_date": "2025-09-30"
+    },
+    {
+      "id": "ref-b31050d997",
+      "url": "https://solscan.io/tx/2GMF2rHmvBjejndoJK2toeaKyBqjTsnDyMd7ELCeU4VHqyJCG4rGkteepujhskriVNBBcBHSG6K19scMnZAK4PYv",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron • fee history or separate market control • finalized slot 370332500 via getTransaction",
+      "kind": "Solana public transaction",
+      "source_date": "2025-09-30"
+    },
+    {
+      "id": "ref-fcce43cc55",
+      "url": "https://solscan.io/tx/2ZM4h4Pb1oEg6zXywQrt9GeYwruoWKA4w4JnCeaQFU8DVe2N1NTk1z8tpG9ibcPLNfECA9wwn14PZU7QHU7Yxx29",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron • fee history or separate market control • finalized slot 356261370 via getTransaction",
+      "kind": "Solana public transaction",
+      "source_date": "2025-07-28"
+    },
+    {
+      "id": "ref-5d492d17e6",
+      "url": "https://solscan.io/tx/5E4P3bH81CiPYrjZ7x26QU5UuUeNhiKguFEXPsSeh5LV6B6Qg35M3Q4UhtRGT2biJakjET53WoBMPyDzBXBymUYV",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron • fee history or separate market control • finalized slot 355853578 via getTransaction",
+      "kind": "Solana public transaction",
+      "source_date": "2025-07-26"
+    },
+    {
+      "id": "ref-380d7ace1b",
+      "url": "https://solscan.io/tx/5ebkShWfcPkH9SHiNSN84QDYjMZvA7A1xQ1fsg2THRkR8DMipeVpdPXyZmEASbnMGk31Nx2nKbT1nMmWPbGXnJSn",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron • fee history or separate market control • finalized slot 355812693 via getTransaction",
+      "kind": "Solana public transaction",
+      "source_date": "2025-07-26"
+    },
+    {
+      "id": "ref-dbff01f7c0",
+      "url": "https://solscan.io/tx/3Up26Z8BftLUiKg1fsuUmUQy6ArZUaJfjwu3rUjLbuSEG8oLfYGdLjCKsoyhDMi1cmABg73ujxDGoPvFDSQxxKg1",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron • fee history or separate market control • finalized slot 355818951 via getTransaction",
+      "kind": "Solana public transaction",
+      "source_date": "2025-07-26"
+    },
+    {
+      "id": "ref-33aa5c7003",
+      "url": "https://solscan.io/account/FpkGoGpV3SBvcgtEpu3WdjtBDQKqAKyiiJn5qV3gMp47",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron. Historical account and signature cross-check.",
+      "kind": "Solana account"
+    },
+    {
+      "id": "ref-095987dce7",
+      "url": "https://solscan.io/account/8pknG4Fm8qDWSsSBqo4NqxiVwd1e8UwUPqJdwc5SHCLM",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron. Historical account and signature cross-check.",
+      "kind": "Solana account"
+    },
+    {
+      "id": "ref-c71463877c",
+      "url": "https://solscan.io/account/GYSwnSYL6BQs6jEkJCyHtR5ZpDZmXXdDGaG18pjMHmPS",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron. Historical account and signature cross-check.",
+      "kind": "Solana account"
+    },
+    {
+      "id": "ref-d359a9ebcf",
+      "url": "https://solscan.io/account/AMWjewk8jvQkqyrUv5cowmbQdoS2ChbJopXXPtVqKtch",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron. Historical account and signature cross-check.",
+      "kind": "Solana account"
+    },
+    {
+      "id": "ref-5ad292baf7",
+      "url": "https://solscan.io/account/B6WmpWxbyRqsadfbQfjTZLJTqt35iLKhJ6YnYknAtWpg",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron. Historical account and signature cross-check.",
+      "kind": "Solana account"
+    },
+    {
+      "id": "ref-e00540a7df",
+      "url": "https://solscan.io/account/GHAhE2B9F2Ds6ysqtt8ta9SGeFzxc4MqFaWHPtGJeDpS",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron. Historical account and signature cross-check.",
+      "kind": "Solana account"
+    },
+    {
+      "id": "ref-da25497471",
+      "url": "https://solscan.io/account/4YCWmnfJ9FudE2QGRZSX9WfrQQSxq5af4CABSvuTbdYB",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron. Historical account and signature cross-check.",
+      "kind": "Solana account"
+    },
+    {
+      "id": "ref-88a3911c08",
+      "url": "https://solscan.io/account/2jofv9ZWje2v9vWUdhK1BnUK5PabLHtUhunuF3VwbKwD",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron. Historical account and signature cross-check.",
+      "kind": "Solana account"
+    },
+    {
+      "id": "ref-a49d6b36d8",
+      "url": "https://solscan.io/account/CpQrQ5noNPPbw9hdLNemheMXkUNR6fKMJyfbhr6sLtA8",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron. Historical account and signature cross-check.",
+      "kind": "Solana account"
+    },
+    {
+      "id": "ref-4b6e414acc",
+      "url": "https://solscan.io/account/GZ9r1gRCfnadVZkhVgdev17ZTGeM7iBDfhPUEkVqsBa2",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron. Historical account and signature cross-check.",
+      "kind": "Solana account"
+    },
+    {
+      "id": "ref-b3acc6398c",
+      "url": "https://solscan.io/account/HhHwSNf1beBCkxuAky4q5sm8BUcW1pXrCG8mzKjU2a18",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron. Historical account and signature cross-check.",
+      "kind": "Solana account"
     }
   ]
 }

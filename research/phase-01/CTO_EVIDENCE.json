@@ -13216,5 +13216,53 @@
     "poll_utc": "2025-12-19T04:29:43Z",
     "approval_post_utc": "2025-12-19T22:13:08Z",
     "scope": "One participant said a poll was needed and BONK recognized the claim. The text does not give a mint. Attached image could not be verified; excluded from the named case count."
+  },
+  "barron": {
+    "classification": "UNCONFIRMED",
+    "case_role": "Q4 lead, excluded from the eleven verified reward assignments",
+    "mint": "A39FA7hysvEcHDRbN712ZzgMeqZ9YMo4124y8Eq9sy37",
+    "curve": "CKe7sttrojKAbdq5oiP6eR57Ce4StT6cH1jqFFvN3ACu",
+    "v4_pool": "4jHRKc1K6zEym6Vc1meTXyqhtXjXTyQU3ND2duS2xVe4",
+    "payer": "3NwWiCzRJHXQhqnZydqwxQvHZh3F2ssbKP19VyjvMeBr",
+    "creator_at_initialization": "5e2qRc1DNEXmyxP8qwPwJhRWjef7usLyi7v5xjqLr5G7",
+    "creator_in_creation_event": "5e2qRc1DNEXmyxP8qwPwJhRWjef7usLyi7v5xjqLr5G7",
+    "creator_at_snapshot": "5e2qRc1DNEXmyxP8qwPwJhRWjef7usLyi7v5xjqLr5G7",
+    "original_creator_reward_payee": null,
+    "redirected_creator_reward_payee": null,
+    "effective_cto_time": null,
+    "curve_completed": {
+      "signature": "3MSvugnXz2P6ujNJ8Gc2cXXdyXQE4ugkJPddRfBqmR4hXfJ16h1qnye2VYZsMnLfdj3kdZdXKMRmKXJdwJMpfQKP",
+      "slot": 355812842,
+      "utc": "2025-07-26T07:07:00Z",
+      "err": null,
+      "fee_payer": "BCagckXeMChUKrHEd6fKFA1uiWDtcmCXMsqaheLiUPJd",
+      "signers": [
+        "BCagckXeMChUKrHEd6fKFA1uiWDtcmCXMsqaheLiUPJd"
+      ],
+      "fee_lamports": 1000000,
+      "explorer": "https://solscan.io/tx/3MSvugnXz2P6ujNJ8Gc2cXXdyXQE4ugkJPddRfBqmR4hXfJ16h1qnye2VYZsMnLfdj3kdZdXKMRmKXJdwJMpfQKP"
+    },
+    "graduation": {
+      "signature": "54sFCGQs3G1m1ixXSgeNrwRAyHs7MWytk1htnVrYiGtetH3Lgz5DZr12CBwGG3gD1kYghN5WqvrARxbV2axZkmuz",
+      "slot": 355812859,
+      "utc": "2025-07-26T07:07:06Z",
+      "err": null,
+      "fee_payer": "RAYzrepoBdjSFg7MZj2vy4XBSv2azKRXC72ztUMZMJB",
+      "signers": [
+        "RAYzrepoBdjSFg7MZj2vy4XBSv2azKRXC72ztUMZMJB"
+      ],
+      "fee_lamports": 15001,
+      "explorer": "https://solscan.io/tx/54sFCGQs3G1m1ixXSgeNrwRAyHs7MWytk1htnVrYiGtetH3Lgz5DZr12CBwGG3gD1kYghN5WqvrARxbV2axZkmuz"
+    },
+    "same_curve_creator_reward_observed": false,
+    "fee_evidence": "ONCHAIN_EVIDENCE.json -> barron_fee_audit. Traced the entire curve quote balance and the two subsequent collections. No part remained for a creator-vault payment from this flow.",
+    "distinct_liquidity_provider": {
+      "address": "GXkmAthsgyzANcE9xEe7YyMJKsic67Ldao4BMpoNAnu7",
+      "program": "cpamdpZCGKUy5JxQXB4dcpGPiikHawvSWAd6mEn1sGG",
+      "pool": "2jofv9ZWje2v9vWUdhK1BnUK5PabLHtUhunuF3VwbKwD",
+      "fee_claim_raw_wsol": 83361216,
+      "signature": "3Up26Z8BftLUiKg1fsuUmUQy6ArZUaJfjwu3rUjLbuSEG8oLfYGdLjCKsoyhDMi1cmABg73ujxDGoPvFDSQxxKg1",
+      "meaning": "Signer claims position fees on its independently funded liquidity. No observed link to a beneficiary reassignment."
+    }
   }
 }
