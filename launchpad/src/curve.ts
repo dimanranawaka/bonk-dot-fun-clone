@@ -66,9 +66,10 @@ export function decodeCurve(account:Account|null,id:PublicKey,mint:PublicKey){
   const key=(offset:number)=>new PublicKey(d.subarray(offset,offset+32))
   const c={mint:key(8),deployer:key(40),creator:key(72),beneficiary:key(104),market:key(136),amm:key(168),
     sold:d.readBigUInt64LE(200),reserve:d.readBigUInt64LE(208),pending:d.readBigUInt64LE(216),bps:d.readUInt16LE(224),stage:d[226]}
-  check(d.subarray(0,8).toString('hex')===ID.Curve&&c.mint.equals(mint)&&c.stage<=2&&c.bps<=200&&
+  check(!account?.executable&&d.subarray(0,8).toString('hex')===ID.Curve&&c.mint.equals(mint)&&c.stage<=2&&c.bps<=200&&
+    !c.creator.equals(c.deployer)&&[c.creator,c.beneficiary].every(k=>!k.equals(SYS)&&PublicKey.isOnCurve(k.toBytes()))&&
     c.reserve===(c.stage===2?0n:reserve(c.sold))&&(c.stage===0?c.sold<SALE:c.sold===SALE)&&
-    (c.stage!==2||marketAccounts(c.market,curveAddresses(id,mint).cash).amm.equals(c.amm)),
+    (c.stage===2?marketAccounts(c.market,curveAddresses(id,mint).cash).amm.equals(c.amm):c.amm.equals(SYS)&&c.market.equals(SYS)),
     'Unrecognized independent curve state.')
   return c
 }

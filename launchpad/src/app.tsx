@@ -17,6 +17,7 @@ import type { Artwork } from './Metadata.tsx'
 import { LaunchReview } from './Review.tsx'
 import { ReceiptView, receipts, remember, forget } from './ReceiptView.tsx'
 import type { Receipt } from './receipt.ts'
+import { Independent } from './Independent.tsx'
 
 const blank = {name:'',symbol:'',creator:'',uri:''}
 type Panel = 'wallet'|'metadata'|'help'|'history'|'review'|'receipt'|null
@@ -36,6 +37,13 @@ function App() {
   const [review,setReview]=useState<Review|null>(null)
   const [error,setError]=useState('')
   const [busy,setBusy]=useState('')
+  const [independent,setIndependent]=useState(location.hash==='#independent')
+  const [localCurve,setLocalCurve]=useState(true)
+  useEffect(()=>{
+    const change=()=>{setIndependent(location.hash==='#independent');setPanel(null);setReview(null)}
+    window.addEventListener('hashchange',change)
+    return ()=>window.removeEventListener('hashchange',change)
+  },[])
   const locked = useRef(false)
   const currentSession=useRef<Session|null>(null)
   currentSession.current=wallet
@@ -48,8 +56,8 @@ function App() {
     setNetworkError('')
     void readRoute().then(setNetwork).catch(err=>{setNetwork(null);setNetworkError(errorText(err))})
   }
+  useEffect(()=>{if(!independent)load()},[independent])
   useEffect(()=>{
-    load()
     void api<{upload:boolean}>('features').then(f=>setAllowUpload(f.upload)).catch(()=>{})
     const sync=()=>setChoices(available())
     sync()
@@ -150,15 +158,18 @@ function App() {
   return <>
     <header><div className="header-inner">
       <div className="brand"><Mark/>Relay</div>
-      <nav><button className="active" onClick={()=>document.getElementById('name')?.focus()}><Plus/>Create</button>
-        <button onClick={()=>{setHistory(receipts());show('history')}}><History/>Launches</button>
+      <nav><button className={!independent?'active':''} disabled={!!busy} onClick={()=>{location.hash='launchlab'}}><Plus/>LaunchLab</button>
+        <button className={independent?'active':''} disabled={!!busy} onClick={()=>{location.hash='independent'}}><Coins/>Independent</button>
+        {!independent&&<button onClick={()=>{setHistory(receipts());show('history')}}><History/>Launches</button>}
       </nav>
       <div className="tools">
-        <button type="button" className="network" onClick={()=>show('help')} title="Mainnet details"><span className={'dot '+(network?'online':'')}/>Mainnet</button>
+        {independent&&localCurve?<span className="vm-chip">Local · No real SOL</span>:<>
+        {independent?<span className="network">Mainnet</span>:<button type="button" className="network" onClick={()=>show('help')} title="Mainnet details"><span className={'dot '+(network?'online':'')}/>Mainnet</button>}
         <button type="button" className="connect" onClick={openWallet} disabled={!!busy}><Wallet/>{wallet?short(wallet.key.toBase58()):'Connect wallet'}{wallet&&<ChevronDown/>}</button>
+        </>}
       </div>
     </div></header>
-    <main>
+    {independent?<Independent wallet={wallet} onConnect={openWallet} upload={allowUpload} onLocal={setLocalCurve}/>:<main>
       <div className="hero">
         <div><h1>Launch a token<span>.</span></h1><p>Create on Solana with a separate payer and creator.</p></div>
         <button className="quiet" onClick={()=>show('help')}><CircleHelp/>How it works</button>
@@ -221,7 +232,7 @@ function App() {
         </aside>
       </div>
       <footer><span><Zap size={14}/>Powered by Raydium LaunchLab</span><a href={'https://solscan.io/account/'+PLATFORM.toBase58()} target="_blank" rel="noreferrer">Platform on Solscan <ArrowUpRight/></a></footer>
-    </main>
+    </main>}
     {panel==='wallet'&&<Modal title={wallet?'Deployment wallet':'Connect Wallet A'} close={busy?undefined:()=>show(null)}>
       {wallet?<><p className="sub">{wallet.name} · Solana mainnet</p><Address label="Payer" value={wallet.key.toBase58()}/><button className="secondary" onClick={disconnect}>Disconnect</button></>:
       <><p className="sub">Choose a browser wallet. Only A connects. Keep your recovery phrase and private keys in your wallet.</p>

@@ -81,3 +81,9 @@
 
 - Built an Anchor launch, buy and sell curve, separate creator and recipient records, settlement, reassignment, voluntary funding and direct AMM V4 graduation with a full LP burn.
 - Verified the compiled program against unsigned browser instructions in LiteSVM with public Metaplex and Raydium program snapshots. No paid deployment or live mint.
+
+## 2026-12-12 — Independent Relay interface
+
+- Added a separate Independent tab for token creation, exact-quantity trades, payouts, reassignment, contributions and Raydium AMM V4 graduation. The local ledger accepts unsigned previews with synthetic balances.
+- Added release verification, explicit mainnet review, finalized message comparison and a public Pump.fun DEV lookup for a future deployed independent program. The existing LaunchLab route remains available.
+- Passed 17 automated checks, both browser workflows and the synthetic DEV comparison. The independent program has no live deployment or Pump.fun observation.

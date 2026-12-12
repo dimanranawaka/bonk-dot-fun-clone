@@ -1,8 +1,8 @@
 # BONKfun protocol research
 
-**[Independent Solana launchpad](independent/README.md)** · The owner-selected independent architecture has a Rust/Anchor curve and direct Raydium AMM V4 graduation. The [local VM results](independent/VERIFICATION.md) cover the complete lifecycle. The program has not been deployed to mainnet.
+**[Open the independent launchpad](http://127.0.0.1:4173/#independent)** · Relay runs the compiled Anchor curve locally with a simulated payer, a passive creator, reward reassignment and direct Raydium AMM V4 graduation. Follow the [setup and walkthrough](independent/README.md#use-relay) or inspect the [verification results](independent/VERIFICATION.md). There is no public deployment or new Pump.fun DEV observation.
 
-**[Open the mainnet launchpad guide](launchpad/README.md)** · To launch a new token, run `npm ci --ignore-scripts` and `npm start` in `launchpad/` with Node 24, then open [Relay](http://127.0.0.1:4173/). Wallet A approves and pays. B is the initial LaunchLab creator without signing. This separately requested app has no CTO reassignment or automatic reward routing. Only a wallet approval can authorize the paid launch.
+**[Raydium LaunchLab mainnet guide](launchpad/README.md)** · Run `npm ci --ignore-scripts` and `npm start` in `launchpad/` with Node 24, then open [LaunchLab](http://127.0.0.1:4173/#launchlab). Wallet A approves and pays. B is the initial LaunchLab creator without signing. This route has no CTO reassignment or automatic reward routing. Only a wallet approval can authorize the paid launch.
 
 **[Token images and metadata](launchpad/README.md#metadata)** · Set `PINATA_JWT` in the ignored root `.env.local` and refresh Relay. **Upload image & metadata** publishes both files to IPFS after confirmation and fills the launch form. Public JSON links and manual export also work without Pinata.
 

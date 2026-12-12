@@ -29,3 +29,5 @@ Check the [launch compatibility evidence](research/phase-01/RAYDIUM_LAUNCHLAB_DE
 ## Independent protocol
 
 The owner selected an independent curve with direct AMM V4 graduation. Use [the implementation guide](independent/README.md) and the unsigned LiteSVM suite. Keep the historical research, live LaunchLab path and independent program distinct. A build request does not authorize mainnet deployment, SOL costs, signing or broadcast.
+
+Relay's independent tab uses the local VM when the compiled program and fixtures exist and no deployment settings are supplied. Run `npm run check:independent` in `launchpad/` against the local server. Keep the local identifier blocked from signing. Treat mocked listing comparisons as UI checks only. Record a real DEV observation only against a specific public mint, with the observation time, source and profile address.

@@ -3,6 +3,7 @@ import { readFile } from 'node:fs/promises'
 import { Buffer } from 'node:buffer'
 import { PinataError, pinataToken, publishMetadata } from './pinata.mjs'
 import { readListing } from './pump.mjs'
+import { curveConfig, localCurve } from './curve-service.mjs'
 
 const port = Number(process.env.PORT || 4173)
 const hosts = new Set(['127.0.0.1:' + port, 'localhost:' + port])
@@ -71,6 +72,10 @@ const server = createServer(async (req,res) => {
       if (req.headers.origin !== 'http://'+host || req.headers['x-relay']!=='launchpad')
         return json(403,{error:'Open the application on localhost.'})
       if (req.url==='/api/rpc') return json(200,await rpc(req))
+      if (req.url==='/api/local-curve') {
+        const result=await localCurve(await body(req,4096))
+        return json(result.error?400:200,result)
+      }
       if (req.url==='/api/publish') return json(200,await publish(req))
       if (req.url==='/api/listing') {
         const {mint}=await body(req,256)
@@ -80,6 +85,7 @@ const server = createServer(async (req,res) => {
       }
     }
     if (req.method==='GET' && req.url==='/api/features') return json(200,{upload:Boolean(await pinataToken())})
+    if (req.method==='GET' && req.url==='/api/curve-config') return json(200,curveConfig())
     const filename = req.url==='/' ? 'index.html' : req.url.slice(1)
     if (req.method!=='GET' || !/^[a-z0-9._-]+\.(js|css|html|woff2|txt)$/i.test(filename)) return json(404,{error:'Not found.'})
     const file = await readFile(new URL('dist/'+filename,import.meta.url))

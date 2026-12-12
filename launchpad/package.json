@@ -15,7 +15,8 @@
     "start": "npm run build && node server.mjs",
     "serve": "node server.mjs",
     "test": "node --test test/*.test.ts test/*.test.mjs",
-    "check:ui": "node test/interface.mjs"
+    "check:ui": "node test/interface.mjs",
+    "check:independent": "node test/independent-ui.mjs"
   },
   "dependencies": {
     "@fontsource-variable/manrope": "5.3.2",

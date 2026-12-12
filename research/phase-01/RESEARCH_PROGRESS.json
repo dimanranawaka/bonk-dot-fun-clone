@@ -251,7 +251,18 @@
     "branch": "codex/independent-launchpad",
     "decision": "Owner requested an independent bonding curve with direct Raydium AMM V4 graduation after the compatibility review. The original Phase 1 status above is historical.",
     "scope": "Local build and verification only. No live deployment, broadcast or SOL expenditure.",
-    "evidence": "../../independent/VERIFICATION.md"
+    "evidence": "../../independent/VERIFICATION.md",
+    "relay": {
+      "guide": "../../independent/README.md#use-relay",
+      "mode": "local_litesvm",
+      "program_milestone": "36d3e1f8a6f81cb82a4044316a6d1b0f59ffbc74",
+      "observed_locally": ["passive B at creation", "curve buy and sell", "old beneficiary payout before reassignment", "direct AMM V4 graduation", "voluntary rewards after graduation"],
+      "browser_checks": ["17 automated tests passed", "LaunchLab regression passed", "independent lifecycle passed", "mock DEV comparison passed for A, B, other and mismatched mint"],
+      "independent_mainnet_deployed": false,
+      "independent_live_mint": null,
+      "independent_pump_dev": null,
+      "remaining": "Review and authorize a separate mainnet deployment before any live test. A Pump.fun label requires an observed public listing for the exact mint."
+    }
   },
   "separate_implementation": {
     "date": "2026-12-12",

@@ -24,7 +24,7 @@ export function forget(mint:string){
 }
 
 type Listing = {mint:string;dev:string;source:string;program:string|null;platform:string|null;observedAt:string}
-function ListingCheck({item}:{item:Receipt}){
+export function ListingCheck({item}:{item:Pick<Receipt,'mint'|'payer'|'creator'>}){
   const [listing,setListing]=useState<Listing|null>(null)
   const [loading,setLoading]=useState(false)
   const [error,setError]=useState('')

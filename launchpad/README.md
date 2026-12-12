@@ -1,4 +1,8 @@
-# Relay · Solana mainnet launchpad
+# Relay · Solana launchpad
+
+Relay has two routes. [Independent](http://127.0.0.1:4173/#independent) runs an Anchor bonding curve, lets A redirect future rewards and graduates to Raydium AMM V4. It currently runs in an offline VM with synthetic SOL. See the [independent setup and walkthrough](../independent/README.md#use-relay). The VM never publishes metadata, opens a wallet approval or requests a public listing.
+
+## LaunchLab on mainnet
 
 Relay creates a **new token** through Raydium LaunchLab. Wallet A approves the launch and pays the SOL costs. **Wallet B is the recorded LaunchLab creator** and supplies only a public address. A fresh mint key signs in the browser. The app asks for no wallet secrets.
 

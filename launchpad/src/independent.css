@@ -1,0 +1,52 @@
+.vm-chip {display:inline-flex;align-items:center;padding:7px 12px;gap:6px;font-size:12px;font-weight:700;color:#ffc39e;background:#35251e;border:1px solid #583e31;border-radius:99px;white-space:nowrap}
+.independent .hero {gap:16px;flex-wrap:wrap}
+.independent .space {margin-top:18px}
+.independent .field-top h2,.independent .field-top button {margin-bottom:18px}
+.independent .field-top .hint,.independent .field-top.space button,.independent .field-top:not(:has(h2)) button {margin:0}
+.independent .field-top .vm-chip {margin-bottom:18px}
+.independent .role-row code {margin-left:auto;font-size:12px;color:var(--muted)}
+.curve-actions,.lookup>div {display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.lookup {padding:18px 22px;margin-bottom:20px}
+.lookup>div {margin-top:8px}
+.independent .lookup input {margin:0;flex:1;min-width:140px}
+.independent .notice,.independent>.status {margin:0 0 20px}
+.independent .summary-inner>h2 {margin-bottom:20px}
+.independent .address {word-break:break-all}
+.independent .secondary:is(a) {display:flex;align-items:center;justify-content:center;gap:8px}
+.trade-switch {display:flex;margin:22px 0 16px;padding:4px;background:#111318;border-radius:11px;gap:4px}
+.trade-switch button {flex:1;font-size:14px;height:38px;color:var(--muted)}
+.trade-switch [aria-pressed=true] {background:#292c34;border-radius:8px;color:var(--fg)}
+.sale-bar {height:7px;background:#31343d;border-radius:8px;overflow:hidden}
+.sale-bar span {display:block;height:100%;background:var(--accent)}
+.break {overflow-wrap:anywhere}
+@media(max-width:1020px){
+  nav {margin-left:24px;gap:17px}
+  .tools {gap:12px}
+  nav button {font-size:13px}
+}
+@media(min-width:751px) and (max-width:865px){
+  nav button svg {display:none}
+  .header-inner {width:96%}
+  .connect {padding-inline:10px}
+}
+@media(max-width:750px){
+  nav {margin:9px 0 0}
+  .independent .hero {align-items:flex-start}
+  .independent .hero h1 {font-size:clamp(27px,7.8vw,36px)}
+  .curve-actions .small-btn {padding:9px 11px}
+}
+@media(max-width:420px){
+  nav {justify-content:space-between;gap:7px}
+  nav button {gap:4px;font-size:12px}
+  nav button svg {width:14px}
+  .vm-chip {font-size:11px;padding:6px 9px}
+  .independent .field-top {flex-wrap:wrap}
+  .independent .role-row code {font-size:11px}
+  .curve-actions {gap:6px}
+}
+@media(max-width:355px){
+  nav button svg {display:none}
+  .independent .b-label {flex-wrap:wrap}
+  .independent .field-top h2 {font-size:18px}
+  .curve-actions .small-btn {padding:8px}
+}
