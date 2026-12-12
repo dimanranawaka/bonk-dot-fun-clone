@@ -28,3 +28,21 @@ For BUNKS use mint `67Gcb2zHQZKAv7kLXhNkDQRvP6MYW6MZRAcahKjybonk`. Its genesis c
 ## Phase 1.1 branded example
 
 [The Barron receipt](PRE_GRADUATION_CTO_BARRON_ANALYSIS.md) explains an apparent provider discrepancy on a letsbonk.fun launch. Solscan reports the signer that paid, while Raydium and GeckoTerminal use the LaunchLab creator supplied at genesis. The current creator still matches the emitted value. A takeover needs separate economic or community evidence.
+
+## Pump.fun DEV attribution
+
+**12 December 2026 · CONFIRMED ON-CHAIN.** Both [Test01](https://solscan.io/tx/2nT64ny28YYqyg85wXMaNgqKGxrVsc4Scw6GkNHemTjZrV6sY7NhAqwZ46Kmr27iXDmYyqqpGTcV5i5fLMqmBCCm) and [Barron](PRE_GRADUATION_CTO_BARRON_ANALYSIS.md) used the same letsbonk.fun platform and SOL configuration. In each transaction A signed and paid, the new mint co-signed and B was read-only and did not sign. The creation event and the finalized pool each record B. Test01's [pool](https://solscan.io/account/HRvcmFHXBGZdpp7dXby5KUC63nt7FPaEWceFexwD7MUm) still held that value at slot 480597638. The payer spent 0.0153906 SOL and the creator's lamport balance was unchanged.
+
+| Field at capture | Test01 | Barron |
+|---|---|---|
+| Fee payer A | `3Juazo…Ep4k` | `3NwWi…MeBr` |
+| LaunchLab creator B | [`5bVpZs…fU3k`](https://launch-mint-v1.raydium.io/get/by/mints?ids=9poWfcFQGbziX2kY9kvcqwot6iLFRM3g46ZhEaAihxqB) | [`5e2qRc…r5G7`](https://launch-mint-v1.raydium.io/get/by/mints?ids=A39FA7hysvEcHDRbN712ZzgMeqZ9YMo4124y8Eq9sy37) |
+| Launch and liquidity | `initialize_v2`, on curve, CPMM selected | `initialize`, migrated to AMM V4 |
+| Pump.fun DEV profile | [A](https://pump.fun/coin/9poWfcFQGbziX2kY9kvcqwot6iLFRM3g46ZhEaAihxqB) | [B](https://pump.fun/coin/A39FA7hysvEcHDRbN712ZzgMeqZ9YMo4124y8Eq9sy37) |
+| Pump.fun source / program / platform | `indexed` / `raydium_launchpad` / `bonk` | `vendor` / `non_launchpad` / `non_launchpad` |
+
+**CONFIRMED BY OFFICIAL SOURCE.** On both public Pump.fun pages, the DEV link matched the page's own `creator` field. The [two](https://pump.fun/coin/9uKKRcc5KbdrnG3Ap3QTSu7y7EHbZx8281AnsoJ9eRN2) [StonkFun](https://pump.fun/coin/EN3TwsNSVK16RZ1jpnU41DQuUagAqqjv5xhu6VAFYozE) comparisons above also had `source=indexed` and showed the payer. A second July launch with Barron's payer and creator had no usable DEV field. Two graduated CPMM controls had different sources, `vendor` for [BUNKS](https://pump.fun/coin/67Gcb2zHQZKAv7kLXhNkDQRvP6MYW6MZRAcahKjybonk) and `indexed` for [cheems](https://pump.fun/coin/9JMeXEWsyHskF4UbfLFx6smLY95SQc2JtHY2vTrDbonk). See [captured fields and finalized evidence](ONCHAIN_EVIDENCE.json) under `pump_dev_attribution`.
+
+**CONFIRMED ON-CHAIN.** Neither launch included a purchase. A third address made the [Test01 first buy](https://solscan.io/tx/3JE2v29bxVwqqwKinSYjmZTyK4MYtS5Lnu3bAvjdjScVHgfe1WvMFmGdYvG9UWmWNXSLwQbk2qrqYMdT8G16qkqL) and another made [Barron's first buy](https://solscan.io/tx/CdeCwnegWg2DZCyWVjosjw2op7fBV1W936TsdjJHBLCmMnbspC5ZpNwATXcwAMZaNeRE275K9Uot8jFg8Krn1Zk). Both [Test01 metadata](https://solscan.io/account/7USWEpYq82knbdc7iZGy1TNCZVEVBDnoqJkg9jTTcbiY) and [Barron metadata](https://solscan.io/account/5VFiYxfYZ3JaAPVnWtJoh6N5aqQRVsWiJgbmQRZ3hcKX) list the same LaunchLab authority as the sole verified Metaplex creator.
+
+**INFERRED.** The differing public sources are consistent with different ways of selecting the label. **UNCONFIRMED.** Pump.fun's internal selection rule, which vendor supplied the older record and Barron's DEV at launch remain unknown. This sample does not isolate the instruction version, creator address type, graduation or migration destination as the cause. A DEV link proves neither a CTO nor reward eligibility.

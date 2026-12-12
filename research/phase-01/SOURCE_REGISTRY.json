@@ -3019,6 +3019,114 @@
       "access_note": "BUNKS. Earlier Phase 1 signed next record activity referenced for comparison.",
       "kind": "Solana public transaction",
       "source_date": "2025-07-28"
+    },
+    {
+      "id": "pump-dev-9poWfcFQGb",
+      "url": "https://pump.fun/coin/9poWfcFQGbziX2kY9kvcqwot6iLFRM3g46ZhEaAihxqB",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public coin page. Selected fields in ONCHAIN_EVIDENCE.json under pump_dev_attribution.",
+      "access_note": "Verified the DEV link and page creator against separate launch identities.",
+      "kind": "Pump.fun public coin page",
+      "source_date": "2026-12-12"
+    },
+    {
+      "id": "pump-dev-A39FA7hysv",
+      "url": "https://pump.fun/coin/A39FA7hysvEcHDRbN712ZzgMeqZ9YMo4124y8Eq9sy37",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public coin page. Selected fields in ONCHAIN_EVIDENCE.json under pump_dev_attribution.",
+      "access_note": "Verified the DEV link and page creator against separate launch identities.",
+      "kind": "Pump.fun public coin page",
+      "source_date": "2026-12-12"
+    },
+    {
+      "id": "pump-dev-9uKKRcc5Kb",
+      "url": "https://pump.fun/coin/9uKKRcc5KbdrnG3Ap3QTSu7y7EHbZx8281AnsoJ9eRN2",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public coin page. Selected fields in ONCHAIN_EVIDENCE.json under pump_dev_attribution.",
+      "access_note": "Verified the DEV link and page creator against separate launch identities.",
+      "kind": "Pump.fun public coin page",
+      "source_date": "2026-12-12"
+    },
+    {
+      "id": "pump-dev-EN3TwsNSVK",
+      "url": "https://pump.fun/coin/EN3TwsNSVK16RZ1jpnU41DQuUagAqqjv5xhu6VAFYozE",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public coin page. Selected fields in ONCHAIN_EVIDENCE.json under pump_dev_attribution.",
+      "access_note": "Verified the DEV link and page creator against separate launch identities.",
+      "kind": "Pump.fun public coin page",
+      "source_date": "2026-12-12"
+    },
+    {
+      "id": "pump-dev-67Gcb2zHQZ",
+      "url": "https://pump.fun/coin/67Gcb2zHQZKAv7kLXhNkDQRvP6MYW6MZRAcahKjybonk",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public coin page. Selected fields in ONCHAIN_EVIDENCE.json under pump_dev_attribution.",
+      "access_note": "Graduated CPMM market control for provider source classification.",
+      "kind": "Pump.fun public coin page",
+      "source_date": "2026-12-12"
+    },
+    {
+      "id": "pump-dev-9JMeXEWsyH",
+      "url": "https://pump.fun/coin/9JMeXEWsyHskF4UbfLFx6smLY95SQc2JtHY2vTrDbonk",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public coin page. Selected fields in ONCHAIN_EVIDENCE.json under pump_dev_attribution.",
+      "access_note": "Graduated CPMM market control for provider source classification.",
+      "kind": "Pump.fun public coin page",
+      "source_date": "2026-12-12"
+    },
+    {
+      "id": "test01-init",
+      "url": "https://solscan.io/tx/2nT64ny28YYqyg85wXMaNgqKGxrVsc4Scw6GkNHemTjZrV6sY7NhAqwZ46Kmr27iXDmYyqqpGTcV5i5fLMqmBCCm",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Finalized mainnet RPC",
+      "access_note": "Finalized initialization. Verified both signatures, the creator role and the emitted event.",
+      "kind": "Solana public transaction",
+      "source_date": "2026-12-12"
+    },
+    {
+      "id": "test01-buy",
+      "url": "https://solscan.io/tx/3JE2v29bxVwqqwKinSYjmZTyK4MYtS5Lnu3bAvjdjScVHgfe1WvMFmGdYvG9UWmWNXSLwQbk2qrqYMdT8G16qkqL",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Finalized mainnet RPC",
+      "access_note": "First successful Test01 buy after creation, in a separate transaction.",
+      "kind": "Solana public transaction",
+      "source_date": "2026-12-12"
+    },
+    {
+      "id": "test01-curve",
+      "url": "https://solscan.io/account/HRvcmFHXBGZdpp7dXby5KUC63nt7FPaEWceFexwD7MUm",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Finalized mainnet RPC",
+      "access_note": "Confirmed the pool creator in the captured account at byte 333.",
+      "kind": "Solana program account",
+      "source_date": "2026-12-12"
+    },
+    {
+      "id": "test01-metadata",
+      "url": "https://solscan.io/account/7USWEpYq82knbdc7iZGy1TNCZVEVBDnoqJkg9jTTcbiY",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Finalized mainnet RPC",
+      "access_note": "Verified metadata authority and creator list.",
+      "kind": "Solana program account",
+      "source_date": "2026-12-12"
+    },
+    {
+      "id": "mint-dev-9poWfcFQGb",
+      "url": "https://launch-mint-v1.raydium.io/get/by/mints?ids=9poWfcFQGbziX2kY9kvcqwot6iLFRM3g46ZhEaAihxqB",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public Raydium response",
+      "access_note": "LaunchLab pool and original creator.",
+      "kind": "Raydium Launch Mint API",
+      "source_date": "2026-12-12"
+    },
+    {
+      "id": "mint-dev-9JMeXEWsyH",
+      "url": "https://launch-mint-v1.raydium.io/get/by/mints?ids=9JMeXEWsyHskF4UbfLFx6smLY95SQc2JtHY2vTrDbonk",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public Raydium response",
+      "access_note": "Graduated CPMM control.",
+      "kind": "Raydium Launch Mint API",
+      "source_date": "2026-12-12"
     }
   ]
 }

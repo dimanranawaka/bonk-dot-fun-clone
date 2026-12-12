@@ -8075,5 +8075,172 @@
         ]
       }
     }
+  },
+  "pump_dev_attribution": {
+    "captured_date": "2026-12-12",
+    "evidence": "CONFIRMED ON-CHAIN for the LaunchLab addresses and first trade. CONFIRMED BY OFFICIAL SOURCE for the selected fields and DEV profile links returned by Pump.fun at the captured times.",
+    "method": "Finalized Solana RPC. Verified both existing Ed25519 signatures over the serialized message. Hash the decoded wire transaction and account bytes using SHA-256. Read the coin-header-dev anchor and matching coin object from each public Pump.fun page. The literal source value and indexed_by_pump flag are separate fields.",
+    "test01": {
+      "mint": "9poWfcFQGbziX2kY9kvcqwot6iLFRM3g46ZhEaAihxqB",
+      "signature": "2nT64ny28YYqyg85wXMaNgqKGxrVsc4Scw6GkNHemTjZrV6sY7NhAqwZ46Kmr27iXDmYyqqpGTcV5i5fLMqmBCCm",
+      "slot": 480594928,
+      "utc": "2026-12-12T11:51:18.000Z",
+      "transaction_sha256": "36622a8ebd6d2f52028098fe85b0f9c7a99acbec15aa5b366780f82fbe0a6bf5",
+      "signatures": [
+        {
+          "signer": "3JuazoRHtLQv9jxHFVjXQraq7GeyegGuorLfQp9QEp4k",
+          "verified": true
+        },
+        {
+          "signer": "9poWfcFQGbziX2kY9kvcqwot6iLFRM3g46ZhEaAihxqB",
+          "verified": true
+        }
+      ],
+      "fee_payer": "3JuazoRHtLQv9jxHFVjXQraq7GeyegGuorLfQp9QEp4k",
+      "fee_lamports": 14000,
+      "payer_debit_lamports": 15390600,
+      "program": "LanMV9sAd7wArD4vJFi2qDdfnVhFxYSUg6eADduJ3uj",
+      "instruction": "initialize_v2",
+      "discriminator_hex": "4399af27da102620",
+      "instruction_payer": "3JuazoRHtLQv9jxHFVjXQraq7GeyegGuorLfQp9QEp4k",
+      "instruction_creator": "5bVpZs2DqZZyY4YnxGaaSt9sfwVg3NnHEfwSWNRUfU3k",
+      "creator_signer": false,
+      "creator_writable": false,
+      "creator_lamport_delta": 0,
+      "wrapped_event_creator_at_48": "5bVpZs2DqZZyY4YnxGaaSt9sfwVg3NnHEfwSWNRUfU3k",
+      "pool": "HRvcmFHXBGZdpp7dXby5KUC63nt7FPaEWceFexwD7MUm",
+      "global_config": "6s1xP3hpbAfFoNtUNF8mfHsjr2Bd97JxFJRWLbL6aHuX",
+      "platform": "FfYek5vEz23cMkWsdJwG2oa6EphsvXSHrGpdALN4g6W1",
+      "pool_creator_at_333": "5bVpZs2DqZZyY4YnxGaaSt9sfwVg3NnHEfwSWNRUfU3k",
+      "pool_status": 0,
+      "migration_type": 1,
+      "pool_read_slot": 480597638,
+      "pool_bytes_base64": "9+3j9dfD3kZYBAAAAAAAAPoABgkBAIDGpH6NAwAAeMX7UdECAN50Dj7pzwMA168w/AYAAAAFl2gSww8AACH0Wh0AAAAAABJlyhMAAADP8jMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAVxqOAcjfeCD51ms8c2W40eSvqBt4VMwu91zvWL0Ihn7Z43muccQHrOyvERB3Ee6vHb7tmq6FmYSy3N5CMGKU7oMcYlZ1Vf1+HKz4hVYBp7ogXVTkC9Ex9sJJC12WmejWBpuIV/6rgYT7aH9jRhjANdrEOdwa6ztVmKDwAAAAAAE0hwD3+nnNczNlCgIbsUyAkaw3WpfV297qeuzUwZhIehzQ5HNqc8Gfjln3YWExWyOD19QLKeifEwBWUfKymnZwREUVDGVHW98zH4fl2jFx3j6sb8Ti0X+uozjualeGdcsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "pool_sha256": "ee6c4fd3785341e92bf94c1b5fbea69efa57c87ad4ad530f94524f0306bb3642",
+      "metadata_pda": "7USWEpYq82knbdc7iZGy1TNCZVEVBDnoqJkg9jTTcbiY",
+      "metadata_update_authority": "WLHv2UAZm6z4KyaaELi5pjdbJh6RESMva1Rnn8pJVVh",
+      "metadata_sha256": "8b074ff20ae6db2607108b5f113f086f2d60536f71cc933f8470b02c9f3ad6a2",
+      "raydium_mint_api_creator": "5bVpZs2DqZZyY4YnxGaaSt9sfwVg3NnHEfwSWNRUfU3k",
+      "metadata_creators": [
+        {
+          "address": "WLHv2UAZm6z4KyaaELi5pjdbJh6RESMva1Rnn8pJVVh",
+          "verified": true,
+          "share": 100
+        }
+      ],
+      "first_buy": {
+        "signature": "3JE2v29bxVwqqwKinSYjmZTyK4MYtS5Lnu3bAvjdjScVHgfe1WvMFmGdYvG9UWmWNXSLwQbk2qrqYMdT8G16qkqL",
+        "slot": 480594928,
+        "token_recipient": "7CgG2UJ2WqirVGHKeRhBynQi5a2Tm9M7PtEmadrYepso"
+      }
+    },
+    "pump_public_fields": [
+      {
+        "mint": "9poWfcFQGbziX2kY9kvcqwot6iLFRM3g46ZhEaAihxqB",
+        "coin_url": "https://pump.fun/coin/9poWfcFQGbziX2kY9kvcqwot6iLFRM3g46ZhEaAihxqB",
+        "observed_utc": "2026-12-12T11:58:59.413Z",
+        "source": "indexed",
+        "program": "raydium_launchpad",
+        "platform": "bonk",
+        "initialized": true,
+        "indexed_by_pump": false,
+        "creator_signed_launch": null,
+        "creator": "3JuazoRHtLQv9jxHFVjXQraq7GeyegGuorLfQp9QEp4k",
+        "dev_href": "/profile/3JuazoRHtLQv9jxHFVjXQraq7GeyegGuorLfQp9QEp4k",
+        "launchlab_curve_in_page": "HRvcmFHXBGZdpp7dXby5KUC63nt7FPaEWceFexwD7MUm",
+        "comparison": "payer",
+        "fee_payer": "3JuazoRHtLQv9jxHFVjXQraq7GeyegGuorLfQp9QEp4k",
+        "pool_creator": "5bVpZs2DqZZyY4YnxGaaSt9sfwVg3NnHEfwSWNRUfU3k"
+      },
+      {
+        "mint": "A39FA7hysvEcHDRbN712ZzgMeqZ9YMo4124y8Eq9sy37",
+        "coin_url": "https://pump.fun/coin/A39FA7hysvEcHDRbN712ZzgMeqZ9YMo4124y8Eq9sy37",
+        "observed_utc": "2026-12-12T11:59:01.247Z",
+        "source": "vendor",
+        "program": "non_launchpad",
+        "platform": "non_launchpad",
+        "initialized": false,
+        "indexed_by_pump": false,
+        "creator_signed_launch": null,
+        "creator": "5e2qRc1DNEXmyxP8qwPwJhRWjef7usLyi7v5xjqLr5G7",
+        "dev_href": "/profile/5e2qRc1DNEXmyxP8qwPwJhRWjef7usLyi7v5xjqLr5G7",
+        "comparison": "pool creator",
+        "fee_payer": "3NwWiCzRJHXQhqnZydqwxQvHZh3F2ssbKP19VyjvMeBr",
+        "pool_creator": "5e2qRc1DNEXmyxP8qwPwJhRWjef7usLyi7v5xjqLr5G7"
+      },
+      {
+        "mint": "9uKKRcc5KbdrnG3Ap3QTSu7y7EHbZx8281AnsoJ9eRN2",
+        "coin_url": "https://pump.fun/coin/9uKKRcc5KbdrnG3Ap3QTSu7y7EHbZx8281AnsoJ9eRN2",
+        "observed_utc": "2026-12-12T11:59:19.201Z",
+        "source": "indexed",
+        "program": "raydium_launchpad",
+        "platform": "stonkfun",
+        "initialized": true,
+        "indexed_by_pump": false,
+        "creator_signed_launch": null,
+        "creator": "7qCk3Kt5XZ6eVjG9yCdEoox9Q8eDoxQicuKRoeP3fMYk",
+        "dev_href": "/profile/7qCk3Kt5XZ6eVjG9yCdEoox9Q8eDoxQicuKRoeP3fMYk",
+        "launchlab_curve_in_page": "FsyECPMwffUw6JgqSMVTGtxa4ACrrP2h7maj66PHht1",
+        "comparison": "payer",
+        "fee_payer": "7qCk3Kt5XZ6eVjG9yCdEoox9Q8eDoxQicuKRoeP3fMYk",
+        "pool_creator": "9gKgm5eSZYw5jpTF8LHTyFeoXTgguyGyrPPBYUFd2kU8"
+      },
+      {
+        "mint": "EN3TwsNSVK16RZ1jpnU41DQuUagAqqjv5xhu6VAFYozE",
+        "coin_url": "https://pump.fun/coin/EN3TwsNSVK16RZ1jpnU41DQuUagAqqjv5xhu6VAFYozE",
+        "observed_utc": "2026-12-12T11:59:21.402Z",
+        "source": "indexed",
+        "program": "raydium_launchpad",
+        "platform": "stonkfun",
+        "initialized": true,
+        "indexed_by_pump": false,
+        "creator_signed_launch": null,
+        "creator": "7qCk3Kt5XZ6eVjG9yCdEoox9Q8eDoxQicuKRoeP3fMYk",
+        "dev_href": "/profile/7qCk3Kt5XZ6eVjG9yCdEoox9Q8eDoxQicuKRoeP3fMYk",
+        "launchlab_curve_in_page": "GYro1K8twJCZQ6LZEcBi15dv17xwLnqLT1oWxUcSiE2M",
+        "comparison": "payer",
+        "fee_payer": "7qCk3Kt5XZ6eVjG9yCdEoox9Q8eDoxQicuKRoeP3fMYk",
+        "pool_creator": "9gKgm5eSZYw5jpTF8LHTyFeoXTgguyGyrPPBYUFd2kU8"
+      },
+      {
+        "mint": "67Gcb2zHQZKAv7kLXhNkDQRvP6MYW6MZRAcahKjybonk",
+        "coin_url": "https://pump.fun/coin/67Gcb2zHQZKAv7kLXhNkDQRvP6MYW6MZRAcahKjybonk",
+        "observed_utc": "2026-12-12T12:00:19.330Z",
+        "source": "vendor",
+        "program": "non_launchpad",
+        "platform": "non_launchpad",
+        "initialized": false,
+        "indexed_by_pump": false,
+        "creator_signed_launch": null,
+        "creator": "9MRo1TPWvYVPKGjPNDgcoKnoHVi1zxo4DLkGTM2fM3we",
+        "dev_href": "/profile/9MRo1TPWvYVPKGjPNDgcoKnoHVi1zxo4DLkGTM2fM3we",
+        "comparison": "Graduation and page source only",
+        "raydium_migrate_type": "cpmm",
+        "raydium_migrated_pool": "JB3LuuMbnV5t3LK8kWaJJEyfiWNhpjyTrHXbzh8hGxCT"
+      },
+      {
+        "mint": "9JMeXEWsyHskF4UbfLFx6smLY95SQc2JtHY2vTrDbonk",
+        "coin_url": "https://pump.fun/coin/9JMeXEWsyHskF4UbfLFx6smLY95SQc2JtHY2vTrDbonk",
+        "observed_utc": "2026-12-12T12:00:21.288Z",
+        "source": "indexed",
+        "program": "raydium_launchpad",
+        "platform": "bonk",
+        "initialized": true,
+        "indexed_by_pump": false,
+        "creator_signed_launch": null,
+        "creator": "A3DFKhFnZBV1P7Yjodr93NMyWGChAvYECubPD9vCWSb1",
+        "dev_href": "/profile/A3DFKhFnZBV1P7Yjodr93NMyWGChAvYECubPD9vCWSb1",
+        "launchlab_curve_in_page": "7x3AMtZGhYqE1aXUwgEZFGsa5qibR6PnW1X9PWjPQnn2",
+        "comparison": "Graduation and page source only",
+        "raydium_migrate_type": "cpmm",
+        "raydium_migrated_pool": "GY8zdC7SK5mavmKnDEAxkZ6y3L7nJgQzULpMhLYWNMJ9"
+      }
+    ],
+    "negative_control": {
+      "mint": "ik8Fj36mCuHBFpdnEpThi3LjYhAur5iUgzNLxtuCcgo",
+      "observed_utc": "2026-12-12T11:59:03.302Z",
+      "scope": "Second historical launch with the same payer and creator as Barron. HTTP 200 with no usable DEV or creator in the public response. Excluded from the comparison."
+    },
+    "limits": "INFERRED source-dependent attribution. The account selection algorithm, vendor identity, historical label at launch and later refresh policy remain UNCONFIRMED. No evidence here establishes wallet ownership, a CTO or a fee recipient."
   }
 }

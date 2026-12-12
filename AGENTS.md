@@ -21,3 +21,5 @@ Wallet A deploys and executes. Wallet B passively receives redirected creator re
 The owner requested a [local launchpad](launchpad/README.md) for initial creator selection. Here A signs and pays, and B is the nonsigning LaunchLab creator. Keep this flow separate from the Phase 1.1 reward recipient investigation. Use original user-provided metadata for launches. Keep verification read-only through unsigned previews and local checks. Leave mainnet approval, submission and any public uploads to the owner. Keep server credentials outside the repository.
 
 Relay supports server-only Pinata settings in ignored local environment files. Never print the values, bundle them into the frontend or include them in a commit. Use simulated upload responses in automated checks.
+
+For external DEV labels, compare the public profile link and data source at the capture time against the transaction payer and stored LaunchLab creator. Preserve each observation separately from reward entitlement.

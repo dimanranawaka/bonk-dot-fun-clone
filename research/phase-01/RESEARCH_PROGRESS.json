@@ -232,6 +232,13 @@
     "curve_completed_utc": "2025-07-26T07:07:00Z",
     "result": "The creator was supplied at initialization. No economic takeover is established. A separate Meteora LP fee is attributable to its liquidity provider. The later platform and protocol claims fully reconcile the quote vault."
   },
+  "pump_dev_attribution": {
+    "date": "2026-12-12",
+    "report": "CREATOR_ATTRIBUTION_AND_INDEXING.md#pumpfun-dev-attribution",
+    "evidence": "ONCHAIN_EVIDENCE.json#pump_dev_attribution",
+    "observation": "Three split-payer listings marked indexed showed the payer. The Barron listing marked vendor showed the pool creator. Both source values also occurred on graduated CPMM listings.",
+    "unresolved": "Pump.fun creator selection and historical refresh rules remain unconfirmed. No change to the CTO evidence."
+  },
   "separate_implementation": {
     "date": "2026-12-12",
     "branch": "codex/mainnet-launchpad",

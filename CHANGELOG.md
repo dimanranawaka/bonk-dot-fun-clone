@@ -66,3 +66,8 @@
 - Enabled direct uploads from Relay through the local server using the ignored `.env.local` configuration. Kept all credentials out of the browser.
 - Added image selection and drag and drop, preview, a description, public upload confirmation, links to both IPFS files and automatic metadata URI entry. Preserved JSON export and existing URI support.
 - Tested file handling, consent, upload sequencing and error handling with simulated Pinata responses. No files were published.
+
+## 2026-12-12 — Pump.fun DEV attribution
+
+- Verified the Test01 signatures, initialization, event and pool. Compared Pump.fun's DEV profile and public source fields with Barron, two split-wallet StonkFun launches and two graduated CPMM markets.
+- Recorded the difference between provider labels and LaunchLab creator attribution. The provider's selection rule remains unconfirmed.
