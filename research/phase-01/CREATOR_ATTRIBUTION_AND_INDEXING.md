@@ -24,3 +24,7 @@ For BUNKS use mint `67Gcb2zHQZKAv7kLXhNkDQRvP6MYW6MZRAcahKjybonk`. Its genesis c
 ## Same genesis, different displayed creator
 
 **CONFIRMED ON-CHAIN** for the role split and **CONFIRMED BY OFFICIAL SOURCE** for the fields returned by the providers. For StonkFun comparator mint `9uKKRcc5KbdrnG3Ap3QTSu7y7EHbZx8281AnsoJ9eRN2`, Solscan’s creation payload contains the genesis signature and the fee payer `7qCk3Kt5XZ6eVjG9yCdEoox9Q8eDoxQicuKRoeP3fMYk`. Raydium’s mint response contains the distinct initialized and persisted LaunchLab creator `9gKgm5eSZYw5jpTF8LHTyFeoXTgguyGyrPPBYUFd2kU8`. This is a concrete counterexample to treating “creator” as a universal label. It is an external LaunchLab comparator; BUNKS remains the branded CTO example. [First launch](https://solscan.io/tx/2sXZiB6UeSJv9JVMHhCdtRh9LMQB7iLGo7jPDPELbHfcuu3zMxwvmz3yaL4UYgp5XJww6esaiwj5nmkZiQKbkALV) · [Second launch](https://solscan.io/tx/34gpGbx56gTaX1YZuu4QQikvFy9sfQZWQnK2SipqtR5i3ej7ZBRYzWNqSMvfmAN5WZs8wBUT3EgwGdwT4pXVjaAB) · [Solscan creator field](https://solscan.io/token/9uKKRcc5KbdrnG3Ap3QTSu7y7EHbZx8281AnsoJ9eRN2) · [Raw accounts and indexer fields](ONCHAIN_EVIDENCE.json)
+
+## Phase 1.1 branded example
+
+[The Barron receipt](PRE_GRADUATION_CTO_BARRON_ANALYSIS.md) explains an apparent provider discrepancy on a letsbonk.fun launch. Solscan reports the signer that paid, while Raydium and GeckoTerminal use the LaunchLab creator supplied at genesis. The current creator still matches the emitted value. A takeover needs separate economic or community evidence.

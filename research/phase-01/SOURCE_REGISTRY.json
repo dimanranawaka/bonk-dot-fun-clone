@@ -2226,6 +2226,237 @@
       "retrieval": "Public reference; see access note or linked pinned capture",
       "access_note": "Solana RPC reference",
       "kind": "Solana public chain or RPC documentation"
+    },
+    {
+      "id": "ref-108e983e7e",
+      "url": "https://solscan.io/tx/4Fc2ZZK7sRZ5bBGN9mhxh9Ka9LjsTuS8QmZWUj5MTSxTniGdT8B76w2h6CH376uzsEzgiRuGauJZsGj7yCH1J6Ne",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron • platform configuration history • finalized slot 335839744 via getTransaction",
+      "kind": "Solana public transaction",
+      "source_date": "2025-04-25"
+    },
+    {
+      "id": "ref-818f0cd814",
+      "url": "https://solscan.io/tx/4skYd85bPHggC8fz3mnRmT4dLHjPo7t2XwuV1dgDFHhFfn24VVurQAH51UL5KYq5K2HXmj4JDHUDfSVS7NwcH9FC",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron • platform configuration history • finalized slot 337085792 via getTransaction",
+      "kind": "Solana public transaction",
+      "source_date": "2025-05-01"
+    },
+    {
+      "id": "ref-0fecdddda8",
+      "url": "https://solscan.io/tx/2KPkeSTURCcgQNhgipWrPWyHqF9iDk8d7o5oopFukEYmsovbfzbRKZS5uyfuqtTFFBV8YMzURfs1jFD8beFpt9TX",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron • platform configuration history • finalized slot 337772448 via getTransaction",
+      "kind": "Solana public transaction",
+      "source_date": "2025-05-04"
+    },
+    {
+      "id": "ref-6ce2441ad4",
+      "url": "https://solscan.io/tx/8vFdtjyRKounLctgFJFoVZtjRhUCGa9vSw8dY52ZNv72mHDFYt5gQDjFFcRftvf9du8Qyv1UoTJvDCsUXWmqEba",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron • platform configuration history • finalized slot 343967625 via getTransaction",
+      "kind": "Solana public transaction",
+      "source_date": "2025-06-01"
+    },
+    {
+      "id": "ref-d5e2124e31",
+      "url": "https://solscan.io/tx/4cWNXRrGPgzNNYJj4z16PLvFBqgWY4fvzWKqM8GF9RtBV1YmZnvXG9EnxcxEqQMw28CtEgCNNemGKbeLFW86Q92d",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron • initialize • finalized slot 355811365 via getTransaction",
+      "kind": "Solana public transaction",
+      "source_date": "2025-07-26"
+    },
+    {
+      "id": "ref-e4b7aea83a",
+      "url": "https://solscan.io/tx/CdeCwnegWg2DZCyWVjosjw2op7fBV1W936TsdjJHBLCmMnbspC5ZpNwATXcwAMZaNeRE275K9Uot8jFg8Krn1Zk",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron • first_buy • finalized slot 355811423 via getTransaction",
+      "kind": "Solana public transaction",
+      "source_date": "2025-07-26"
+    },
+    {
+      "id": "ref-233a567bfd",
+      "url": "https://solscan.io/tx/3MSvugnXz2P6ujNJ8Gc2cXXdyXQE4ugkJPddRfBqmR4hXfJ16h1qnye2VYZsMnLfdj3kdZdXKMRmKXJdwJMpfQKP",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron • curve_completion • finalized slot 355812842 via getTransaction",
+      "kind": "Solana public transaction",
+      "source_date": "2025-07-26"
+    },
+    {
+      "id": "ref-88200097d2",
+      "url": "https://solscan.io/tx/54sFCGQs3G1m1ixXSgeNrwRAyHs7MWytk1htnVrYiGtetH3Lgz5DZr12CBwGG3gD1kYghN5WqvrARxbV2axZkmuz",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron • migration • finalized slot 355812859 via getTransaction",
+      "kind": "Solana public transaction",
+      "source_date": "2025-07-26"
+    },
+    {
+      "id": "ref-7f4668ec2f",
+      "url": "https://solscan.io/token/A39FA7hysvEcHDRbN712ZzgMeqZ9YMo4124y8Eq9sy37",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron. Token page. Embedded creator and creation signature.",
+      "kind": "Public data",
+      "sha256": "460d3e355532bdd4265e8a0fbb42e6dd33caa8a19034a30ee5974d69ebc28680",
+      "bytes": 135233
+    },
+    {
+      "id": "ref-fda5e09974",
+      "url": "https://launch-mint-v1.raydium.io/get/by/mints?ids=A39FA7hysvEcHDRbN712ZzgMeqZ9YMo4124y8Eq9sy37",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron. Raydium LaunchLab mint row. Configuration joins can change.",
+      "kind": "Public data",
+      "sha256": "d16674f3660e9e33de2b9286013dc5b49bf672c06c0f51839287107c418c3c63",
+      "bytes": 3117
+    },
+    {
+      "id": "ref-e2c0066eb7",
+      "url": "https://api-v3.raydium.io/pools/info/ids?ids=4jHRKc1K6zEym6Vc1meTXyqhtXjXTyQU3ND2duS2xVe4",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron. Raydium AMM V4 pool ID, program and pair.",
+      "kind": "Public data",
+      "sha256": "4815343652115ca62a8cac01b05ebadbf431c48097e05a8bdbe3b06ea94ad5ee",
+      "bytes": 2115
+    },
+    {
+      "id": "ref-c8d1e2412c",
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/4jHRKc1K6zEym6Vc1meTXyqhtXjXTyQU3ND2duS2xVe4/info",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron. Developer address and completion time.",
+      "kind": "Public data",
+      "sha256": "9c57b6df27cf39e164a7d28ef4dbe386a92d9c384898271eb15b722bb43594b3",
+      "bytes": 3087
+    },
+    {
+      "id": "ref-783c2ad0c1",
+      "url": "https://moccasin-permanent-landfowl-572.mypinata.cloud/ipfs/bafkreiatzmfapxjrmvscqk2z6sxfmqubygojn3wnvtanxlkeribd4a4qxi",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron. Barron launch metadata referenced by Metaplex.",
+      "kind": "Public data",
+      "sha256": "13cb0a07dd316564282b59f4ae564281c19c96eecdacc0dbad448a023e0390ba",
+      "bytes": 286
+    },
+    {
+      "id": "ref-6332350a37",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-sdk-V2/4e4699ee9161e615ae5a1a557329a9fbd39d8a71/src/raydium/launchpad/layout.ts",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "LaunchLab SDK on the default branch immediately before the Barron initialization. Historical payloads take precedence over later extensions.",
+      "kind": "Raydium SDK",
+      "sha256": "e7a34e36a1d83e47b1c266e0175645f7c10783f15fe52811bf849bbd2b4c33bc",
+      "bytes": 1947,
+      "revision": "4e4699ee9161e615ae5a1a557329a9fbd39d8a71",
+      "source_date": "2025-07-25"
+    },
+    {
+      "id": "ref-dc985eb21a",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-sdk-V2/4e4699ee9161e615ae5a1a557329a9fbd39d8a71/src/raydium/launchpad/instrument.ts",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "LaunchLab SDK on the default branch immediately before the Barron initialization. Historical payloads take precedence over later extensions.",
+      "kind": "Raydium SDK",
+      "sha256": "5d7f026396f2a840aca281181fe50c9cbd9271639a96f13d4d2d2dd0d681dfa2",
+      "bytes": 29732,
+      "revision": "4e4699ee9161e615ae5a1a557329a9fbd39d8a71",
+      "source_date": "2025-07-25"
+    },
+    {
+      "id": "ref-b50632086a",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-sdk-V2/4e4699ee9161e615ae5a1a557329a9fbd39d8a71/src/raydium/launchpad/pda.ts",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "LaunchLab SDK on the default branch immediately before the Barron initialization. Historical payloads take precedence over later extensions.",
+      "kind": "Raydium SDK",
+      "sha256": "95c2c018d685c43255fd9167c73bbf7c3787357c1791cd284db4dc4f8107d2a3",
+      "bytes": 3108,
+      "revision": "4e4699ee9161e615ae5a1a557329a9fbd39d8a71",
+      "source_date": "2025-07-25"
+    },
+    {
+      "id": "ref-18d04ab178",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-sdk-V2/e7e5cabe9e3befbb80f96bb36f0a54f445dba029/src/raydium/liquidity/layout.ts",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "AMM V4 byte offsets.",
+      "kind": "Raydium SDK",
+      "sha256": "e08112206d32ec507950f44c5c4cef12d94731b9c2cce2549e329a82f0bb091d",
+      "bytes": 4538,
+      "revision": "e7e5cabe9e3befbb80f96bb36f0a54f445dba029"
+    },
+    {
+      "id": "ref-fbe38c6011",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-docs-v1/2d040c47b2a5c8117c030102798c9ed9660b7f22/products/amm-v4/fees.mdx",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Fee and account semantics. Historical outcomes are independently measured.",
+      "kind": "Raydium documentation",
+      "sha256": "09d2ed49f9f75dc8e9fa7024f7bf15be5be547a88542b0941a7b25314644ec4b",
+      "bytes": 7511,
+      "revision": "2d040c47b2a5c8117c030102798c9ed9660b7f22"
+    },
+    {
+      "id": "ref-cf3e2282e9",
+      "url": "https://raw.githubusercontent.com/raydium-io/raydium-docs-v1/2d040c47b2a5c8117c030102798c9ed9660b7f22/products/amm-v4/accounts.mdx",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Fee and account semantics. Historical outcomes are independently measured.",
+      "kind": "Raydium documentation",
+      "sha256": "4e5229cfa689d4f0accd29899c762b165ac6d7855c9a0e3af2fc09a1f7c4ae3c",
+      "bytes": 14718,
+      "revision": "2d040c47b2a5c8117c030102798c9ed9660b7f22"
+    },
+    {
+      "id": "ref-b45b01e90b",
+      "url": "https://solscan.io/account/CKe7sttrojKAbdq5oiP6eR57Ce4StT6cH1jqFFvN3ACu",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Finalized public account inspected for Barron.",
+      "kind": "Solana account"
+    },
+    {
+      "id": "ref-ed92963c51",
+      "url": "https://solscan.io/account/4jHRKc1K6zEym6Vc1meTXyqhtXjXTyQU3ND2duS2xVe4",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Finalized public account inspected for Barron.",
+      "kind": "Solana account"
+    },
+    {
+      "id": "ref-fb7183183d",
+      "url": "https://solscan.io/account/A7DAbVX1EshtQhpefHPJoRoVdnaWzscutphMJwZ258Ve",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Finalized public account inspected for Barron.",
+      "kind": "Solana account"
+    },
+    {
+      "id": "ref-e2a2a39ac0",
+      "url": "https://solscan.io/account/5VFiYxfYZ3JaAPVnWtJoh6N5aqQRVsWiJgbmQRZ3hcKX",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Finalized public account inspected for Barron.",
+      "kind": "Solana account"
+    },
+    {
+      "id": "ref-84163eb3ff",
+      "url": "https://solscan.io/account/6s1xP3hpbAfFoNtUNF8mfHsjr2Bd97JxFJRWLbL6aHuX",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Finalized public account inspected for Barron.",
+      "kind": "Solana account"
     }
   ]
 }

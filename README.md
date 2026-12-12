@@ -2,6 +2,8 @@
 
 **Phase 1 is partially complete.** This repository documents how BONKfun launches tokens on Solana and how creator, payer and community reward roles behave across a takeover. The 12 December 2026 evidence snapshot includes all 19 requested research deliverables. The [executive summary](research/phase-01/PHASE_1_EXECUTIVE_SUMMARY.md) answers all twenty review questions and identifies the critical open mechanisms.
 
+**Phase 1.1** · [Barron before graduation](research/phase-01/PRE_GRADUATION_CTO_BARRON_ANALYSIS.md) verifies a branded launch with separate payer and creator accounts. Wallet A deploys and executes. Wallet B is a passive beneficiary of redirected rewards.
+
 | Start here | Evidence and decisions |
 |---|---|
 | [System architecture](research/phase-01/BONKFUN_COMPLETE_ARCHITECTURE.md) | Public services, wallet and data flows, ownership boundaries and external dependencies. |

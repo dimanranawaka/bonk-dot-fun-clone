@@ -3,7 +3,7 @@
   "timezone": "Asia/Colombo",
   "phase": 1,
   "status": "partially_complete",
-  "deliverable_status": "All 15 Markdown reports and four evidence/progress registers are present. The critical questions below remain open.",
+  "deliverable_status": "All 19 original Phase 1 files are preserved. Phase 1.1 adds the Barron case report and expands the evidence registers.",
   "scope": "Public read-only research; repository documentation and Git publication authorized. No production implementation or protocol transactions.",
   "architecture_decision": null,
   "phase_2_started": false,
@@ -22,7 +22,8 @@
     "Linked Capybara and Sleepless community statements to signed changes and subsequent payouts.",
     "Expanded all 98 Friendly Takeover USD1 reward transactions, found 64 delegated USD1 credits and measured 120,849 raw USD1 of launch-transaction creator-vault accrual.",
     "Two actual StonkFun Token-2022 launches separate payer A from program-owned creator B; compared finalized pools and divergent Solscan/Raydium creation attribution.",
-    "Completed the feature parity matrix, the A/B/C/D architecture assessment, authority review, 20-question summary and owner-review roadmap."
+    "Completed the feature parity matrix, the A/B/C/D architecture assessment, authority review, 20-question summary and owner-review roadmap.",
+    "Verified Barron’s separate payer and creator at initialize, decoded the last pre-launch platform update, and identified the actual AMM V4 migration and LP burn."
   ],
   "sources_examined": {
     "register": "SOURCE_REGISTRY.json",
@@ -30,7 +31,7 @@
     "method": "Read-only public HTTP GET, published code/releases, finalized mainnet RPC and public explorer or participant testimony. ProgramData snapshots contain header bytes only."
   },
   "evidence_coverage": {
-    "individual_account_snapshots": 98,
+    "individual_account_snapshots": 105,
     "branded_platform_registrations": 4,
     "verified_loader_receipts": 31,
     "launchlab_idl_december_instruction_entries": 29,
@@ -50,7 +51,8 @@
     "fully_expanded_reward_histories": {
       "BUNKS": 85,
       "Friendly Takeover USD1": 98
-    }
+    },
+    "additional_bonkfun_split_payer_launches": 1
   },
   "confirmed_discoveries": [
     "Validated four branded platform registrations; the public Raydium list and BONKfun UI each identify three with an intersection of two.",
@@ -101,8 +103,8 @@
     },
     {
       "id": "Q7",
-      "topic": "BONKfun-specific human A/B split at initialization",
-      "priority": "open"
+      "topic": "Branded split at initialization confirmed. Voluntary identity or consent is unverified and optional for the stated objective.",
+      "priority": "supplemental"
     },
     {
       "id": "Q8",
@@ -134,12 +136,13 @@
     "Start with UNRESOLVED_QUESTIONS.md Q1–Q4. Seek a dated public policy or operator-attributable decision tied to a mint whose BR336 setter and first payout are known.",
     "Reconcile one August 2025 meme-config token across initial creator, destination CPMM pool, LP Fee Key, community wallet, volume interval and effective fees. Reuse existing genesis and migration data.",
     "For pre-graduation behavior, find an authorization and actual settlement while LaunchLab status is 0. Record effective slot and refund/deferral handling.",
-    "Use a publicly documented, owner-attributable BONKfun-sponsored genesis to extend the StonkFun signer proof to the branded route. Preserve third-party label differences.",
+    "Keep payer, recorded creator and passive reward beneficiary separate. Barron proves branded split initialization. A distinct, attributable assignment and payout are needed for a CTO conclusion.",
     "Owner reviews the matrix, options and evidence gaps before deciding whether Phase 2 starts."
   ],
   "resume_files": [
     "PHASE_1_EXECUTIVE_SUMMARY.md",
     "UNRESOLVED_QUESTIONS.md",
+    "PRE_GRADUATION_CTO_BARRON_ANALYSIS.md",
     "CTO_REAL_WORLD_TRANSACTION_ANALYSIS.md",
     "CTO_EVIDENCE.json",
     "ONCHAIN_EVIDENCE.json",
@@ -172,12 +175,16 @@
       {
         "commit": "3956951308b6df0c7d39588d2b0eca2b3803f83a",
         "description": "Prove split-payer LaunchLab creation and compare indexer attribution"
+      },
+      {
+        "commit": "19f4c74ce6373f9eadb66ca184d2522ae30e9f54",
+        "description": "Deliver Phase 1 research package and document remaining evidence gaps"
       }
     ],
     "delivery_commit_lookup": "The delivery commit is the Git commit containing this register; compare git rev-parse HEAD with git ls-remote --heads origin main."
   },
   "validation": {
-    "phase_directory_deliverables": 19,
+    "phase_directory_deliverables": 20,
     "review_questions_answered": 20,
     "architecture_and_fee_flow_diagrams": 3,
     "evidence_checks": [
@@ -187,5 +194,14 @@
       "Chronological uniqueness of both complete transaction ledgers, raw USD1 balance delta and provider fields for the split-payer case"
     ],
     "final_commit_and_push": "Obtain the containing commit hash from Git; the delivery response records a direct local/live-GitHub comparison."
+  },
+  "phase_1_1": {
+    "subject": "Barron",
+    "mint": "A39FA7hysvEcHDRbN712ZzgMeqZ9YMo4124y8Eq9sy37",
+    "pool": "4jHRKc1K6zEym6Vc1meTXyqhtXjXTyQU3ND2duS2xVe4",
+    "status": "genesis_and_migration_verified",
+    "question": "Q4",
+    "report": "PRE_GRADUATION_CTO_BARRON_ANALYSIS.md",
+    "owner_clarification": "Wallet A deploys and executes. Wallet B passively receives redirected reward payments. Historical creator changes and assigning B as creator are outside the goal."
   }
 }

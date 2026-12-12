@@ -39,3 +39,8 @@
 - Completed all 19 Phase 1 research deliverables and indexed them in the README.
 - Published the feature inventory, four architecture alternatives, authority review, proposed Phase 2 roadmap and answers to all twenty review questions.
 - Preserved all 507 delegated record snapshots and documented the read-only follow-up tests for critical open mechanisms. Phase 1 is partially complete pending stronger public evidence.
+
+## 2026-12-12 — Phase 1.1 Barron launch and graduation
+
+- Verified the payer and the distinct nonsigning creator on a letsbonk.fun initialization. Recorded the owner’s Wallet A and passive Wallet B requirements.
+- Reconstructed the pre-launch platform update and verified curve completion, AMM V4 migration and the full LP mint and burn. Preserved the original 51-transaction comparison.

@@ -11,3 +11,7 @@ At each significant milestone, update the README, changelog and progress as appl
 ## Resuming the Phase 1 evidence review
 
 Read the executive summary, progress register and unresolved questions before collecting more data. The evidence registers include capture slots, raw bytes, signed transactions and separate confidence grades for community testimony and economic assignments. The project remote is `https://github.com/dimanranawaka/bonk-dot-fun-clone.git`. Verify synchronization against the live branch at research milestones and preserve all existing commits.
+
+## Phase 1.1 wallet roles
+
+Wallet A deploys and executes. Wallet B passively receives redirected creator rewards. Preserve the original creator. Track initial creator selection, any later beneficiary assignment, and each payment separately. Check the mint, pool, slot, quote asset and program before attributing activity in a shared vault. Resume the Barron case from its [report](research/phase-01/PRE_GRADUATION_CTO_BARRON_ANALYSIS.md).
