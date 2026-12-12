@@ -24,11 +24,12 @@
     "Two actual StonkFun Token-2022 launches separate payer A from program-owned creator B; compared finalized pools and divergent Solscan/Raydium creation attribution.",
     "Completed the feature parity matrix, the A/B/C/D architecture assessment, authority review, 20-question summary and owner-review roadmap.",
     "Verified Barron’s separate payer and creator at initialize, decoded the last pre-launch platform update, and identified the actual AMM V4 migration and LP burn.",
-    "Reconciled the entire Barron quote vault. Separated a zero-credit legacy creator-vault reference from a different mint and traced independent LP fee receipts."
+    "Reconciled the entire Barron quote vault. Separated a zero-credit legacy creator-vault reference from a different mint and traced independent LP fee receipts.",
+    "Screened every in-window BR336 receipt, including a contemporaneous BUNKS collection. Checked both generations of vault seeds, eight program account queries and the project website archived on 27 July 2025."
   ],
   "sources_examined": {
     "register": "SOURCE_REGISTRY.json",
-    "entries": 241,
+    "entries": 326,
     "method": "Read-only public HTTP GET, published code/releases, finalized mainnet RPC and public explorer or participant testimony. ProgramData snapshots contain header bytes only."
   },
   "evidence_coverage": {
@@ -56,7 +57,9 @@
     "additional_bonkfun_split_payer_launches": 1,
     "barron_successful_curve_receipts": 561,
     "barron_trade_events": 557,
-    "barron_mint_only_pre_migration_receipts": 6
+    "barron_mint_only_pre_migration_receipts": 6,
+    "barron_window_br336_receipts": 324,
+    "barron_window_br336_matching_receipts": 0
   },
   "confirmed_discoveries": [
     "Validated four branded platform registrations; the public Raydium list and BONKfun UI each identify three with an intersection of two.",
@@ -64,7 +67,8 @@
     "BUNKS originally paid its historical creator, then paid the publicly named community wallet after a one-byte signed assignment. Capybara’s announced multisig matches its delegate; Sleepless separately described its change.",
     "Two actual StonkFun CPI initializations demonstrate distinct paying/signing A and program-owned, non-transaction-signing B as PoolState.creator. Raydium and Solscan show different creator fields for the same mint.",
     "A later USD1 mint accrued 120849 raw quote units to the original creator vault at launch, later reassigned the BR336 delegate, and made 64 positive USD1 credits to that delegate.",
-    "Current Raydium and historical BONKfun fee arrangements depend on pool generation, quote asset, rights and the effective configuration."
+    "Current Raydium and historical BONKfun fee arrangements depend on pool generation, quote asset, rights and the effective configuration.",
+    "Barron’s declared creator differed from its payer at launch. The platform collected 3.630733610 WSOL and the protocol 0.907683550 WSOL after migration. No in-window BR336 receipt references Barron."
   ],
   "unsuccessful_attempts": [
     "Several exact provider pages returned generic HTML, HTTP 403/404, or omitted a token-specific creation field. Axiom and Birdeye BUNKS creator/beneficiary derivations remain unverified.",
@@ -72,7 +76,8 @@
     "Public sources did not establish five separately attested, named BONKfun approval decisions, current eligibility/rejection or a documented reversal.",
     "Standard finalized RPC supplies current account bytes and historical transaction metadata, not archived arbitrary before/after account images.",
     "A full August 2025 dual-reward volume-period reconciliation or an economic pre-graduation CTO was not recovered.",
-    "No split-at-genesis example was found in the dedicated BONKfun comparison. The external StonkFun proof concerns a program-owned beneficiary and cannot establish a human attribution or consent."
+    "No split-at-genesis example was found in the dedicated BONKfun comparison. The external StonkFun proof concerns a program-owned beneficiary and cannot establish a human attribution or consent.",
+    "Barron. No named CTO decision, date, change in reward rights, or original or redirected creator-payee receipt was found. The only DEX order in the response was a later token profile purchase. An unlinked treasury settlement remains unverified."
   ],
   "outstanding_questions": [
     {
@@ -139,7 +144,7 @@
   "next_steps": [
     "Start with UNRESOLVED_QUESTIONS.md Q1–Q4. Seek a dated public policy or operator-attributable decision tied to a mint whose BR336 setter and first payout are known.",
     "Reconcile one August 2025 meme-config token across initial creator, destination CPMM pool, LP Fee Key, community wallet, volume interval and effective fees. Reuse existing genesis and migration data.",
-    "For pre-graduation behavior, find an authorization and actual settlement while LaunchLab status is 0. Record effective slot and refund/deferral handling.",
+    "Q4 remains open after Barron. Seek a signed assignment or attributed decision naming a payee while status is 0, followed by a payment or an authoritative deferral rule and corresponding settlement. Reuse the Barron full ledger and the contemporaneous BUNKS match as controls.",
     "Keep payer, recorded creator and passive reward beneficiary separate. Barron proves branded split initialization. A distinct, attributable assignment and payout are needed for a CTO conclusion.",
     "Owner reviews the matrix, options and evidence gaps before deciding whether Phase 2 starts."
   ],
@@ -187,6 +192,10 @@
       {
         "commit": "2bb557978199b34c10271fabf100dd4875542cc2",
         "description": "Verify Barron's split LaunchLab initialization, historical platform terms and AMM V4 graduation"
+      },
+      {
+        "commit": "9e0dd9a0948f47f85fb0cf7ab5586049db6b7b60",
+        "description": "Reconcile every Barron curve trade and distinguish Meteora LP income from creator rewards"
       }
     ],
     "delivery_commit_lookup": "The delivery commit is the Git commit containing this register; compare git rev-parse HEAD with git ls-remote --heads origin main."
@@ -200,7 +209,8 @@
       "Base58 public key and signature lengths, registered admin/PDA derivation for all four BONKfun platform accounts and seeds for all sampled global configs",
       "Per-case signed assignment, unchanged launch creator, graduated pool, and positive following credit",
       "Chronological uniqueness of both complete transaction ledgers, raw USD1 balance delta and provider fields for the split-payer case",
-      "Barron. Linked all 557 trade events to both vaults and to each adjacent reserve state. Reconciled both fee collections, LP burn and distinct DAMM V2 position owner."
+      "Barron. Linked all 557 trade events to both vaults and to each adjacent reserve state. Reconciled both fee collections, LP burn and distinct DAMM V2 position owner.",
+      "All 324 BR336 receipts in the Barron launch window used 00 with 33 accounts, CPMM and the lock program. No watched-key overlap. Recovered the matching BUNKS receipt from the earlier ledger."
     ],
     "final_commit_and_push": "Obtain the containing commit hash from Git; the delivery response records a direct local/live-GitHub comparison."
   },
@@ -208,13 +218,18 @@
     "subject": "Barron",
     "mint": "A39FA7hysvEcHDRbN712ZzgMeqZ9YMo4124y8Eq9sy37",
     "pool": "4jHRKc1K6zEym6Vc1meTXyqhtXjXTyQU3ND2duS2xVe4",
-    "status": "curve_and_secondary_market_reconciled",
+    "status": "case_investigated_Q4_open",
     "question": "Q4",
     "report": "PRE_GRADUATION_CTO_BARRON_ANALYSIS.md",
     "owner_clarification": "Wallet A deploys and executes. Wallet B passively receives redirected reward payments. Historical creator changes and assigning B as creator are outside the goal.",
     "confirmed_platform_fee_raw": 3630733610,
     "confirmed_protocol_fee_raw": 907683550,
     "unexplained_curve_quote_raw": 0,
-    "secondary_market": "2jofv9ZWje2v9vWUdhK1BnUK5PabLHtUhunuF3VwbKwD"
+    "secondary_market": "2jofv9ZWje2v9vWUdhK1BnUK5PabLHtUhunuF3VwbKwD",
+    "cto_approval_utc": null,
+    "verified_redirected_reward_beneficiary": null,
+    "graduation_utc": "2025-07-26T07:07:06Z",
+    "curve_completed_utc": "2025-07-26T07:07:00Z",
+    "result": "The creator was supplied at initialization. No economic takeover is established. A separate Meteora LP fee is attributable to its liquidity provider. The later platform and protocol claims fully reconcile the quote vault."
   }
 }

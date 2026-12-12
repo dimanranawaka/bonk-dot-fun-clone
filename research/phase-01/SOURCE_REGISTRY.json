@@ -2722,6 +2722,303 @@
       "retrieval": "Public read of linked source",
       "access_note": "Barron. Historical account and signature cross-check.",
       "kind": "Solana account"
+    },
+    {
+      "id": "ref-8ef7c49cf0",
+      "url": "https://api.dexscreener.com/orders/v1/solana/A39FA7hysvEcHDRbN712ZzgMeqZ9YMo4124y8Eq9sy37",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron. Payment is for tokenProfile. No communityTakeover order in the response.",
+      "kind": "Public data",
+      "sha256": "99cacfd792917bd4bf70f98c865868b33c56932f5cd9e7dada1e7246b985c50b",
+      "bytes": 182
+    },
+    {
+      "id": "ref-244e6ac952",
+      "url": "https://api.dexscreener.com/token-pairs/v1/solana/A39FA7hysvEcHDRbN712ZzgMeqZ9YMo4124y8Eq9sy37",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron. Public pair and linked website.",
+      "kind": "Public data",
+      "sha256": "f44cd1bc8b6ed89c01c86ade627a3d48e74e1943df96900dc117efcbcdb454f7",
+      "bytes": 1323
+    },
+    {
+      "id": "ref-7f30eaa188",
+      "url": "https://gmgn.ai/sol/token/A39FA7hysvEcHDRbN712ZzgMeqZ9YMo4124y8Eq9sy37",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron. Only a public shell. No verifiable historical CTO designation.",
+      "kind": "Public data",
+      "sha256": "2a86b19e7b3ccc7e4bfb488a29bf88fc98738f6acb0a9038be26ff67c7e4f3e7",
+      "bytes": 64041
+    },
+    {
+      "id": "ref-4612a45cac",
+      "url": "https://archive.org/wayback/available?url=officialbarrontrump.us&timestamp=20250726070706",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron. Nearest archived site lookup for the launch day.",
+      "kind": "Public data",
+      "sha256": "a73cc382e6284c98ed5b9cf8fb23a910bb1b305384606addab6f632a2dbbe4bd",
+      "bytes": 252
+    },
+    {
+      "id": "ref-90167b484a",
+      "url": "https://archive.org/wayback/available?url=officialbarrontrump.us/assets/index-CgczcDYy.js&timestamp=20250727",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron. Nearest dated archive of the associated JavaScript asset.",
+      "kind": "Public data",
+      "sha256": "c642fa0df563918a17473af93524e7c7aa60f3759cddb4f71c60d28e1d516d65",
+      "bytes": 295
+    },
+    {
+      "id": "ref-d46bd4f446",
+      "url": "https://officialbarrontrump.us/app.js",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron. Later site script references a different asset. Do not assign it to this mint.",
+      "kind": "Public data",
+      "sha256": "ed86fab916f633123b7a174397a16e97f14b3c01a45c717dbf78abc59e6f6bc5",
+      "bytes": 21698
+    },
+    {
+      "id": "ref-00e4c68a06",
+      "url": "https://web.archive.org/web/20250727074849id_/https://officialbarrontrump.us/",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron. July 27 archived page points to assets/index-CgczcDYy.js.",
+      "kind": "Public data",
+      "sha256": "e3a047a36cb0c100aa023d4fcbf18a06af7397eed6851565fe86a8948f930eb4",
+      "bytes": 625,
+      "source_date": "2025-07-27"
+    },
+    {
+      "id": "ref-1723847426",
+      "url": "https://web.archive.org/web/20250727074849id_/https://officialbarrontrump.us/assets/index-CgczcDYy.js",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron. July 27 archived token page script including the exact Barron mint. Text only.",
+      "kind": "Public data",
+      "sha256": "da072b28bede99ba30ef5c688dcf1ce8757a9b9f77b555f290605d14b455094c",
+      "bytes": 279305,
+      "source_date": "2025-07-27"
+    },
+    {
+      "id": "ref-69daa5905c",
+      "url": "https://web.archive.org/web/20250727080506id_/https://officialbarrontrump.us/assets/index-CgczcDYy.js",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Timestamp of capture identified by the archive API. The earlier replay URL resolves the referenced launch-era asset.",
+      "kind": "Archived project site",
+      "source_date": "2025-07-27"
+    },
+    {
+      "id": "ref-e88625ba80",
+      "url": "https://raw.githubusercontent.com/metaplex-foundation/mpl-token-metadata/23aee718e723578ee5df411f045184e0ac9a9e63/clients/js/src/generated/instructions/collect.ts",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Metaplex Collect. Discriminator 54.",
+      "kind": "Metaplex generated client",
+      "sha256": "2a5306fbdbd2e20ef819c367cedfb4b0e67e242935e6eb5a726d618291cb8a8e",
+      "bytes": 2615,
+      "revision": "23aee718e723578ee5df411f045184e0ac9a9e63",
+      "source_date": "2025-02-02"
+    },
+    {
+      "id": "ref-6699855cfa",
+      "url": "https://solscan.io/tx/8xWq2qoded8kWT6aff8ZzJrN4EwbsQX8L95Lz78ukkvbgdtdg9LLmiFz6tnMgXB7RXKgq41RCEE88FyDbjaS4T8",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron • BR336 comparison or metadata collection • finalized slot 355812094 via getTransaction",
+      "kind": "Solana public transaction",
+      "source_date": "2025-07-26"
+    },
+    {
+      "id": "ref-4297aba45c",
+      "url": "https://solscan.io/tx/3ggms3HwVwa5hRHcAycMuj3aLyY7u9oX64TdagDV7fZVSMj2xFNfMjTF9jV8tzkUPwYowgxoqeWeQpLhGJAbKRBT",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron • BR336 comparison or metadata collection • finalized slot 355812185 via getTransaction",
+      "kind": "Solana public transaction",
+      "source_date": "2025-07-26"
+    },
+    {
+      "id": "ref-426de20378",
+      "url": "https://solscan.io/tx/33tpAtaZmMqvxHJKX6mNVHU1JvLeorF6kaKSCw3ZffLas4kLMuNFHSHUXDJuNv6yN4hcLM89Uyhc9Xh3gdBuQg5E",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron • BR336 comparison or metadata collection • finalized slot 446607240 via getTransaction",
+      "kind": "Solana public transaction",
+      "source_date": "2026-09-13"
+    },
+    {
+      "id": "ref-b2eeba8177",
+      "url": "https://solscan.io/tx/3aQfA4rASnnwVHDAGYwoDsYt3efVvHWsxzUoXpwgUNENEbLj6xGNKf63zg5btTP98aPbV4Be6HQr3EKBx82wZzkD",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron • BR336 comparison or metadata collection • finalized slot 479882975 via getTransaction",
+      "kind": "Solana public transaction",
+      "source_date": "2026-12-10"
+    },
+    {
+      "id": "ref-fb8cd3f82d",
+      "url": "https://solscan.io/tx/3cK4FfueRDbTCKxiuNtx1A7M3fhrLAELS9WV89NbH4KbQTpVmyNr3vo5DrmXMpH6PaezHrHnNoYkExaawfEtDuXu",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron • isolated System Program credit • finalized slot 355812715 via getTransaction",
+      "kind": "Solana public transaction",
+      "source_date": "2025-07-26"
+    },
+    {
+      "id": "ref-ed3241a738",
+      "url": "https://solscan.io/tx/4jjjDMypm22P4EgB7qLgcZpEuTeZzMRixBSJMoFS2bMTpxHQ3UcvU8g69v5pyASftjwbt7m3BaXKBA1FDb1NaY8W",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron • isolated System Program credit • finalized slot 355812714 via getTransaction",
+      "kind": "Solana public transaction",
+      "source_date": "2025-07-26"
+    },
+    {
+      "id": "ref-9e42aea8a4",
+      "url": "https://solscan.io/tx/54Duv6Pt5umGzRfTvk6o3gZ64tLY6TmR8gKY32vj59HGUadL1h2CqP2CmwtrjjyqVXPGgu4ccMYAGPpGM9cBxPDa",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron • isolated System Program credit • finalized slot 355811898 via getTransaction",
+      "kind": "Solana public transaction",
+      "source_date": "2025-07-26"
+    },
+    {
+      "id": "ref-c5fffb8799",
+      "url": "https://solscan.io/tx/3mdNwMpChfkQzto1YbtDC7E1XiE2vvcT2jnrt13arsvF7vKRHiSa64A1nmm7DMGZoSMPNWF1XqDJqBuqnZjEJv76",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron • isolated System Program credit • finalized slot 355811898 via getTransaction",
+      "kind": "Solana public transaction",
+      "source_date": "2025-07-26"
+    },
+    {
+      "id": "ref-244401f03f",
+      "url": "https://solscan.io/tx/2NUySF1Y2nmnEWWJPsDcapEnhJiXpECPPk67oGJNcrcepSMuPHqM5aiUuSgyrw9zmMCx8ze9sVV24u34Fb62oNrY",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron • isolated System Program credit • finalized slot 355811736 via getTransaction",
+      "kind": "Solana public transaction",
+      "source_date": "2025-07-26"
+    },
+    {
+      "id": "ref-9048f40095",
+      "url": "https://solscan.io/tx/4trC42PDUDs7VNwmtHRmsEANGZrcrpupkWSfJabJPoq8xYdWUowWvVVzxVQqGCoRuuqwZyXhAkFPwH8wYX3jtQNw",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron • isolated System Program credit • finalized slot 355811735 via getTransaction",
+      "kind": "Solana public transaction",
+      "source_date": "2025-07-26"
+    },
+    {
+      "id": "ref-ca2f7c0b9f",
+      "url": "https://solscan.io/tx/bGhhx3LDFsfbMUx9868e9XVZao4MZdB2gM2R7hGSjUDJSCtSRVx16SgwrZgnXv2JVphPiPuwYgwzJ6GPR24kJcf",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Barron • isolated System Program credit • finalized slot 355811396 via getTransaction",
+      "kind": "Solana public transaction",
+      "source_date": "2025-07-26"
+    },
+    {
+      "id": "ref-ecc9398d49",
+      "url": "https://github.com/raydium-io/raydium-sdk-V2/blob/4e4699ee9161e615ae5a1a557329a9fbd39d8a71/src/raydium/launchpad/instrument.ts#L24-L115",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Browsable permalink for ref-dc985eb21a. Digest is recorded on the raw source entry.",
+      "kind": "Pinned file in source repository",
+      "revision": "4e4699ee9161e615ae5a1a557329a9fbd39d8a71",
+      "source_date": "2025-07-25"
+    },
+    {
+      "id": "ref-4df4dea286",
+      "url": "https://github.com/raydium-io/raydium-sdk-V2/blob/4e4699ee9161e615ae5a1a557329a9fbd39d8a71/src/raydium/launchpad/layout.ts",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Browsable permalink for ref-6332350a37. Digest is recorded on the raw source entry.",
+      "kind": "Pinned file in source repository",
+      "revision": "4e4699ee9161e615ae5a1a557329a9fbd39d8a71",
+      "source_date": "2025-07-25"
+    },
+    {
+      "id": "ref-3816960e59",
+      "url": "https://github.com/raydium-io/raydium-sdk-V2/blob/4e4699ee9161e615ae5a1a557329a9fbd39d8a71/src/raydium/launchpad/pda.ts#L58-L73",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Browsable permalink for ref-b50632086a. Digest is recorded on the raw source entry.",
+      "kind": "Pinned file in source repository",
+      "revision": "4e4699ee9161e615ae5a1a557329a9fbd39d8a71",
+      "source_date": "2025-07-25"
+    },
+    {
+      "id": "ref-da45ea893b",
+      "url": "https://github.com/MeteoraAg/damm-v2-sdk/blob/a9958761ed5c2ce29a6d7498c09b85eac5f28353/src/idl/cp_amm.json",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Browsable permalink for ref-a785fed576. Digest is recorded on the raw source entry.",
+      "kind": "Pinned file in source repository",
+      "revision": "a9958761ed5c2ce29a6d7498c09b85eac5f28353",
+      "source_date": "2025-07-18"
+    },
+    {
+      "id": "ref-b07de313f5",
+      "url": "https://github.com/raydium-io/raydium-sdk-V2/blob/e7e5cabe9e3befbb80f96bb36f0a54f445dba029/src/raydium/liquidity/layout.ts",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Browsable permalink for ref-18d04ab178. Digest is recorded on the raw source entry.",
+      "kind": "Pinned file in source repository",
+      "revision": "e7e5cabe9e3befbb80f96bb36f0a54f445dba029"
+    },
+    {
+      "id": "ref-a3dbd4b5b7",
+      "url": "https://github.com/raydium-io/raydium-docs-v1/blob/2d040c47b2a5c8117c030102798c9ed9660b7f22/products/amm-v4/fees.mdx",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Browsable permalink for ref-fbe38c6011. Digest is recorded on the raw source entry.",
+      "kind": "Pinned file in source repository",
+      "revision": "2d040c47b2a5c8117c030102798c9ed9660b7f22"
+    },
+    {
+      "id": "ref-6b99db24ed",
+      "url": "https://github.com/metaplex-foundation/mpl-token-metadata/blob/23aee718e723578ee5df411f045184e0ac9a9e63/clients/js/src/generated/instructions/collect.ts",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "Browsable permalink for ref-e88625ba80. Digest is recorded on the raw source entry.",
+      "kind": "Pinned file in source repository",
+      "revision": "23aee718e723578ee5df411f045184e0ac9a9e63",
+      "source_date": "2025-02-02"
+    },
+    {
+      "id": "ref-8302167d0e",
+      "url": "https://solscan.io/tx/4J5JDDiZ9pyg2HTz7Sfs8oFYcBBJXHEz2xhyi8ncXYMknUc42otdXU1XqWhStVuy23XVPJ3vfbQwbRW6YyWSfHS1",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "BUNKS. Earlier Phase 1 CPMM migration used as comparator.",
+      "kind": "Solana public transaction",
+      "source_date": "2025-07-25"
+    },
+    {
+      "id": "ref-7a23621a07",
+      "url": "https://solscan.io/tx/HYT2uErMx9QMyHJaC2bkWMPCsTTBxXhwkWVRrGAbL8MgAwTPWTouCw4UgU8wQFSQRUUQt5UFh4FvSTheZSyVh2u",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "BUNKS. Earlier Phase 1 signed assignment referenced for comparison.",
+      "kind": "Solana public transaction",
+      "source_date": "2025-07-28"
+    },
+    {
+      "id": "ref-607daec43b",
+      "url": "https://solscan.io/tx/bwgjNxC9cf38wLDpJM7kibyVPKKMQnAJ5f8pz7TGHTbMNzQJ56wkErhL26R4D4RB9iEpUuu9rbpEj2twktMay5y",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public read of linked source",
+      "access_note": "BUNKS. Earlier Phase 1 signed next record activity referenced for comparison.",
+      "kind": "Solana public transaction",
+      "source_date": "2025-07-28"
     }
   ]
 }

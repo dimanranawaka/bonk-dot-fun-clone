@@ -36,3 +36,7 @@ The labels apply to individual claims. **CONFIRMED ON-CHAIN** identifies decoded
 ## Size and strength of the case evidence
 
 **CONFIRMED ON-CHAIN**. Eleven mints have a signed beneficiary assignment and a later credit, including ten SOL-quoted markets and one USD1 market. The case corpus includes full reward-address ledgers of 85 and 98 receipts for BUNKS and FTO. **SUPPORTED BY TRANSACTION EVIDENCE**. BUNKS, Capybara and Sleepless publicly describe BONKfun’s involvement. Two of those statements name the wallet matched on-chain. BELIEFLESS independently identifies its assigned community treasury. The remaining assignments are useful comparisons; public sources did not independently establish five official review decisions. [Case files](CTO_REAL_WORLD_TRANSACTION_ANALYSIS.md) · [Evidence register](CTO_EVIDENCE.json)
+
+## Phase 1.1 — Barron and the pre-graduation question
+
+[The dedicated report](PRE_GRADUATION_CTO_BARRON_ANALYSIS.md) verifies separate deployment and creator roles on the branded platform at genesis. It reconciles all 557 trades and identifies an independent Meteora LP payment. The 324 BR336 collections in the launch window include BUNKS and no Barron match. No dated Barron reward reassignment was verified. The passive Wallet B objective remains independent of the recorded creator. Q4 stays open.

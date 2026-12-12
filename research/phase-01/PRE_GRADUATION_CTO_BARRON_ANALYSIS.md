@@ -5,6 +5,16 @@ All timestamps are UTC. The takeover report is a lead. The public name of the to
 
 **The two wallets were already different at creation.** The payer signed for the launch and passed a separate, read-only creator account. The creator in the signed message, its creation event and the surviving curve account agree. A later takeover cannot explain that initial difference. A separate reward decision, transfer or enforceable entitlement would be needed to establish Wallet B. [Signed initialization](https://solscan.io/tx/4cWNXRrGPgzNNYJj4z16PLvFBqgWY4fvzWKqM8GF9RtBV1YmZnvXG9EnxcxEqQMw28CtEgCNNemGKbeLFW86Q92d) · [Finalized account bytes and instruction data](ONCHAIN_EVIDENCE.json)
 
+### Decision for Q4
+
+| Question | Result |
+|---|---|
+| When did it graduate? | **CONFIRMED ON-CHAIN.** Curve complete on 26 July 2025 at 07:07:00 UTC. V4 migration at 07:07:06 UTC. |
+| Was a beneficiary assigned or changed? | A distinct creator was declared at launch. A creator-reward entitlement at launch, its initial payee and any later Wallet B are **UNCONFIRMED**. |
+| Where did the fees go? | All 557 trades reconcile. Platform and protocol claims consumed the remaining 4.538417160 WSOL after migration. A separate Meteora LP claimed its own fees. |
+| Was BR336 involved? | No Barron match in 324 program receipts during the launch window. One receipt positively matches BUNKS. No Barron delegate record surfaced. |
+| When was CTO approved? | **UNCONFIRMED.** No dated BONKfun or external decision was verified. The DEX profile order came after graduation. Q4 remains open. |
+
 ## 1. Establish the identities first
 
 | Role | Public evidence |
@@ -46,7 +56,7 @@ All timestamps are UTC. The takeover report is a lead. The public name of the to
 
 **CONFIRMED ON-CHAIN.** The trading window from initialization to the last successful buy lasted 585 seconds. Graduation followed six seconds later. Migration signer `RAYzrepoBdjSFg7MZj2vy4XBSv2azKRXC72ztUMZMJB` moved 206,900,000 Barron and 85.000000159 WSOL into the AMM. It minted and burned all 4,193,625,119,827 issued LP units in the same transaction. [LP mint](https://solscan.io/account/A7DAbVX1EshtQhpefHPJoRoVdnaWzscutphMJwZ258Ve) supply was zero at slot 480561787. The migration establishes no creator-owned LP or Fee Key. The pool’s `open_time` of zero is not a graduation timestamp.
 
-[On-chain register](ONCHAIN_EVIDENCE.json) · [Sources and revisions](SOURCE_REGISTRY.json) · [Q4 and Q7](UNRESOLVED_QUESTIONS.md)
+[On-chain register](ONCHAIN_EVIDENCE.json) · [CTO records](CTO_EVIDENCE.json) · [Sources and revisions](SOURCE_REGISTRY.json) · [Q4 and Q7](UNRESOLVED_QUESTIONS.md)
 
 ## 4. Where every unit of the curve fees went
 
@@ -73,7 +83,7 @@ The platform claim credited token account `GqTbm2b7vdNwsysKAeEqUusrySDAwdZtSj1vZ
 
 **CONFIRMED ON-CHAIN.** A [0.02 WSOL buy at 07:06:47](https://solscan.io/tx/4fxbH8KqdqkM1vVUmJptvKwUrjrSCb5svEp4zhMesRPtDaz6YBoKBUkzEq9B18a8mbnsAGzPdzfiMBbcAyRQK8dW), slot 355812809, was the sole successful curve trade including the two extra vault addresses. Its 18 LaunchLab accounts include the legacy creator vault `GYSwnSYL6BQs6jEkJCyHtR5ZpDZmXXdDGaG18pjMHmPS` and legacy platform vault `AMWjewk8jvQkqyrUv5cowmbQdoS2ChbJopXXPtVqKtch`. Neither had a funded account before or after. The creator address had no SPL balance entry and no token transfer. All 20,000,000 raw WSOL entered the curve quote vault. The event recorded 50,000 protocol and 200,000 platform units and status 0. Supplying an account meta establishes no payment.
 
-A positive control rules out a misleading attribution. The same two launch keys initialized [a different token on 28 July](https://solscan.io/tx/2ZM4h4Pb1oEg6zXywQrt9GeYwruoWKA4w4JnCeaQFU8DVe2N1NTk1z8tpG9ibcPLNfECA9wwn14PZU7QHU7Yxx29), `ik8Fj36mCuHBFpdnEpThi3LjYhAur5iUgzNLxtuCcgo`. On 30 September its pool funded the shared vault in [two](https://solscan.io/tx/3JXWmSuwu9H4E8QXS88LKcGQZgvLYf5DJSyjU3mTgVTxcXRKAFXyekPm195URSWD1yo9N3qqnc2kwBivi75BDNA8) [trades](https://solscan.io/tx/2GMF2rHmvBjejndoJK2toeaKyBqjTsnDyMd7ELCeU4VHqyJCG4rGkteepujhskriVNBBcBHSG6K19scMnZAK4PYv), from 0 to 495,000 and then 983,565 raw WSOL. Neither transaction references Barron. The later vault snapshot contains 983,565 units. No part of that observed balance needs to be attributed to Barron.
+A positive control rules out a misleading attribution. The same two launch keys initialized [a different token on 28 July](https://solscan.io/tx/2ZM4h4Pb1oEg6zXywQrt9GeYwruoWKA4w4JnCeaQFU8DVe2N1NTk1z8tpG9ibcPLNfECA9wwn14PZU7QHU7Yxx29), `ik8Fj36mCuHBFpdnEpThi3LjYhAur5iUgzNLxtuCcgo`. On 30 September its pool funded the shared vault in a [first trade](https://solscan.io/tx/3JXWmSuwu9H4E8QXS88LKcGQZgvLYf5DJSyjU3mTgVTxcXRKAFXyekPm195URSWD1yo9N3qqnc2kwBivi75BDNA8) and a [second trade](https://solscan.io/tx/2GMF2rHmvBjejndoJK2toeaKyBqjTsnDyMd7ELCeU4VHqyJCG4rGkteepujhskriVNBBcBHSG6K19scMnZAK4PYv), from 0 to 495,000 and then 983,565 raw WSOL. Neither transaction references Barron. The later vault snapshot contains 983,565 units. No part of that observed balance needs to be attributed to Barron.
 
 ## 5. A second pool existed while the curve was open
 
@@ -101,3 +111,38 @@ In [one post-migration V4 swap](https://solscan.io/tx/5E4P3bH81CiPYrjZ7x26QU5UuU
 1. Sort by slot and transaction index. Match the 146-byte LaunchLab self-CPI prefix and the pool at offset 16. Decode little-endian protocol and platform amounts at 120 and 128. Preserve the trailing value at 136. Direction and status are at 144 and 145. Later event layouts have different lengths.
 2. Link each pair of before and after reserves to the adjacent trade. For each trade the signed quote-vault change equals the real quote change plus protocol and platform fees. Check the opposite movement in the Barron vault. A failed trade contributes no settled amount.
 3. Match the migration outflow and both fee transfers to the same source vault. Then isolate other markets by program, pool and position. A token symbol or creator/quote vault alone is insufficient.
+
+## 7. Did BR336 handle Barron?
+
+**SUPPORTED BY TRANSACTION EVIDENCE.** BR336 was active during the launch. Its public history before the migration signature reached below the launch slot in one page. All 324 in-window transactions succeeded, between 07:01:56 and 07:02:39. Each had one `00` instruction with 33 accounts and invoked the CPMM and LP-lock programs. There was no `01` delegate assignment. Across all account keys, including lookup-table keys, **zero** transactions referenced this mint, either launch wallet, the curve, its token vaults, either version of the creator vault, the V4 market, or the secondary pool.
+
+The positive control is unusually direct. At [07:02:02 in that same window](https://solscan.io/tx/8xWq2qoded8kWT6aff8ZzJrN4EwbsQX8L95Lz78ukkvbgdtdg9LLmiFz6tnMgXB7RXKgq41RCEE88FyDbjaS4T8), slot 355812094, BR336 processed **BUNKS**. Its known record, CPMM pool and mint appear together. Original BUNKS creator `9MRo1TPWvYVPKGjPNDgcoKnoHVi1zxo4DLkGTM2fM3we` moved from 123,933,087 to 283,419,043 lamports. The later beneficiary was absent. This ties a genuine collection to its own market during the exact period being tested.
+
+**CONFIRMED ON-CHAIN.** The BR336 program is `BR336QJpcFE9a5DEnMSmjG3kNPzto4fyp32xdjZFAVTx`. Eight finalized `getProgramAccounts` checks at slots 480561227–480562157 returned zero matches for BR336. The queries tested Barron as either mint at offsets 73 and 105, then each of the supplied V4 and LaunchLab pool addresses at offset 41. Each check ran with the 266-byte restriction and without it. The earlier 507-record delegated snapshot also contains no Barron mint or pool. [Client record schema](https://www.letsbonk.fun/assets/CreatorRewardsView-D86QYzpH.js) · [Window receipts, filters and identifiers](CTO_EVIDENCE.json)
+
+These results exclude a BR336 assignment during this observed interval and identify no surviving record under the known layout. They cannot exclude a subsequently closed record, a different record layout, or a transfer from a pooled treasury without a public reference to the mint. We did not classify ordinary swaps, a platform wallet's entire balance or third-party LP income as creator rewards.
+
+## 8. What might have looked like a CTO?
+
+| Observation | Finding |
+|---|---|
+| A metadata transaction at 07:02:38 | **CONFIRMED ON-CHAIN.** [The receipt](https://solscan.io/tx/3ggms3HwVwa5hRHcAycMuj3aLyY7u9oX64TdagDV7fZVSMj2xFNfMjTF9jV8tzkUPwYowgxoqeWeQpLhGJAbKRBT) contains only Metaplex `Collect`, byte `0x36` (decimal 54), over 27 accounts. It took 10,000,000 lamports from this metadata account. The instruction collected metadata fees. [Pinned Metaplex decoder](https://github.com/metaplex-foundation/mpl-token-metadata/blob/23aee718e723578ee5df411f045184e0ac9a9e63/clients/js/src/generated/instructions/collect.ts) |
+| Transfers into the two launch wallets | **CONFIRMED ON-CHAIN.** Between initialization and migration, the creator had six successful one-lamport credits and the payer had one 357-lamport credit. Only System Program transfers appeared in those receipts. No mint or fee-vault linkage was found. [Wallet observations](CTO_EVIDENCE.json) |
+| External profile | **CONFIRMED BY OFFICIAL SOURCE** for the [DEX Screener order](https://api.dexscreener.com/orders/v1/solana/A39FA7hysvEcHDRbN712ZzgMeqZ9YMo4124y8Eq9sy37). The sole approved `tokenProfile` payment was 07:12:14.875 UTC on 26 July, 308.875 seconds after migration. There was no `communityTakeover` order in this response. Payment time gives no approval time. |
+| Public announcement | **UNCONFIRMED.** The [launch metadata](https://moccasin-permanent-landfowl-572.mypinata.cloud/ipfs/bafkreiatzmfapxjrmvscqk2z6sxfmqubygojn3wnvtanxlkeribd4a4qxi) names letsbonk.fun. The [archived site asset from 27 July](https://web.archive.org/web/20250727080506id_/https://officialbarrontrump.us/assets/index-CgczcDYy.js) contains the exact mint. Neither supplied a dated takeover or beneficiary designation. The later domain content points to a different mint. |
+| BONKfun, GMGN or another tracker | **UNCONFIRMED.** Exact-address and title/date searches, including indexed X and Telegram posts, surfaced no attributable designation. The [pair response](https://api.dexscreener.com/token-pairs/v1/solana/A39FA7hysvEcHDRbN712ZzgMeqZ9YMo4124y8Eq9sy37) supplied no social handles. The [public GMGN page](https://gmgn.ai/sol/token/A39FA7hysvEcHDRbN712ZzgMeqZ9YMo4124y8Eq9sy37) supplied no verifiable dated label in the returned HTML. A historical label, deleted post or private decision remains possible. |
+
+The [June operator statement](https://x.com/SolportTom/status/1930287391584965098) describes daily evaluation and discretionary community reward routing for eligible pairs. It supplies no Barron-specific decision or accounting entry. No first-party CTO date, external designation date, original creator-reward payee or redirected Wallet B can be established for Barron. The public evidence is compatible with no such creator payment.
+
+## 9. What Barron and BUNKS establish for the independent launchpad
+
+| Question | Barron | BUNKS |
+|---|---|---|
+| Initial roles | Active payer and separate nonsigning creator from the first instruction | Payer and recorded creator were the same key |
+| Graduation | [V4 and complete LP burn](https://solscan.io/tx/54sFCGQs3G1m1ixXSgeNrwRAyHs7MWytk1htnVrYiGtetH3Lgz5DZr12CBwGG3gD1kYghN5WqvrARxbV2axZkmuz) | [CPMM on 25 July](https://solscan.io/tx/4J5JDDiZ9pyg2HTz7Sfs8oFYcBBJXHEz2xhyi8ncXYMknUc42otdXU1XqWhStVuy23XVPJ3vfbQwbRW6YyWSfHS1) |
+| Authority and timing | No recognized setter or public decision | [BR336 `01` assignment](https://solscan.io/tx/HYT2uErMx9QMyHJaC2bkWMPCsTTBxXhwkWVRrGAbL8MgAwTPWTouCw4UgU8wQFSQRUUQt5UFh4FvSTheZSyVh2u) on 28 July 2025 at 16:00:28 UTC after graduation |
+| Economic result | Platform, protocol and independent liquidity-provider flows identified. No creator entitlement or reassignment verified. | [Following receipt at 20:03:37](https://solscan.io/tx/bwgjNxC9cf38wLDpJM7kibyVPKKMQnAJ5f8pz7TGHTbMNzQJ56wkErhL26R4D4RB9iEpUuu9rbpEj2twktMay5y) credits `8yL85StAwGgYExYo2jbBk9sUwEhhUNGyC21yxrs9g6Zv` 12,371,847 lamports and 71,077,218,203 raw token units without that recipient signing. The [community statement](https://x.com/SolBunks/status/1950478338297880984) names the wallet. |
+
+**INFERRED design implications.** Preserve Wallet A's deployment and execution history. Model an initial creator as a separate field. A later economic assignment should identify the fee source, old payee, new passive Wallet B, approving authority, effective slot and scope of accrued but unpaid fees. Record a public label separately. Test three times independently — approval, economic effect and payment. A payment executor can sign while B merely receives funds. On a burned-LP V4 route, a promised reward needs an explicit funding source. On a CPMM route, verify who can collect before assuming who ultimately receives it. No architecture choice is made here.
+
+**Q4 remains open.** Barron resolves a narrower question about distinct payer and creator at initialization. BUNKS establishes later fee delegation. A causal claim about pre-graduation redirection still requires a named beneficiary or binding decision while the same curve was trading, plus a traceable payout or an authoritative deferral rule and matching settlement. The later platform claim alone cannot establish that decision.

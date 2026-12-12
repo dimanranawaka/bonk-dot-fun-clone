@@ -49,3 +49,8 @@
 
 - Linked every successful Barron curve receipt and all six extra mint transactions before migration. Matched the two post-migration collections with no unexplained WSOL.
 - Checked both vault derivations and a different mint using the same creator wallet. Traced a separate Meteora pool from the provider’s curve purchase to the LP claim and closure.
+
+## 2026-12-12 — Phase 1.1 BR336 and CTO findings
+
+- Screened 324 BR336 receipts and eight account filters. Matched BUNKS during Barron’s launch window and found no Barron reward assignment.
+- Checked the mint-bound website archive, metadata collections, small wallet credits and DEX order. Kept the economic takeover date and Wallet B unknown. Q4 remains open.

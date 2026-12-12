@@ -2868,7 +2868,14 @@
       "lamports": 8630400,
       "executable": false,
       "context_slot": 480566323,
-      "decoded": {}
+      "decoded": {
+        "method": "Byte matches against the signed initialize_pool metas. Offsets include the discriminator. These are cross-checks on the later account snapshot.",
+        "mint_a_168": "A39FA7hysvEcHDRbN712ZzgMeqZ9YMo4124y8Eq9sy37",
+        "mint_b_200": "So11111111111111111111111111111111111111112",
+        "vault_a_232": "7Qs34UbS7ddj6s82njBi7d5JnzBSQwrNRioJb4EJMb5R",
+        "vault_b_264": "245ftT7sr6CD6Y371yF97NQvy4NLxwykuu4iJApos12v",
+        "initializer_key_648": "GXkmAthsgyzANcE9xEe7YyMJKsic67Ldao4BMpoNAnu7"
+      }
     },
     {
       "pubkey": "7Qs34UbS7ddj6s82njBi7d5JnzBSQwrNRioJb4EJMb5R",

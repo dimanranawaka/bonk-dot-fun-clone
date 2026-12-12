@@ -198,3 +198,7 @@ $receiptReply.result.transaction.message.instructions | Where-Object programId -
 ```
 
 For a payout use the following signature from the case table and compare pre/post native lamports and SPL balances by account owner and mint. For the public state snapshot, decode `data_base64` in [ONCHAIN_EVIDENCE.json](ONCHAIN_EVIDENCE.json) and compare its SHA-256. Each account has its own context slot. ProgramData snapshots retain the 45-byte loader header rather than the complete executable binary.
+
+## Q4 control — Barron
+
+[The Barron investigation](PRE_GRADUATION_CTO_BARRON_ANALYSIS.md) is recorded separately under `barron` in [CTO evidence](CTO_EVIDENCE.json). It does not increase the count of confirmed assignments. It demonstrates how two initial wallet roles, a shared creator vault and independent LP fees could be confused with a takeover. See the contemporaneous BUNKS collection in the same window for comparison.
