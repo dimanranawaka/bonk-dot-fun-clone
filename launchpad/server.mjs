@@ -4,6 +4,7 @@ import { Buffer } from 'node:buffer'
 import { PinataError, pinataToken, publishMetadata } from './pinata.mjs'
 import { readListing } from './pump.mjs'
 import { curveConfig, localCurve } from './curve-service.mjs'
+import { activated, deploymentService } from './deploy.mjs'
 
 const port = Number(process.env.PORT || 4173)
 const hosts = new Set(['127.0.0.1:' + port, 'localhost:' + port])
@@ -39,6 +40,10 @@ async function rpc(req) {
     ensure(typeof wire === 'string' && wire.length <= 1644 && flags?.encoding === 'base64' &&
       flags.sigVerify === false && flags.accounts?.addresses?.length <= 8, 'Invalid preview request.')
   }
+  return {result:await requestRpc(method,params)}
+}
+
+async function requestRpc(method,params) {
   const resp = await fetch(endpoint, {
     method:'POST', headers:{'content-type':'application/json'},redirect:'error',signal:AbortSignal.timeout(18000),
     body:JSON.stringify({jsonrpc:'2.0',id:1,method,params})
@@ -47,8 +52,10 @@ async function rpc(req) {
   ensure(resp.ok, 'Mainnet RPC unavailable. Check your connection or RPC endpoint.')
   const reply = await resp.json()
   if (reply.error) throw new RequestError('Mainnet RPC rejected ' + method + ' (' + reply.error.code + ').')
-  return {result:reply.result}
+  return reply.result
 }
+
+const deployment=deploymentService(requestRpc)
 
 async function publish(req) {
   const token = await pinataToken()
@@ -72,6 +79,12 @@ const server = createServer(async (req,res) => {
       if (req.headers.origin !== 'http://'+host || req.headers['x-relay']!=='launchpad')
         return json(403,{error:'Open the application on localhost.'})
       if (req.url==='/api/rpc') return json(200,await rpc(req))
+      if (req.url==='/api/program') {
+        const input=await body(req,32000)
+        ensure(curveConfig().mode==='local','Deployment requires a local build and verified fixtures.')
+        try{return json(200,await deployment(input))}
+        catch(error){return json(400,{error:error instanceof TypeError?'Network or packet error. Check deployment status.':error.message.slice(0,210)})}
+      }
       if (req.url==='/api/local-curve') {
         const result=await localCurve(await body(req,4096))
         return json(result.error?400:200,result)
@@ -85,7 +98,12 @@ const server = createServer(async (req,res) => {
       }
     }
     if (req.method==='GET' && req.url==='/api/features') return json(200,{upload:Boolean(await pinataToken())})
-    if (req.method==='GET' && req.url==='/api/curve-config') return json(200,curveConfig())
+    if (req.method==='GET' && req.url==='/api/curve-config') {
+      const config=curveConfig()
+      if(config.mode!=='local')return json(200,config)
+      return json(200,activated()||{mode:'setup'})
+    }
+    if (req.method==='GET' && req.url==='/api/preview-config') return json(200,curveConfig())
     const filename = req.url==='/' ? 'index.html' : req.url.slice(1)
     if (req.method!=='GET' || !/^[a-z0-9._-]+\.(js|css|html|woff2|txt)$/i.test(filename)) return json(404,{error:'Not found.'})
     const file = await readFile(new URL('dist/'+filename,import.meta.url))

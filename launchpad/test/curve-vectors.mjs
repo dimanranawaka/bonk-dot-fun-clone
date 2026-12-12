@@ -2,7 +2,8 @@
 import {PublicKey,Transaction} from '@solana/web3.js'
 import {createHash} from 'node:crypto'
 import assert from 'node:assert/strict'
-import {LOCAL_PROGRAM as id, curveAddresses, marketAccounts, instructions, ata, quoteTrade, ID} from '../src/curve.ts'
+import {LOCAL_PROGRAM, curveAddresses, marketAccounts, instructions, ata, quoteTrade, ID} from '../src/curve.ts'
+const id=process.argv[2]?new PublicKey(process.argv[2]):LOCAL_PROGRAM
 import {SALE,TARGET} from '../src/protocol.ts'
 const pk=label=>{
   for(let i=0;;i++){

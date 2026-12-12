@@ -5,12 +5,25 @@
 ## Use Relay
 
 1. On a new checkout, first complete [Verification](#verification) below. Make `solders==0.29.0` available to `py.exe -3` on Windows or `python3` elsewhere. The worker also uses `.local-tools/vm` as a local Python package directory. Run `npm start --prefix launchpad` at the repository root.
-2. Open [Independent](http://127.0.0.1:4173/#independent) and check for **Local · No real SOL**. The separate LaunchLab tab can request real wallet approvals. The independent VM uses random public addresses without private keys, 500 synthetic SOL per operator and an example metadata URL. It never fetches that URL. Local state is shared by tabs on this server. It resets when the worker or server restarts.
+2. For offline testing open [Local preview](http://127.0.0.1:4173/#vm) and check for **Local · No real SOL**. The two other routes can request mainnet wallet approvals. The VM uses random public addresses without private keys, 500 synthetic SOL per operator and an example metadata URL. It never fetches that URL. Local state is shared by tabs on this server. It resets when the worker or server restarts.
 3. Choose **Fill example** or enter a new name and symbol. Check B and the curve reward fee. The default is 100 basis points (1%). Choose **Review launch** and **Apply in local VM**. Copy the mint from the launch record. **Open mint** recalls the latest address for this program in this browser tab.
 4. Buy 10,000,000 tokens and review the pending rewards. Try a smaller sale, then **Use example** beside the new recipient and **Review reassignment**. Check the previous payout and compare the new recipient with the unchanged original creator. An empty recipient account needs a sufficient initial payout to meet rent.
 5. Choose **Fill remaining**, review the buy and graduate once principal reaches 85 SOL. The UI offers a 0.4 SOL sponsorship budget plus token account rent and network fees. Check the pool address, settle pending rewards and try a voluntary contribution. All these actions remain local while the VM badge is visible.
 
 The worker accepts unsigned Relay previews, then applies simulated account changes only for the latest review ticket. Another tab can supersede that ticket. This local ledger is for functional testing, with no proof of wallet ownership. The worker limits a session to 50 synthetic operators and 500 applied actions.
+
+## Mainnet setup
+
+The browser page runs on this computer. The Independent tab reads Solana mainnet and shows the one-time deployment cost until an actual release is verified. Token creation, token purchases and graduation are separate operations. Deployment does not include any of them.
+
+1. Complete the build prerequisites under [Verification](#verification) and start Relay. Open [Independent](http://127.0.0.1:4173/#independent) in a browser with a Solana wallet that supports signing transactions in batches. The operator chooses **Wallet A**. This wallet pays for deployment and controls upgrades for all tokens using this program. Keep its keys in the wallet.
+2. Select **Prepare release**. Relay derives the program address from A, the public seed `relay-curve-v1` and loader-v3. The compiler embeds the resulting public address for this build. It runs the lifecycle and deployment tests offline. No approval is requested while building. Check the program ID, digest, balance, one-time rent and network fees. A build is specific to A. Switching wallets changes the address.
+3. To proceed with real SOL, review funding for the temporary account. Its balance is credited toward the cost of the final program data account. The service limits projected rent and transaction fees for the deployment to 0.80 SOL and reserves one extra network fee for recovery. It requests no priority fee. Network fees are irreversible. Review the wallet prompt for each batch. You can reduce the batch from 16 to 8, 4 or 1 if needed.
+4. Deployment messages require Wallet A's signature. The browser and server both compare the serialized messages to the review. The server reserves fees in its journal before sending signed packets. An interruption can leave more fees reserved than were actually charged. Wait for pending transactions to confirm or expire. Reopen with the same wallet and prepare again to resume. The service compares the buffer against the saved binary and skips matching bytes. Keep the same checkout and server. Preserve the ignored `independent/target/relay-mainnet/` directory until completion. Deleting it loses retry accounting and can break recovery.
+5. **Recover balance** is available after funding and before deployment. It closes the temporary account, returning its SOL to A. This discards the partial upload. After successful deployment the rent backs the on-chain program. This interface does not close a live program.
+6. **Review deployment** appears after all bytes match. Relay verifies the finalized executable, program data address, digest and upgrade authority, then records the public release locally and opens the live launch controls. Select a distinct authorized B for a new token. Check Pump.fun only when the exact mint has a public record.
+
+See Solana's [deployment instructions](https://solana.com/docs/core/programs/program-deployment), [rent RPC](https://solana.com/docs/rpc/http/getminimumbalanceforrentexemption) and [fee reference](https://solana.com/docs/core/fees). The initial estimate uses a reference binary. A prepared release uses its actual byte count. The cost limit is enforced by this Relay installation, not a wallet-level restriction on other activity.
 
 ## Custody and authority
 
@@ -39,7 +52,7 @@ The fixture fetcher reads finalized public program data, the wrapped SOL mint an
 
 A real deployment needs a fresh owner-controlled program address, a rebuild and review against that public address, explicit funding and separate deployment approval. Keep deployment keys and the upgrade authority outside Git. The program must be independently reviewed before real funds are entrusted to it. An upgrade authority can change these guarantees. This program does not own a BONKfun configuration or imply a Pump.fun listing, developer label or reward right.
 
-For a future approved deployment, use the owner-controlled public ID in `declare_id!` and the Anchor configuration, then build and verify that release separately. Keep the VM identifier reserved for offline use. The Relay server accepts three public release values through the process environment, separate from Pinata settings.
+For an already deployed and separately reviewed release, the Relay server can also accept three public values through the process environment, separate from Pinata settings. This overrides automatic detection. Keep the VM identifier reserved for offline use.
 
 | Setting | Expected value |
 |---|---|

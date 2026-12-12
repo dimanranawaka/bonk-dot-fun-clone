@@ -17,7 +17,10 @@ use graduation::*;
 use math::{MAX_BPS, SALE, SUPPLY, TARGET};
 
 // Local verification ID only. A deployment uses an owner-controlled program public key.
+#[cfg(not(feature = "mainnet"))]
 declare_id!("2nMSesGxkMrD3oShKZ3v8uEDEqymM7q4xMdHBxp7oVMC");
+#[cfg(feature = "mainnet")]
+include!(concat!(env!("OUT_DIR"), "/mainnet_id.rs"));
 
 #[program]
 pub mod relay_curve {

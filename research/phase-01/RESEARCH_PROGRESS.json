@@ -254,14 +254,27 @@
     "evidence": "../../independent/VERIFICATION.md",
     "relay": {
       "guide": "../../independent/README.md#use-relay",
-      "mode": "local_litesvm",
+      "mode": "mainnet_setup_with_separate_local_preview",
       "program_milestone": "36d3e1f8a6f81cb82a4044316a6d1b0f59ffbc74",
       "observed_locally": ["passive B at creation", "curve buy and sell", "old beneficiary payout before reassignment", "direct AMM V4 graduation", "voluntary rewards after graduation"],
       "browser_checks": ["17 automated tests passed", "LaunchLab regression passed", "independent lifecycle passed", "mock DEV comparison passed for A, B, other and mismatched mint"],
       "independent_mainnet_deployed": false,
       "independent_live_mint": null,
       "independent_pump_dev": null,
-      "remaining": "Review and authorize a separate mainnet deployment before any live test. A Pump.fun label requires an observed public listing for the exact mint."
+      "deployment_preparation": {
+        "date": "2026-12-12",
+        "approval": "Wallet A must review and sign each deployment batch. No token launch included.",
+        "cap_lamports": 800000000,
+        "reference_bytes": 307368,
+        "rent_read_slot": 480639068,
+        "program_and_data_rent_lamports": 792340375,
+        "estimated_initial_total_lamports": 793920375,
+        "writes_in_local_loader_test": 314,
+        "unsigned_test01_payer_simulation_slot": 480641619,
+        "simulation_outcome": "Insufficient funds for the temporary account. No broadcast.",
+        "validation": "Offline loader and runtime tests, 22 application checks and three browser workflows. Live signing and paid submission untested."
+      },
+      "remaining": "A funded Wallet A must approve deployment. A Pump.fun label requires a separate real token launch and observed listing for that exact mint."
     }
   },
   "separate_implementation": {

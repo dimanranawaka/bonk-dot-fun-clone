@@ -1,6 +1,6 @@
 """Simulate unsigned browser transactions. Persist returned accounts in memory only."""
 from pathlib import Path
-import base64, json, subprocess, hashlib, struct
+import base64, json, subprocess, hashlib, struct, sys
 from solders.account import Account
 from solders.pubkey import Pubkey as PK
 from solders.litesvm import LiteSVM
@@ -10,7 +10,9 @@ from fetch_public_programs import OUT, AMM, META, CFG, FEE, WSOL
 
 ROOT = Path(__file__).resolve().parents[2]
 vm=LiteSVM().with_sigverify(False).with_blockhash_check(False).with_transaction_history(0)
-vectors=json.loads(subprocess.check_output(["node","launchpad/test/curve-vectors.mjs"],cwd=ROOT))
+if len(sys.argv) not in (1, 2, 3):
+    raise ValueError("Expected optional program file and public ID")
+vectors=json.loads(subprocess.check_output(["node","launchpad/test/curve-vectors.mjs",*sys.argv[2:]],cwd=ROOT))
 keys={k:PK.from_string(v) for k,v in vectors["keys"].items()}
 snapshot=json.loads((OUT/"snapshot.json").read_text())
 for address in [AMM,META]:
@@ -22,7 +24,7 @@ for address in [CFG,FEE,WSOL]:
     raw=base64.b64decode(value["data"][0])
     assert hashlib.sha256(raw).hexdigest()==snapshot[address]["sha256"]
     vm.set_account(PK.from_string(address),Account(value["lamports"],raw,PK.from_string(value["owner"])))
-binary=ROOT/"independent/target/sbpf-solana-solana/release/relay_curve.so"
+binary=Path(sys.argv[1]) if len(sys.argv)>1 else ROOT/"independent/target/sbpf-solana-solana/release/relay_curve.so"
 vm.add_program(keys["id"],binary.read_bytes())
 for label in ["a","b","c","user"]:
     vm.set_account(keys[label],Account(150_000_000_000,b"",PK.default()))

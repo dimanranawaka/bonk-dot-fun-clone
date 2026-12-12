@@ -7,7 +7,7 @@ import {ID,curveAddresses} from '../src/curve.ts'
 import {sampleAddress} from '../src/curveClient.ts'
 
 const root='http://127.0.0.1:'+Number(process.env.PORT||4173)
-const config=await (await fetch(root+'/api/curve-config')).json()
+const config=await (await fetch(root+'/api/preview-config')).json()
 assert.equal(config.mode,'local','This test requires the offline Relay VM.')
 const browser=await chromium.launch({channel:'chrome',headless:true})
 const page=await browser.newPage()
@@ -16,7 +16,7 @@ const errors=[]
 page.on('pageerror',e=>errors.push(e.message))
 await page.route('**/*',route=>{
   const url=new URL(route.request().url())
-  if(url.origin===root&&(!url.pathname.startsWith('/api/')||['/api/features','/api/local-curve','/api/curve-config'].includes(url.pathname)))return route.continue()
+  if(url.origin===root&&(!url.pathname.startsWith('/api/')||['/api/features','/api/local-curve','/api/preview-config'].includes(url.pathname)))return route.continue()
   // Some Windows browsers inject a security script. Keep it blocked, outside the app request count.
   if(url.hostname==='gc.kis.v2.scr.kaspersky-labs.com'&&route.request().resourceType()==='script'&&route.request().method()==='GET')return route.abort()
   errors.push('Unexpected request '+url.pathname)
@@ -76,7 +76,7 @@ async function checkListingDisplay(){
     errors.push('Unexpected call during the listing display test')
     return route.abort()
   })
-  await page.reload()
+  await page.goto(root+'/#independent')
   await btn('Open mint').click()
   await page.fill('#lookup',String(mint))
   await btn('Load token').click()
@@ -95,7 +95,7 @@ async function checkListingDisplay(){
   assert.equal(await page.getByText('Other address',{exact:true}).count(),0)
 }
 try{
-  await page.goto(root+'/#independent')
+  await page.goto(root+'/#vm')
   await visible('Fill example')
   await page.evaluate(()=>document.fonts.ready)
   await layout()

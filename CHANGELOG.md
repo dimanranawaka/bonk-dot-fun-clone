@@ -87,3 +87,9 @@
 - Added a separate Independent tab for token creation, exact-quantity trades, payouts, reassignment, contributions and Raydium AMM V4 graduation. The local ledger accepts unsigned previews with synthetic balances.
 - Added release verification, explicit mainnet review, finalized message comparison and a public Pump.fun DEV lookup for a future deployed independent program. The existing LaunchLab route remains available.
 - Passed 17 automated checks, both browser workflows and the synthetic DEV comparison. The independent program has no live deployment or Pump.fun observation.
+
+## 2026-12-12 — Wallet-approved mainnet deployment
+
+- Made Independent open mainnet setup and moved the disconnected preview to `#vm`. Added a smaller build tied to Wallet A, a live cost estimate, a 0.80 SOL application limit, resumable upload batches, temporary balance recovery and finalized release verification.
+- Added a dedicated deployment endpoint restricted to the reviewed loader messages signed by the payer. The general RPC endpoint still rejects broadcasts.
+- Verified the optimized build and 314 writes in memory, 22 tests and three browser workflows. The unsigned Test01 payer simulation stopped for insufficient funds. No mainnet deployment was submitted.

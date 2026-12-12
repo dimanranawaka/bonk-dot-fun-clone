@@ -11,6 +11,7 @@ import {Metadata,TokenFields} from './Metadata.tsx'
 import type {Artwork} from './Metadata.tsx'
 import {CurveReview} from './CurveReview.tsx'
 import {CurveControls} from './CurveControls.tsx'
+import {Deploy} from './Deploy.tsx'
 import './independent.css'
 
 const blank={name:'',symbol:'',uri:'',creator:''}
@@ -28,8 +29,9 @@ function localOperator(){
     return address
   }
 }
-type Props={wallet:Session|null;onConnect:()=>void;upload:boolean;onLocal:(local:boolean)=>void}
-export function Independent({wallet,onConnect,upload,onLocal}:Props){
+type Props={wallet:Session|null;onConnect:()=>void;upload:boolean;previewOnly:boolean}
+export function Independent({wallet,onConnect,upload,previewOnly}:Props){
+  const [setup,setSetup]=useState(false)
   const [env,setEnv]=useState<Environment|null>(null)
   const [operator]=useState(localOperator)
   const [draft,setDraft]=useState(blank)
@@ -48,9 +50,10 @@ export function Independent({wallet,onConnect,upload,onLocal}:Props){
   const payer=env?.local?operator:wallet?.key
   useEffect(()=>{
     alive.current=true
-    void environment().then(config=>{
+    void environment(previewOnly).then(config=>{
       if(!alive.current)return
-      setEnv(config);onLocal(config.local)
+      if(config==='setup'){setSetup(true);return}
+      setEnv(config)
       setMint(session('relay.mint.'+config.id))
       if(config.local)setDraft({...blank,uri:localUri,creator:String(sampleAddress())})
       else {
@@ -63,7 +66,7 @@ export function Independent({wallet,onConnect,upload,onLocal}:Props){
       }
     }).catch(err=>setError(errorText(err)))
     return ()=>{alive.current=false}
-  },[onLocal])
+  },[previewOnly])
   useEffect(()=>{if(error)document.querySelector('.independent [role=alert]')?.scrollIntoView({block:'center'})},[error])
 
   function edit(key:'name'|'symbol',value:string){
@@ -77,6 +80,7 @@ export function Independent({wallet,onConnect,upload,onLocal}:Props){
     try{await work()}catch(err){setError(errorText(err))}
     finally{locked.current=false;setBusy('')}
   }
+  if(setup)return <Deploy key={wallet?.key.toBase58()} wallet={wallet} onConnect={onConnect}/>
   if(!env)return <main className="independent"><h1>Independent launchpad<span>.</span></h1>
     {error?<><Notice message={error}/><button className="small-btn space" onClick={()=>location.reload()}>Check again</button></>:<p className="sub">Checking the program…</p>}</main>
   const config=env
@@ -108,7 +112,7 @@ export function Independent({wallet,onConnect,upload,onLocal}:Props){
   function execute(r:ActionReview){
     void run(local?'Applying':'Waiting for wallet',async()=>{
       try{
-        check(alive.current&&location.hash==='#independent','Reopen the independent launchpad.')
+        check(alive.current&&location.hash===(local?'#vm':'#independent'),'Reopen the independent launchpad.')
         const signature=await r.apply(local?null:wallet)
         remember(String(r.mint))
         if(signature){

@@ -19,6 +19,37 @@
 .sale-bar {height:7px;background:#31343d;border-radius:8px;overflow:hidden}
 .sale-bar span {display:block;height:100%;background:var(--accent)}
 .break {overflow-wrap:anywhere}
+.deploy .summary-inner {padding:28px}
+.deploy .cost {display:flex;align-items:baseline;gap:9px;color:var(--muted);font-weight:700}
+.deploy .cost strong {font:650 clamp(32px,3vw,40px)/1.1 var(--headline);letter-spacing:-1.5px;color:var(--fg);font-variant-numeric:tabular-nums}
+.deploy-steps {list-style:none;padding:0;margin:6px 0 0}
+.deploy-steps li {position:relative;display:flex;gap:16px;align-items:start;padding-bottom:23px;color:var(--muted)}
+.deploy-steps li:last-child {padding-bottom:0}
+.deploy-steps li:not(:last-child):before {content:'';position:absolute;top:35px;bottom:2px;left:16px;width:1px;background:var(--line)}
+.deploy-steps li>span {flex:none;width:33px;height:33px;background:#1c2027;border:1px solid #393f49;display:grid;place-items:center;border-radius:50%;font-weight:700}
+.deploy-steps li>div {flex:1;padding-top:3px}
+.deploy-steps .current>span {background:var(--accent);border-color:var(--accent);color:#2c1409}
+.deploy-steps .done>span {background:#14392e;color:#79efbe;border-color:#205543}
+.deploy-steps strong {font-size:15px}
+.deploy-steps .current strong,.deploy-steps .done strong {color:var(--fg)}
+.deploy-steps .hint {margin-top:3px}
+.deploy-steps .sale-bar {margin:12px 0}
+.deploy-steps select {background:#101217;border:1px solid #343841;font-size:12px;padding:6px;border-radius:8px}
+.deploy .notice {margin:16px 0 0}
+.deploy details {margin:14px 0;color:var(--muted);font-size:12px}
+.deploy summary {cursor:pointer}
+.deploy-options {display:flex;justify-content:space-between;gap:8px;margin-top:18px}
+.deploy .hero .small-btn,.deploy .accent {display:inline-flex;align-items:center;gap:8px}
+.deploy .role-row {margin:0}
+.deploy .pair {gap:10px;flex-wrap:wrap}
+.deploy .address code {font-size:12px}
+@media(max-width:470px){
+  .deploy .summary-inner {padding:18px}
+  .deploy-steps li {gap:12px}
+  .deploy .field-top {flex-wrap:wrap}
+  .deploy .hero {gap:12px}
+  .deploy .field-top h2 {font-size:18px}
+}
 @media(max-width:1020px){
   nav {margin-left:24px;gap:17px}
   .tools {gap:12px}

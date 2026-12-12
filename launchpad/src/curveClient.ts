@@ -8,8 +8,8 @@ import {curveAddresses,decodeCurve,instructions,LOCAL_PROGRAM,marketAccounts,quo
 import type {Action,Curve} from './curve.ts'
 import type {Session} from './wallet.ts'
 
-type Config={mode:'local'}|{mode:'unavailable';reason:string}|{mode:'mainnet';id:string;sha:string;bytes:number}
-export type Environment={id:PublicKey;local:true}|{id:PublicKey;local:false;sha:string;bytes:number}
+type Config={mode:'local'|'setup'}|{mode:'unavailable';reason:string}|{mode:'mainnet';id:string;sha:string;bytes:number;authority?:string}
+export type Environment={id:PublicKey;local:true}|{id:PublicKey;local:false;sha:string;bytes:number;authority?:string}
 const loader='BPFLoaderUpgradeab1e11111111111111111111111'
 const getAccount=async(key:PublicKey)=>(await rpc<Context<Account|null>>('getAccountInfo',[
   key.toBase58(),{commitment:'finalized',encoding:'base64'}])).value
@@ -33,12 +33,19 @@ export async function verifyProgram(env:Environment){
     'Unexpected program byte length.')
   const digest=await crypto.subtle.digest('SHA-256',new Uint8Array(bytes.subarray(45,45+env.bytes)))
   check(Buffer.from(digest).toString('hex')===env.sha,'Deployed code differs from the approved program hash.')
+  if(env.authority)check(bytes[12]===1&&new PublicKey(bytes.subarray(13,45)).toBase58()===env.authority,
+    'Upgrade authority changed. Review the mainnet configuration.')
 }
-export async function environment():Promise<Environment>{
-  const config=await api<Config>('curve-config')
+export async function environment(preview=false):Promise<Environment|'setup'>{
+  const config=await api<Config>(preview?'preview-config':'curve-config')
   if(config.mode==='unavailable')throw Error(config.reason)
-  if(config.mode==='local')return {id:LOCAL_PROGRAM,local:true}
-  const env={local:false as const,id:new PublicKey(config.id),sha:config.sha,bytes:config.bytes}
+  if(config.mode==='setup')return 'setup'
+  if(config.mode==='local'){
+    check(preview,'Open the local VM explicitly.')
+    return {id:LOCAL_PROGRAM,local:true}
+  }
+  check(!preview&&config.mode==='mainnet','The local VM is unavailable.')
+  const env={local:false as const,id:new PublicKey(config.id),sha:config.sha,bytes:config.bytes,authority:config.authority}
   await verifyProgram(env)
   return env
 }

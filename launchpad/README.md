@@ -1,6 +1,6 @@
 # Relay · Solana launchpad
 
-Relay has two routes. [Independent](http://127.0.0.1:4173/#independent) runs an Anchor bonding curve, lets A redirect future rewards and graduates to Raydium AMM V4. It currently runs in an offline VM with synthetic SOL. See the [independent setup and walkthrough](../independent/README.md#use-relay). The VM never publishes metadata, opens a wallet approval or requests a public listing.
+[Independent](http://127.0.0.1:4173/#independent) opens [mainnet setup](../independent/README.md#mainnet-setup) for an Anchor bonding curve with reward reassignment and Raydium AMM V4 graduation. It can request wallet approvals that spend real SOL. The [local preview](http://127.0.0.1:4173/#vm) stays in an offline VM with synthetic balances. [LaunchLab](http://127.0.0.1:4173/#launchlab) continues to use the existing Raydium program on mainnet.
 
 ## LaunchLab on mainnet
 
@@ -57,7 +57,7 @@ On December 12, 2026 the live curve rates were 1.25% platform, 0.25% protocol an
 ## Verification and limits
 
 - Before approval Relay checks the network, route, two required signers, B's read-only status, the simulated pool creator, supply, vaults, mint and the payer's balance change. It rejects estimated debits over 0.04 SOL. This application limit applies to the simulation. Final on-chain costs can differ.
-- The wallet handles authorization and submission. The server offers only allowlisted RPC reads, unsigned simulation, local static files and optional metadata publication. The in-memory mint key stays in the browser. The last 30 public receipts are local to the browser and origin.
+- For token launches the wallet handles authorization and submission. The general RPC endpoint permits allowlisted reads and unsigned simulations. The separate independent deployment endpoint relays only wallet-signed messages matching its own one-time build review. The in-memory mint key stays in the browser. The last 30 LaunchLab public receipts are local to the browser and origin.
 - A verified receipt requires a successful finalized transaction, the expected initialization accounts and the matching LaunchLab pool. RPC outages or unavailable historical state can prevent verification.
 - An unsigned mainnet browser preview at slot `480586054` estimated 0.0153906 SOL in total including 0.000014 SOL in network and priority fees. No real wallet approval, broadcast, paid launch or live IPFS upload was performed during development.
 

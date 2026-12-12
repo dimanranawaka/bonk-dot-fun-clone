@@ -10,6 +10,7 @@ name = "relay_curve"
 
 [features]
 default = []
+mainnet = []
 no-entrypoint = []
 cpi = ["no-entrypoint"]
 no-idl = []

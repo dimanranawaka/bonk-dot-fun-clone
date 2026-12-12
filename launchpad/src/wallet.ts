@@ -1,7 +1,6 @@
 import { getWallets } from '@wallet-standard/app'
 import type { Wallet, WalletAccount } from '@wallet-standard/base'
-import { PublicKey } from '@solana/web3.js'
-import type { Transaction } from '@solana/web3.js'
+import { PublicKey, Transaction } from '@solana/web3.js'
 import bs58 from 'bs58'
 import { check } from './protocol.ts'
 
@@ -16,12 +15,16 @@ export interface Session {
   onChange:(fn:()=>void)=>()=>void
   disconnect:()=>Promise<void>
   send:(tx:Transaction)=>Promise<string>
+  signBatch?:(txs:Transaction[])=>Promise<Transaction[]>
 }
 export type Choice = {name:string;connect:()=>Promise<Session>}
 type Features = {
   'standard:connect':{connect:()=>Promise<{accounts:WalletAccount[]}>}
   'standard:disconnect'?:{disconnect:()=>Promise<void>}
   'standard:events':{on:(event:'change',fn:()=>void)=>()=>void}
+  'solana:signTransaction'?:{
+    signTransaction:(...requests:{account:WalletAccount;chain:string;transaction:Uint8Array}[])=>Promise<{signedTransaction:Uint8Array}[]>
+  }
   'solana:signAndSendTransaction':{
     signAndSendTransaction:(request:{account:WalletAccount;chain:string;transaction:Uint8Array;options:typeof options})=>Promise<{signature:Uint8Array}[]>
   }
@@ -35,7 +38,14 @@ function standard(w:Wallet):Choice {
     const key = new PublicKey(account.publicKey)
     check(key.toBase58()===account.address,'Wallet provided an inconsistent address.')
     const active = ()=>w.accounts.some(a=>a.address===account.address && a.chains.includes(chain))
+    const signing=f['solana:signTransaction']
     return {name:w.name,key,active,
+      signBatch:signing&&account.features.includes('solana:signTransaction')?async txs=>{
+        check(active()&&txs.every(t=>t.feePayer?.equals(key)),'Reconnect Wallet A.')
+        const signed=await signing.signTransaction(...txs.map(tx=>({account,chain,
+          transaction:new Uint8Array(tx.serialize({requireAllSignatures:false,verifySignatures:false}))})))
+        return signed.map(item=>Transaction.from(item.signedTransaction))
+      }:undefined,
       onChange:fn=>f['standard:events'].on('change',()=>{if(!active()) fn()}),
       disconnect:async()=>{await f['standard:disconnect']?.disconnect()},
       async send(tx){
@@ -52,6 +62,7 @@ function standard(w:Wallet):Choice {
 
 type Provider = {
   isPhantom?:boolean;publicKey?:PublicKey
+  signAllTransactions?:(txs:Transaction[])=>Promise<Transaction[]>
   connect:()=>Promise<unknown>; disconnect:()=>Promise<void>
   on?:(event:string,fn:()=>void)=>void; removeListener?:(event:string,fn:()=>void)=>void
   signAndSendTransaction:(tx:Transaction,opts:typeof options)=>Promise<{signature:string}|string>
@@ -63,6 +74,10 @@ function injected(name:string,p:Provider):Choice {
     const key = new PublicKey(p.publicKey.toString())
     const active = ()=>p.publicKey?.toString()===key.toString()
     return {name,key,active,disconnect:async()=>{await p.disconnect()},
+      signBatch:p.signAllTransactions?async txs=>{
+        check(active()&&txs.every(t=>t.feePayer?.equals(key)),'Reconnect Wallet A.')
+        return p.signAllTransactions!(txs)
+      }:undefined,
       onChange(fn){
         p.on?.('accountChanged',fn);p.on?.('disconnect',fn)
         return ()=>{p.removeListener?.('accountChanged',fn);p.removeListener?.('disconnect',fn)}

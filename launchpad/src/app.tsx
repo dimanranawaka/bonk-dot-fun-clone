@@ -37,10 +37,11 @@ function App() {
   const [review,setReview]=useState<Review|null>(null)
   const [error,setError]=useState('')
   const [busy,setBusy]=useState('')
-  const [independent,setIndependent]=useState(location.hash==='#independent')
-  const [localCurve,setLocalCurve]=useState(true)
+  const [route,setRoute]=useState(location.hash)
+  const independent=route==='#independent'||route==='#vm'
+  const localCurve=route==='#vm'
   useEffect(()=>{
-    const change=()=>{setIndependent(location.hash==='#independent');setPanel(null);setReview(null)}
+    const change=()=>{setRoute(location.hash);setPanel(null);setReview(null)}
     window.addEventListener('hashchange',change)
     return ()=>window.removeEventListener('hashchange',change)
   },[])
@@ -169,7 +170,7 @@ function App() {
         </>}
       </div>
     </div></header>
-    {independent?<Independent wallet={wallet} onConnect={openWallet} upload={allowUpload} onLocal={setLocalCurve}/>:<main>
+    {independent?<Independent key={route} wallet={wallet} onConnect={openWallet} upload={allowUpload} previewOnly={localCurve}/>:<main>
       <div className="hero">
         <div><h1>Launch a token<span>.</span></h1><p>Create on Solana with a separate payer and creator.</p></div>
         <button className="quiet" onClick={()=>show('help')}><CircleHelp/>How it works</button>

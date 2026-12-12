@@ -1,6 +1,6 @@
 # BONKfun protocol research
 
-**[Open the independent launchpad](http://127.0.0.1:4173/#independent)** · Relay runs the compiled Anchor curve locally with a simulated payer, a passive creator, reward reassignment and direct Raydium AMM V4 graduation. Follow the [setup and walkthrough](independent/README.md#use-relay) or inspect the [verification results](independent/VERIFICATION.md). There is no public deployment or new Pump.fun DEV observation.
+**[Set up the independent launchpad on mainnet](http://127.0.0.1:4173/#independent)** · The Independent tab prepares a wallet-specific release and quotes its one-time cost. Wallet A approves deployment in batches under a 0.80 SOL application limit and retains upgrade authority. The [local preview](http://127.0.0.1:4173/#vm) remains separate. See the [deployment guide](independent/README.md#mainnet-setup) and [verification results](independent/VERIFICATION.md). No live independent deployment or new Pump.fun observation has been verified.
 
 **[Raydium LaunchLab mainnet guide](launchpad/README.md)** · Run `npm ci --ignore-scripts` and `npm start` in `launchpad/` with Node 24, then open [LaunchLab](http://127.0.0.1:4173/#launchlab). Wallet A approves and pays. B is the initial LaunchLab creator without signing. This route has no CTO reassignment or automatic reward routing. Only a wallet approval can authorize the paid launch.
 
