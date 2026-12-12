@@ -25,3 +25,7 @@ Relay supports server-only Pinata settings in ignored local environment files. N
 For external DEV labels, compare the public profile link and data source at the capture time against the transaction payer and stored LaunchLab creator. Preserve each observation separately from reward entitlement.
 
 Check the [launch compatibility evidence](research/phase-01/RAYDIUM_LAUNCHLAB_DEEP_ANALYSIS.md#current-launch-compatibility) before changing migration settings. Distinguish a historical migration instruction from a supported destination for new pools.
+
+## Independent protocol
+
+The owner selected an independent curve with direct AMM V4 graduation. Use [the implementation guide](independent/README.md) and the unsigned LiteSVM suite. Keep the historical research, live LaunchLab path and independent program distinct. A build request does not authorize mainnet deployment, SOL costs, signing or broadcast.

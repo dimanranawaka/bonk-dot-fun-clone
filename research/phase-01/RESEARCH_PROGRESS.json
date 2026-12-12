@@ -246,6 +246,13 @@
     "results": "Both legacy previews failed with 6000. initialize_v2 with AMM V4 failed with 6007. initialize_v2 with CPMM passed and recorded B.",
     "limits": "No launch was sent. Graduation and third-party creator attribution cannot be selected during initialization."
   },
+  "independent_build": {
+    "date": "2026-12-12",
+    "branch": "codex/independent-launchpad",
+    "decision": "Owner requested an independent bonding curve with direct Raydium AMM V4 graduation after the compatibility review. The original Phase 1 status above is historical.",
+    "scope": "Local build and verification only. No live deployment, broadcast or SOL expenditure.",
+    "evidence": "../../independent/VERIFICATION.md"
+  },
   "separate_implementation": {
     "date": "2026-12-12",
     "branch": "codex/mainnet-launchpad",

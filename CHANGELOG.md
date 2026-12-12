@@ -76,3 +76,8 @@
 
 - Compared both initialization instructions and migration destinations by unsigned mainnet simulation. Recorded the legacy and AMM V4 rejections, and verified the current CPMM path with a nonsigning creator.
 - Exposed the active route and Pump.fun attribution limits before approval. Verified receipts show the latest pool stage and offer a separate read-only comparison against Pump.fun's public DEV link.
+
+## 2026-12-12 — Independent on-chain program
+
+- Built an Anchor launch, buy and sell curve, separate creator and recipient records, settlement, reassignment, voluntary funding and direct AMM V4 graduation with a full LP burn.
+- Verified the compiled program against unsigned browser instructions in LiteSVM with public Metaplex and Raydium program snapshots. No paid deployment or live mint.

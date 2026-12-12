@@ -6,3 +6,12 @@
 *.pem
 *.keypair.json
 id.json
+
+# Local compiler cache, build output and Solana deployment material.
+/.local-tools/
+**/target/
+**/node_modules/
+**/.anchor/
+*-keypair.json
+*.so
+__pycache__/

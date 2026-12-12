@@ -1,0 +1,9 @@
+[programs.localnet]
+relay_curve = "2nMSesGxkMrD3oShKZ3v8uEDEqymM7q4xMdHBxp7oVMC"
+
+[provider]
+cluster = "Localnet"
+wallet = "~/.config/solana/id.json"
+
+[workspace]
+members = ["."]
