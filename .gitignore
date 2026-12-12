@@ -1,0 +1,8 @@
+# Keep local environment values and wallet material out of Git.
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.keypair.json
+id.json

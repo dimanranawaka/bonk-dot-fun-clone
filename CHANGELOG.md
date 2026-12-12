@@ -54,3 +54,9 @@
 
 - Screened 324 BR336 receipts and eight account filters. Matched BUNKS during Barron’s launch window and found no Barron reward assignment.
 - Checked the mint-bound website archive, metadata collections, small wallet credits and DEX order. Kept the economic takeover date and Wallet B unknown. Q4 remains open.
+
+## 2026-12-12 — Separate mainnet launchpad
+
+- Added [Relay](launchpad/README.md), a loopback application that lets A pay and approve a new LaunchLab token with B as its nonsigning creator. The current SOL route selects CPMM migration without an initial buy.
+- Added a blank metadata form, JSON export, optional Pinata publishing, mainnet cost review and a local receipt history with finalized transaction and pool checks.
+- Verified the A/B split with unsigned mainnet simulations, checked the browser interface and tested transaction encoding and receipt rejection. No launch was broadcast and no SOL was spent. The CTO reward investigation remains open.

@@ -15,3 +15,7 @@ Read the executive summary, progress register and unresolved questions before co
 ## Phase 1.1 wallet roles
 
 Wallet A deploys and executes. Wallet B passively receives redirected creator rewards. Preserve the original creator. Track initial creator selection, any later beneficiary assignment, and each payment separately. Check the mint, pool, slot, quote asset and program before attributing activity in a shared vault. Resume the Barron case from its [report](research/phase-01/PRE_GRADUATION_CTO_BARRON_ANALYSIS.md).
+
+## Separate mainnet launchpad
+
+The owner requested a [local launchpad](launchpad/README.md) for initial creator selection. Here A signs and pays, and B is the nonsigning LaunchLab creator. Keep this flow separate from the Phase 1.1 reward recipient investigation. Use original user-provided metadata for launches. Keep verification read-only through unsigned previews and local checks. Leave mainnet approval, submission and any public uploads to the owner. Keep server credentials outside the repository.

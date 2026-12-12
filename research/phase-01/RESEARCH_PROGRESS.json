@@ -231,5 +231,17 @@
     "graduation_utc": "2025-07-26T07:07:06Z",
     "curve_completed_utc": "2025-07-26T07:07:00Z",
     "result": "The creator was supplied at initialization. No economic takeover is established. A separate Meteora LP fee is attributable to its liquidity provider. The later platform and protocol claims fully reconcile the quote vault."
+  },
+  "separate_implementation": {
+    "date": "2026-12-12",
+    "branch": "codex/mainnet-launchpad",
+    "guide": "../../launchpad/README.md",
+    "scope": "Owner-requested mainnet launchpad for new tokens. A approves and pays. B is the nonsigning creator at initialization. No reward reassignment or Phase 2 architecture decision.",
+    "unsigned_mainnet_preview_slots": [480583712, 480583757, 480586054],
+    "browser_preview_estimate_lamports": 15390600,
+    "network_and_priority_fee_lamports": 14000,
+    "observed_creator_curve_fee_ppm": 0,
+    "validation": "Unsigned mainnet simulations, browser review, JSON export and local protocol and receipt checks. No signing, broadcast, paid launch or live metadata publication.",
+    "reward_redirection_verified": false
   }
 }

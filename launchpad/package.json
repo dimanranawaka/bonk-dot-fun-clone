@@ -1,0 +1,40 @@
+{
+  "name": "launchlab-creator-studio",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "overrides": {
+    "jayson": "5.1.0",
+    "uuid": "11.1.1"
+  },
+  "scripts": {
+    "build": "tsc --noEmit && node build.mjs",
+    "start": "npm run build && node server.mjs",
+    "serve": "node server.mjs",
+    "test": "node --test test/*.test.ts",
+    "check:ui": "node test/interface.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "5.3.2",
+    "@fontsource-variable/space-grotesk": "5.3.1",
+    "@solana/web3.js": "1.98.4",
+    "@wallet-standard/app": "1.1.1",
+    "@wallet-standard/base": "1.1.1",
+    "bs58": "6.0.0",
+    "buffer": "6.0.3",
+    "lucide-react": "1.91.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "24",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "esbuild": "0.28.2",
+    "playwright-core": "1.66.0",
+    "typescript": "5.9.3"
+  }
+}
