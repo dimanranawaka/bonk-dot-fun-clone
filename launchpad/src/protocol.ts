@@ -127,6 +127,11 @@ export function inspectRoute(global: Account | null, platform: Account | null): 
     'Platform permissions, curve rules or vesting changed. This launch route requires review.')
   return {protocol:Number(g.readBigUInt64LE(27)), platform:Number(p.readBigUInt64LE(104)), creator:Number(p.readBigUInt64LE(720))}
 }
+export function poolStage(account: Account | null) {
+  const d=data(account,PROGRAM,429)
+  check(d.subarray(0,8).equals(POOL),'Unexpected LaunchLab pool account.')
+  return (['On curve','Awaiting migration','Graduated'] as const)[d[17]] ?? 'Unknown'
+}
 export function verifyPool(account: Account | null, mint: PublicKey, creator: PublicKey) {
   const d = data(account,PROGRAM,429)
   const a = addresses(mint)

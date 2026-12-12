@@ -1,5 +1,20 @@
 # Raydium LaunchLab on mainnet
 
+## Current launch compatibility
+
+**CONFIRMED BY OFFICIAL SOURCE.** Raydium disabled the old `initialize` entry point. The current SPL and Token-2022 routes require CPMM for new launches. AMM V4 migration remains available to eligible historical pools. See the [LaunchLab instructions](https://docs.raydium.io/products/launchlab/instructions), [September upgrade](https://docs.raydium.io/reference/changelog/2026-09-09-launchlab-anchor-1-and-excess-lamports) and [pinned interface notes](https://github.com/raydium-io/raydium-docs-v1/blob/2d040c47b2a5c8117c030102798c9ed9660b7f22/products/launchlab/instructions.mdx).
+
+**Unsigned mainnet simulation · 12 December 2026.** The four previews used the same payer, nonsigning creator, fresh mint, blockhash, FfYek platform, SOL curve, placeholder metadata and no purchase. The original AMM V4 preview matched the 18 account roles and the 50 bytes after the metadata strings in the [historical Barron initialization](PRE_GRADUATION_CTO_BARRON_ANALYSIS.md). Only the instruction format and migration choice varied between previews. [Recorded RPC results](ONCHAIN_EVIDENCE.json) are in `launch_route_simulations`. No transaction was signed or broadcast.
+
+| Instruction | Migration | Simulation slot | Result |
+|---|---|---|---|
+| `initialize` | AMM V4 | 480599709 | 6000 · NotApproved |
+| `initialize` | CPMM | 480599719 | 6000 · NotApproved |
+| `initialize_v2` | AMM V4 | 480599711 | 6007 · MigrateTypeNotMatch |
+| `initialize_v2` | CPMM | 480599715 | Passed. Returned pool recorded B and migration type 1. |
+
+A new launch can match the historical platform, SOL curve, payer and creator roles, supply and graduation target. Graduation follows curve completion. The [Pump.fun profile and source fields](CREATOR_ATTRIBUTION_AND_INDEXING.md#pumpfun-dev-attribution) come from a separate provider. Its choice of DEV is **UNCONFIRMED** for a future mint.
+
 **CONFIRMED ON-CHAIN**. LaunchLab, CPMM and the app’s rewards program are distinct upgradeable executables. The first two ProgramData accounts have upgrade authority `FytDrVzDybM1TwFQPGb8qaxZR7dBCzNeqT3vtQsceZQK`. The latest deployment times recovered were 7 December 2026 12:54:51 UTC for LaunchLab and 31 October 2026 02:37:24 UTC for CPMM. See the evidence for executable and ProgramData bytes, header slice range, account owner, slot and loader receipts. [finalized mainnet evidence](ONCHAIN_EVIDENCE.json) [December LaunchLab IDL](https://github.com/raydium-io/raydium-docs-v1/blob/2d040c47b2a5c8117c030102798c9ed9660b7f22/public/idl/launchlab/2026-12-07/raydium_launchpad.json) [October CPMM IDL](https://github.com/raydium-io/raydium-docs-v1/blob/2d040c47b2a5c8117c030102798c9ed9660b7f22/public/idl/cpmm/2026-10-30/raydium_cp_swap.json)
 
 ## State and arithmetic

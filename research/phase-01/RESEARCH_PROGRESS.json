@@ -239,6 +239,13 @@
     "observation": "Three split-payer listings marked indexed showed the payer. The Barron listing marked vendor showed the pool creator. Both source values also occurred on graduated CPMM listings.",
     "unresolved": "Pump.fun creator selection and historical refresh rules remain unconfirmed. No change to the CTO evidence."
   },
+  "launch_route_compatibility": {
+    "date": "2026-12-12",
+    "report": "RAYDIUM_LAUNCHLAB_DEEP_ANALYSIS.md#current-launch-compatibility",
+    "evidence": "ONCHAIN_EVIDENCE.json#launch_route_simulations",
+    "results": "Both legacy previews failed with 6000. initialize_v2 with AMM V4 failed with 6007. initialize_v2 with CPMM passed and recorded B.",
+    "limits": "No launch was sent. Graduation and third-party creator attribution cannot be selected during initialization."
+  },
   "separate_implementation": {
     "date": "2026-12-12",
     "branch": "codex/mainnet-launchpad",

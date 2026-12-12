@@ -4,7 +4,7 @@ import { createHash } from 'node:crypto'
 import { ComputeBudgetProgram, PublicKey, Transaction } from '@solana/web3.js'
 import bs58 from 'bs58'
 import {
-  addresses, CONFIG, createLaunch, INIT_V2, metadataUri, PLATFORM, PROGRAM, publicWallet, QUOTE,
+  addresses, CONFIG, createLaunch, INIT_V2, metadataUri, PLATFORM, PROGRAM, publicWallet, QUOTE, poolStage,
   SALE, SUPPLY, TARGET, validateToken, verifyPool
 } from '../src/protocol.ts'
 import { matchReceipt } from '../src/receipt.ts'
@@ -104,6 +104,16 @@ test('pool proof binds the selected creator, mint, program, vaults and route',()
   }
 })
 
+test('graduation is read from pool status independently of the migration destination',()=>{
+  const pool=poolData()
+  const bytes=Buffer.from(pool.data[0],'base64')
+  for(const [i,value] of ['On curve','Awaiting migration','Graduated','Unknown'].entries()){
+    bytes[17]=i
+    assert.equal(poolStage({...pool,data:[bytes.toString('base64'),'base64']}),value)
+  }
+  assert.throws(()=>poolStage(null))
+})
+
 test('receipt requires transaction success, matching signature, LaunchLab roles and pool proof',()=>{
   const receipt={mint:String(mint),payer:String(payer),creator:String(creator),symbol:draft.symbol,
     signature:'synthetic-receipt',lastValidBlockHeight:100}
@@ -112,6 +122,12 @@ test('receipt requires transaction success, matching signature, LaunchLab roles 
   const init={programId:String(PROGRAM),accounts:accountKeys.map(k=>k.pubkey),data:bs58.encode(INIT_V2)}
   const v={slot:90,meta:{err:null},transaction:{signatures:[receipt.signature],message:{accountKeys,instructions:[init]}}}
   assert.equal(matchReceipt(v,receipt,poolData()),90)
+  for(const i of [2,3]){
+    const old=init.accounts[i]
+    init.accounts[i]=String(payer)
+    assert.throws(()=>matchReceipt(v,receipt,poolData()))
+    init.accounts[i]=old
+  }
   assert.throws(()=>matchReceipt({...v,meta:{err:'failed'}},receipt,poolData()))
   assert.throws(()=>matchReceipt(v,{...receipt,signature:'another'},poolData()))
   assert.throws(()=>matchReceipt(v,receipt,null))

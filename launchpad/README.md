@@ -21,6 +21,7 @@ Open [Relay on this computer](http://127.0.0.1:4173/) in the browser with your w
 3. Select **Review launch**. This creates an unsigned preview with a fresh mint. Check A, B, mint, metadata, fees and estimated SOL debit. Refreshing the review generates a different mint.
 4. To proceed, confirm the details and choose **Launch on mainnet**. Check the wallet request before approving. Approval can spend real SOL and create a permanent public token. A failed transaction can still cost a network fee.
 5. Open **Launches** to check the result. Wait for **Launch verified**. If the wallet disconnects or the result is uncertain, look up the mint before retrying. A second launch creates a separate token.
+6. On a verified receipt, select **Check Pump.fun** to compare the public DEV profile with Wallet A and Wallet B. This optional read sends only the public mint to the listing site through the local server. It displays the observed source, program and platform when the coin data and DEV link agree. A missing listing or changed page format can prevent a match. Reopen the receipt for a fresh on-chain graduation check.
 
 ## Metadata
 
@@ -33,6 +34,8 @@ Use your own public HTTPS or IPFS link. Relay checks the link format. Open the l
 - The server reads `LAUNCHPAD_RPC_URL` from its process environment if you supply a dedicated HTTPS mainnet endpoint. The default is Solana's public mainnet endpoint. The selected RPC sees the proposed public transaction during simulation. Keep all credentials outside the project.
 
 ## What gets created
+
+New launches start on the bonding curve. [Raydium's current instructions](https://docs.raydium.io/products/launchlab/instructions) require CPMM for new pools. The original `initialize` call and new AMM V4 destinations both failed [unsigned mainnet checks](../research/phase-01/RAYDIUM_LAUNCHLAB_DEEP_ANALYSIS.md#current-launch-compatibility). Relay cannot preset graduation or ask Pump.fun to display a particular wallet, source, program or platform. If your launch depends on B appearing as DEV there, do not approve a paid launch on that assumption.
 
 The app uses the [Raydium LaunchLab instruction layout](https://github.com/raydium-io/raydium-sdk-V2/blob/e7e5cabe9e3befbb80f96bb36f0a54f445dba029/src/raydium/launchpad/instrument.ts#L135-L242) and [December 7, 2026 IDL](https://github.com/raydium-io/raydium-docs-v1/blob/2d040c47b2a5c8117c030102798c9ed9660b7f22/public/idl/launchlab/2026-12-07/raydium_launchpad.json). It constructs two compute budget instructions and one `initialize_v2` locally.
 

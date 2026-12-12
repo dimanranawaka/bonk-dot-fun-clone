@@ -87,6 +87,10 @@ input#creator {font-size:13px}
 .token-name h2 {font-size:24px;overflow-wrap:anywhere}
 .token-name span {background:#292d35;border-radius:6px;padding:3px 8px;font-size:11px;color:#bdc3cd;font-weight:750}
 .numbers {display:grid;gap:13px;border-top:1px solid var(--line);margin-top:18px;padding-top:18px}
+.route-summary {display:grid;gap:7px;padding:13px 14px;border:1px solid var(--line);border-radius:11px;margin-top:14px;background:#111419;overflow-wrap:anywhere}
+.route-summary .pair {font-size:12px;flex-wrap:wrap;gap:4px 10px}
+.route-summary .pair strong {margin-left:auto}
+.route-summary .address {margin-top:0}
 .pair {justify-content:space-between;gap:16px;font-size:13px;color:#aab1bd}
 .pair strong {font-weight:650;color:#eceef2;text-align:right;overflow-wrap:anywhere}
 .ray {color:#90b6ff;display:inline-block;font-size:16px;line-height:1;vertical-align:-1px;margin-right:3px}

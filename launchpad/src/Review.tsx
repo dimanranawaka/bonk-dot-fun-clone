@@ -1,7 +1,8 @@
 import { useEffect, useState } from 'react'
 import { ArrowUpRight, RefreshCw } from 'lucide-react'
 import type { Review } from './mainnet.ts'
-import { Address, Modal, Notice, Pair, fmt } from './shared.tsx'
+import { PLATFORM } from './protocol.ts'
+import { Address, Modal, Notice, Pair, fmt, short } from './shared.tsx'
 
 export function LaunchReview({review,busy,error,close,onSend,refresh}:{
   review:Review;busy:boolean;error:string;close:()=>void;onSend:()=>void;refresh:()=>void
@@ -15,8 +16,15 @@ export function LaunchReview({review,busy,error,close,onSend,refresh}:{
   return <Modal title="Review mainnet launch" close={busy?undefined:close}>
     <p className="sub">One public launch · No initial buy · Simulation slot {review.slot}</p>
     <Pair label="Token">{review.draft.name} · ${review.draft.symbol}</Pair>
+    <div className="route-summary">
+      <Pair label="Instruction">initialize_v2</Pair>
+      <Pair label="Platform">letsbonk.fun · {short(PLATFORM.toBase58())}</Pair>
+      <Pair label="At launch">On curve · 85 SOL target</Pair>
+      <Pair label="Migration">CPMM only</Pair>
+    </div>
     <Address label="Wallet A · Fee payer & signer" value={review.payer.toBase58()}/>
     <Address label="Wallet B · Recorded creator" value={review.draft.creator}/>
+    <p className="hint warn">Pump.fun may show Wallet A as DEV. The launch cannot select its data source or guarantee a DEV label for B.</p>
     <Address label="New token mint" value={review.mint.toBase58()}/>
     <Address label="Public metadata URI" value={review.draft.uri}/>
     <div className="numbers">

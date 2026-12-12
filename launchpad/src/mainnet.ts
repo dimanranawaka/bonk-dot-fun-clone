@@ -1,6 +1,6 @@
 import { Buffer } from 'buffer'
 import { Keypair, PublicKey, SystemProgram } from '@solana/web3.js'
-import { addresses, check, CONFIG, createLaunch, data, inspectRoute, MAINNET, MAX_DEBIT, METADATA, PLATFORM, TOKEN, validateToken, verifyPool } from './protocol.ts'
+import { addresses, check, CONFIG, createLaunch, data, inspectRoute, MAINNET, MAX_DEBIT, METADATA, PLATFORM, poolStage, TOKEN, validateToken, verifyPool } from './protocol.ts'
 import type { Account, TokenDraft } from './protocol.ts'
 
 export async function api<T>(path:string, body?:object):Promise<T> {
@@ -59,6 +59,7 @@ export async function preview(payer:PublicKey, input:TokenDraft) {
   const accounts = sim.value.accounts
   check(accounts?.length===6 && accounts.every(a=>a!==null),'RPC did not return the simulated accounts. Try a different RPC.')
   verifyPool(accounts[1],mint,creator)
+  check(poolStage(accounts[1])==='On curve','Unexpected initial pool status. Refresh the preview.')
   data(accounts[2],TOKEN,82)
   data(accounts[3],TOKEN,165)
   data(accounts[4],TOKEN,165)

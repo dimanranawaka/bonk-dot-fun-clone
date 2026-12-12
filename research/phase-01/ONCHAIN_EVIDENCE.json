@@ -8242,5 +8242,104 @@
       "scope": "Second historical launch with the same payer and creator as Barron. HTTP 200 with no usable DEV or creator in the public response. Excluded from the comparison."
     },
     "limits": "INFERRED source-dependent attribution. The account selection algorithm, vendor identity, historical label at launch and later refresh policy remain UNCONFIRMED. No evidence here establishes wallet ownership, a CTO or a fee recipient."
+  },
+  "launch_route_simulations": {
+    "observation": "Unsigned simulateTransaction results only. No account was created or modified on mainnet. The poolCreated field refers to returned simulated state only.",
+    "date": "2026-12-12",
+    "rpc": "Solana mainnet",
+    "configSlot": 480599708,
+    "fees": {
+      "protocol": 2500,
+      "platform": 12500,
+      "creator": 0
+    },
+    "blockhashSlot": 480599709,
+    "mint": "9yT8bHiYShrM8N76Rkm9Ecc6Uzixcodc84pw2qH8QPLv",
+    "metadata": "placeholder",
+    "payer": "3JuazoRHtLQv9jxHFVjXQraq7GeyegGuorLfQp9QEp4k",
+    "creator": "5bVpZs2DqZZyY4YnxGaaSt9sfwVg3NnHEfwSWNRUfU3k",
+    "program": "LanMV9sAd7wArD4vJFi2qDdfnVhFxYSUg6eADduJ3uj",
+    "platform": "FfYek5vEz23cMkWsdJwG2oa6EphsvXSHrGpdALN4g6W1",
+    "config": "6s1xP3hpbAfFoNtUNF8mfHsjr2Bd97JxFJRWLbL6aHuX",
+    "commitment": "confirmed",
+    "sigVerify": false,
+    "instruction_layout": "18 metas, payer and fresh mint are the two required signers. Both signatures empty. Creator read-only. Compute unit price 100000 micro-lamports per CU, no purchase. Each pair used the same placeholder, accounts and blockhash.",
+    "curve": "6 decimals, 1000000000000000 supply, 793100000000000 for sale, 85000000000 WSOL target in raw units. No vesting. Migration 0 = AMM V4 and 1 = CPMM. initialize_v2 adds amm_fee_on 0.",
+    "matrix": [
+      {
+        "instruction": "initialize",
+        "migration": 0,
+        "disc": "afaf6d1f0d989bed",
+        "slot": 480599709,
+        "err": {
+          "InstructionError": [
+            1,
+            {
+              "Custom": 6000
+            }
+          ]
+        },
+        "trace": [
+          "Program log: Not supported. Please use initialize_v2 instruction",
+          "NotApproved"
+        ],
+        "poolCreated": false,
+        "creatorMatches": null,
+        "units": 51789
+      },
+      {
+        "instruction": "initialize_v2",
+        "migration": 0,
+        "disc": "4399af27da102620",
+        "slot": 480599711,
+        "err": {
+          "InstructionError": [
+            1,
+            {
+              "Custom": 6007
+            }
+          ]
+        },
+        "trace": [
+          "MigrateTypeNotMatch"
+        ],
+        "poolCreated": false,
+        "creatorMatches": null,
+        "units": 58384
+      },
+      {
+        "instruction": "initialize_v2",
+        "migration": 1,
+        "disc": "4399af27da102620",
+        "slot": 480599715,
+        "err": null,
+        "trace": [],
+        "poolCreated": true,
+        "storedRoute": 1,
+        "creatorMatches": true,
+        "units": 120103
+      },
+      {
+        "instruction": "initialize",
+        "migration": 1,
+        "disc": "afaf6d1f0d989bed",
+        "slot": 480599719,
+        "err": {
+          "InstructionError": [
+            1,
+            {
+              "Custom": 6000
+            }
+          ]
+        },
+        "trace": [
+          "Program log: Not supported. Please use initialize_v2 instruction",
+          "NotApproved"
+        ],
+        "poolCreated": false,
+        "creatorMatches": null,
+        "units": 51789
+      }
+    ]
   }
 }

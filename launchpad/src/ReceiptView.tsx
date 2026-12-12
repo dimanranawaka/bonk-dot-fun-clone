@@ -2,7 +2,9 @@ import { useEffect, useState } from 'react'
 import { ArrowUpRight, CheckCircle2, RefreshCw } from 'lucide-react'
 import { verifyLaunch } from './receipt.ts'
 import type { Receipt, Verification } from './receipt.ts'
-import { Address, Modal, errorText } from './shared.tsx'
+import { Address, Modal, Notice, Pair, errorText, short } from './shared.tsx'
+import { PLATFORM } from './protocol.ts'
+import { api } from './mainnet.ts'
 
 export const historyKey = 'relay.mainnet.launches.v1'
 export function receipts():Receipt[] {
@@ -19,6 +21,37 @@ export function remember(r:Receipt){
 }
 export function forget(mint:string){
   localStorage.setItem(historyKey,JSON.stringify(receipts().filter(x=>x.mint!==mint)))
+}
+
+type Listing = {mint:string;dev:string;source:string;program:string|null;platform:string|null;observedAt:string}
+function ListingCheck({item}:{item:Receipt}){
+  const [listing,setListing]=useState<Listing|null>(null)
+  const [loading,setLoading]=useState(false)
+  const [error,setError]=useState('')
+  async function lookup(){
+    if(loading)return
+    setLoading(true);setError('');setListing(null)
+    try{
+      const fields=await api<Listing>('listing',{mint:item.mint})
+      if(fields.mint!==item.mint)throw Error('The provider returned a different mint.')
+      setListing(fields)
+    }catch(e){setError(errorText(e))}
+    finally{setLoading(false)}
+  }
+  return <>
+    <button type="button" className="secondary" disabled={loading} onClick={lookup}>
+      <RefreshCw className={loading?'spin':''}/>{loading?'Checking listing…':listing?'Refresh Pump.fun':'Check Pump.fun'}
+    </button>
+    <Notice message={error}/>
+    {listing?<div className="route-summary" aria-live="polite">
+      <Pair label="Pump.fun DEV">{listing.dev===item.creator?'Wallet B · Creator':listing.dev===item.payer?'Wallet A · Payer':'Other address'}</Pair>
+      <Address label="Profile address" value={listing.dev}/>
+      <Pair label="Source">{listing.source}</Pair>
+      <Pair label="Program">{listing.program||'Unavailable'}</Pair>
+      <Pair label="Platform">{listing.platform||'Unavailable'}</Pair>
+      <p className="bottom-note">Observed {new Date(listing.observedAt).toLocaleString()}</p>
+    </div>:<p className="hint">Look up the public mint on Pump.fun to compare its DEV label with the two wallets. No signature required.</p>}
+  </>
 }
 
 export function ReceiptView({item,close}:{item:Receipt;close:()=>void}) {
@@ -54,11 +87,21 @@ export function ReceiptView({item,close}:{item:Receipt;close:()=>void}) {
     <Address label="Token mint" value={item.mint}/>
     <Address label="Wallet A · Payer" value={item.payer}/>
     <Address label="Wallet B · LaunchLab creator" value={item.creator}/>
+    {result.state==='verified'&&<div className="route-summary">
+      <Pair label="Instruction">initialize_v2</Pair>
+      <Pair label="Platform">letsbonk.fun · {short(PLATFORM.toBase58())}</Pair>
+      <Pair label="Wallet B signed">No</Pair>
+      <Pair label="Migration">CPMM</Pair>
+      <Pair label="Pool status">{result.stage}</Pair>
+      <Pair label="Pool read slot">{result.poolSlot}</Pair>
+    </div>}
     {sig&&<Address label="Signature" value={sig}/>}
+    {result.state==='verified'&&<ListingCheck key={item.mint} item={item}/>}
     <div className="links">
       {sig&&<a href={'https://solscan.io/tx/'+sig} target="_blank" rel="noreferrer">View transaction <ArrowUpRight/></a>}
       <a href={'https://solscan.io/token/'+item.mint} target="_blank" rel="noreferrer">Solscan token <ArrowUpRight/></a>
       <a href={'https://launch-mint-v1.raydium.io/get/by/mints?ids='+item.mint} target="_blank" rel="noreferrer">Raydium creator record <ArrowUpRight/></a>
+      {result.state==='verified'&&<a href={'https://pump.fun/coin/'+item.mint} target="_blank" rel="noreferrer">View on Pump.fun <ArrowUpRight/></a>}
     </div>
     {result.state!=='verified'&&<button className="secondary" disabled={busy} onClick={()=>setAttempt(n=>n+1)}><RefreshCw className={busy?'spin':''}/>{busy?'Checking mainnet…':'Check again'}</button>}
     <p className="hint">Explorer labels and indexing times differ. Final verification checks the signed initialization and LaunchLab pool.</p>

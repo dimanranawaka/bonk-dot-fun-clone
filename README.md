@@ -20,6 +20,8 @@
 
 ## Evidence and handoff
 
+[Current launch compatibility](research/phase-01/RAYDIUM_LAUNCHLAB_DEEP_ANALYSIS.md#current-launch-compatibility) · Of four unsigned mainnet previews, only `initialize_v2` with CPMM passed. Relay shows the selected route before approval. A verified receipt supports a separate public Pump.fun DEV lookup.
+
 [Pump.fun DEV comparison](research/phase-01/CREATOR_ATTRIBUTION_AND_INDEXING.md#pumpfun-dev-attribution) · The displayed profile matched the payer on three launches and the separate LaunchLab creator on Barron. Use the finalized initialization and pool to verify creator assignment.
 
 The [source registry](research/phase-01/SOURCE_REGISTRY.json) records public URLs, capture dates, hashes and revisions. [On-chain evidence](research/phase-01/ONCHAIN_EVIDENCE.json) includes account bytes, deployment transactions, signer roles, migration and upgrade receipts. [CTO evidence](research/phase-01/CTO_EVIDENCE.json) includes the 507-record delegated-account snapshot and complete per-account ledgers for BUNKS and the USD1 comparison. Each case has its own evidence limits.

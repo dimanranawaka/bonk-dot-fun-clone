@@ -3127,6 +3127,23 @@
       "access_note": "Graduated CPMM control.",
       "kind": "Raydium Launch Mint API",
       "source_date": "2026-12-12"
+    },
+    {
+      "id": "launchlab-compatibility-instructions",
+      "url": "https://docs.raydium.io/products/launchlab/instructions",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public Raydium documentation",
+      "access_note": "Initialization and graduation restrictions. Compared with the four unsigned RPC previews in launch_route_simulations.",
+      "kind": "Official program documentation"
+    },
+    {
+      "id": "launchlab-compatibility-september",
+      "url": "https://docs.raydium.io/reference/changelog/2026-09-09-launchlab-anchor-1-and-excess-lamports",
+      "accessed_date": "2026-12-12",
+      "retrieval": "Public Raydium documentation",
+      "access_note": "Legacy initialization failure and continued support for historical migration.",
+      "kind": "Official upgrade notes",
+      "source_date": "2026-09-09"
     }
   ]
 }

@@ -192,7 +192,7 @@ function App() {
               </div>
               <label htmlFor="creator" className="b-label"><span className="tag b">B</span>Creator wallet<span className="quiet-label">No signature</span></label>
               <input id="creator" autoComplete="off" spellCheck={false} placeholder="Paste Wallet B’s public address" value={creator} onChange={e=>edit('creator',e.target.value.trim())}/>
-              <p className={'hint '+(bError||vault?'warn':'')}>{bError|| (vault?'Off-curve address. Confirm you control this vault through its program.':'LaunchLab records B as creator. Solscan may show A as the deployer.')}</p>
+              <p className={'hint '+(bError||vault?'warn':'')}>{bError|| (vault?'Off-curve address. Confirm you control this vault through its program.':'LaunchLab records B as creator. Pump.fun may display A as DEV.')}</p>
             </section>
           </fieldset>
         </form>
@@ -203,6 +203,7 @@ function App() {
               <div className="token-name"><h2>{name.trim()||'Your token'}</h2><span>${symbol||'SYMBOL'}</span></div>
               <div className="numbers">
                 <Pair label="Launch protocol"><span className="ray">⬡</span> Raydium LaunchLab</Pair>
+                <Pair label="Migration">CPMM after graduation</Pair>
                 <Pair label="Total supply">1,000,000,000</Pair>
                 <Pair label="Graduation target">85 SOL</Pair>
                 <Pair label="First buy">None</Pair>
@@ -242,15 +243,17 @@ function App() {
     {panel==='help'&&<Modal title="How it works" close={()=>show(null)}>
       <p className="sub">Relay is an independent interface to the letsbonk.fun configuration on Raydium LaunchLab. Launches are real and public.</p>
       <h3>1. Set your token details</h3><p className="sub">Publish your image and metadata with Pinata or enter a permanent public JSON link. The metadata URI is written on-chain and cannot be edited here.</p>
-      <h3>2. Choose the two wallets</h3><p className="sub">A funds creation. B is the creator at initialization and stays disconnected. This does not set a CTO delegate. The platform controls its fees and incentives. Solscan can label A as creator.</p>
+      <h3>2. Choose the two wallets</h3><p className="sub">A funds creation. B is the creator at initialization and stays disconnected. This does not set a CTO delegate. Pump.fun can show A as DEV. The launch cannot set its data source, program label, platform label or DEV profile.</p>
       <h3>3. Review and sign</h3><p className="sub">A new mint key is generated in this tab. After a mainnet simulation, review the cost. The app signs only for the new mint. Your wallet authorizes and broadcasts the launch. No automatic purchase.</p>
       <div className="numbers">
         <Pair label="Platform fee on curve">{fees?percent(fees.platform):'—'}</Pair>
         <Pair label="Protocol fee on curve">{fees?percent(fees.protocol):'—'}</Pair>
         <Pair label="Creator fee on curve">{fees?percent(fees.creator):'—'}</Pair>
         <Pair label="Sale / migration">79.31% / 20.69%</Pair>
+        <Pair label="Launch instruction">initialize_v2</Pair>
         <Pair label="Migration">Raydium CPMM</Pair>
       </div>
+      <p className="hint">New launches start on the curve. LaunchLab disabled the original initialize instruction and AMM V4 for new tokens. <a className="accent" href="https://docs.raydium.io/products/launchlab/instructions" rel="noreferrer" target="_blank">Raydium rules ↗</a></p>
       <p className="hint">Six decimals · fixed supply · no vesting. No guarantee of royalties, listing or a specific explorer label. {network?'Config read at slot '+network.slot+'.':''}</p>
       <Address label="Platform configuration" value={PLATFORM.toString()}/>
     </Modal>}

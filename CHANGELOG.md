@@ -71,3 +71,8 @@
 
 - Verified the Test01 signatures, initialization, event and pool. Compared Pump.fun's DEV profile and public source fields with Barron, two split-wallet StonkFun launches and two graduated CPMM markets.
 - Recorded the difference between provider labels and LaunchLab creator attribution. The provider's selection rule remains unconfirmed.
+
+## 2026-12-12 — Launch compatibility and receipt checks
+
+- Compared both initialization instructions and migration destinations by unsigned mainnet simulation. Recorded the legacy and AMM V4 rejections, and verified the current CPMM path with a nonsigning creator.
+- Exposed the active route and Pump.fun attribution limits before approval. Verified receipts show the latest pool stage and offer a separate read-only comparison against Pump.fun's public DEV link.

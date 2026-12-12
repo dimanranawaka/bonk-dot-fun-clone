@@ -1,7 +1,7 @@
 import { Buffer } from 'buffer'
 import { PublicKey } from '@solana/web3.js'
 import bs58 from 'bs58'
-import { addresses, check, INIT_V2, PROGRAM, verifyPool } from './protocol.ts'
+import { addresses, check, CONFIG, INIT_V2, PLATFORM, poolStage, PROGRAM, verifyPool } from './protocol.ts'
 import type { Account } from './protocol.ts'
 import { checkChain,rpc } from './mainnet.ts'
 import type { Context } from './mainnet.ts'
@@ -9,7 +9,7 @@ import type { Context } from './mainnet.ts'
 export type Receipt = {
   payer:string; creator:string; mint:string; signature?:string; symbol:string; lastValidBlockHeight:number
 }
-export type Verification = {state:'waiting'|'failed'|'expired'|'verified';detail:string;signature?:string;slot?:number}
+export type Verification = {state:'waiting'|'failed'|'expired'|'verified';detail:string;signature?:string;slot?:number;stage?:string;poolSlot?:number}
 type Parsed = {slot:number;meta:{err:unknown};transaction:{signatures:string[];message:{
   accountKeys:{pubkey:string;signer:boolean;writable:boolean}[];
   instructions:{programId:string;accounts?:string[];data?:string}[]
@@ -24,7 +24,8 @@ export function matchReceipt(v:Parsed,receipt:Receipt,account:Account|null) {
     && b && !b.signer && !b.writable, 'Finalized wallet roles differ from the launch.')
   const init = instructions.find(i=>i.programId===PROGRAM.toBase58())
   check(init?.data && Buffer.from(bs58.decode(init.data)).subarray(0,8).equals(INIT_V2)
-    && init.accounts?.[0]===receipt.payer && init.accounts[1]===receipt.creator && init.accounts[5]===pool
+    && init.accounts?.[0]===receipt.payer && init.accounts[1]===receipt.creator
+    && init.accounts[2]===CONFIG.toBase58() && init.accounts[3]===PLATFORM.toBase58() && init.accounts[5]===pool
     && init.accounts[6]===receipt.mint, 'LaunchLab initialization could not be verified.')
   verifyPool(account,mint,creator)
   return v.slot
@@ -47,7 +48,8 @@ export async function verifyLaunch(receipt:Receipt):Promise<Verification>{
         rpc<Parsed|null>('getTransaction',[signature,{encoding:'jsonParsed',commitment:'finalized',maxSupportedTransactionVersion:0}]),
         rpc<Context<Account|null>>('getAccountInfo',[pool.toBase58(),{commitment:'finalized',encoding:'base64'}])
       ])
-      if (v && a.value) return {state:'verified',detail:'Finalized on Solana. The payer, mint and recorded creator match.',signature,slot:matchReceipt(v,{...receipt,signature},a.value)}
+      if (v && a.value) return {state:'verified',detail:'Finalized on Solana. The payer, mint and recorded creator match.',
+        signature,slot:matchReceipt(v,{...receipt,signature},a.value),stage:poolStage(a.value),poolSlot:a.context.slot}
     }
     if (status) return {state:'waiting',signature,detail:'Transaction found. Waiting for mainnet finality.'}
   }

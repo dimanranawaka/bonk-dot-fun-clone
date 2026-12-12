@@ -2,6 +2,7 @@ import { createServer } from 'node:http'
 import { readFile } from 'node:fs/promises'
 import { Buffer } from 'node:buffer'
 import { PinataError, pinataToken, publishMetadata } from './pinata.mjs'
+import { readListing } from './pump.mjs'
 
 const port = Number(process.env.PORT || 4173)
 const hosts = new Set(['127.0.0.1:' + port, 'localhost:' + port])
@@ -71,6 +72,12 @@ const server = createServer(async (req,res) => {
         return json(403,{error:'Open the application on localhost.'})
       if (req.url==='/api/rpc') return json(200,await rpc(req))
       if (req.url==='/api/publish') return json(200,await publish(req))
+      if (req.url==='/api/listing') {
+        const {mint}=await body(req,256)
+        const listing=await readListing(mint)
+        ensure(listing,'No matching public Pump.fun DEV profile and coin record could be verified. Check the listing directly.')
+        return json(200,listing)
+      }
     }
     if (req.method==='GET' && req.url==='/api/features') return json(200,{upload:Boolean(await pinataToken())})
     const filename = req.url==='/' ? 'index.html' : req.url.slice(1)
